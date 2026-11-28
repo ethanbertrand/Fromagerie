@@ -17,7 +17,6 @@ namespace Fromagerie
         private TextBox UnInscripMDPUser;
         private ComboBox RoleCB;
         private Button button2;
-        private Button pagevendeur;
         private Button unajoutanimal;
         private Button afficherlogs;
         private Button livrees;
@@ -52,12 +51,12 @@ namespace Fromagerie
             inscrire = new Button();
             Inscription = new Button();
             button2 = new Button();
-            pagevendeur = new Button();
             unajoutanimal = new Button();
             afficherlogs = new Button();
             livrees = new Button();
             livraison_ = new Button();
             sidebar = new Panel();
+            navCommandes = new Button();
             button1 = new Button();
             logoTitle = new Label();
             logoSubtitle = new Label();
@@ -68,7 +67,6 @@ namespace Fromagerie
             logo = new Label();
             mainPanel = new Panel();
             yellowLine = new Panel();
-            navCommandes = new Button();
             inscriptionPanel.SuspendLayout();
             sidebar.SuspendLayout();
             mainPanel.SuspendLayout();
@@ -220,24 +218,6 @@ namespace Fromagerie
             button2.UseVisualStyleBackColor = false;
             button2.Click += button2_Click_1;
             // 
-            // pagevendeur
-            // 
-            pagevendeur.BackColor = Color.FromArgb(65, 103, 39);
-            pagevendeur.Cursor = Cursors.Hand;
-            pagevendeur.FlatAppearance.BorderSize = 0;
-            pagevendeur.FlatStyle = FlatStyle.Flat;
-            pagevendeur.Font = new Font("Segoe UI", 11.5F);
-            pagevendeur.ForeColor = Color.White;
-            pagevendeur.Location = new Point(20, 339);
-            pagevendeur.Name = "pagevendeur";
-            pagevendeur.Padding = new Padding(14, 0, 0, 0);
-            pagevendeur.Size = new Size(276, 44);
-            pagevendeur.TabIndex = 8;
-            pagevendeur.Text = "🏪  Page Vendeur";
-            pagevendeur.TextAlign = ContentAlignment.MiddleLeft;
-            pagevendeur.UseVisualStyleBackColor = false;
-            pagevendeur.Click += pagevendeur_Click_1;
-            // 
             // unajoutanimal
             // 
             unajoutanimal.BackColor = Color.FromArgb(65, 103, 39);
@@ -246,7 +226,7 @@ namespace Fromagerie
             unajoutanimal.FlatStyle = FlatStyle.Flat;
             unajoutanimal.Font = new Font("Segoe UI", 11.5F);
             unajoutanimal.ForeColor = Color.White;
-            unajoutanimal.Location = new Point(20, 389);
+            unajoutanimal.Location = new Point(20, 318);
             unajoutanimal.Name = "unajoutanimal";
             unajoutanimal.Padding = new Padding(14, 0, 0, 0);
             unajoutanimal.Size = new Size(276, 44);
@@ -264,7 +244,7 @@ namespace Fromagerie
             afficherlogs.FlatStyle = FlatStyle.Flat;
             afficherlogs.Font = new Font("Segoe UI", 11.5F);
             afficherlogs.ForeColor = Color.White;
-            afficherlogs.Location = new Point(20, 447);
+            afficherlogs.Location = new Point(20, 368);
             afficherlogs.Name = "afficherlogs";
             afficherlogs.Padding = new Padding(14, 0, 0, 0);
             afficherlogs.Size = new Size(276, 44);
@@ -323,7 +303,6 @@ namespace Fromagerie
             sidebar.Controls.Add(gestionLabel);
             sidebar.Controls.Add(commandesLabel);
             sidebar.Controls.Add(Inscription);
-            sidebar.Controls.Add(pagevendeur);
             sidebar.Controls.Add(unajoutanimal);
             sidebar.Controls.Add(afficherlogs);
             sidebar.Controls.Add(livraison_);
@@ -333,6 +312,24 @@ namespace Fromagerie
             sidebar.Name = "sidebar";
             sidebar.Size = new Size(316, 918);
             sidebar.TabIndex = 2;
+            // 
+            // navCommandes
+            // 
+            navCommandes.BackColor = Color.FromArgb(65, 103, 39);
+            navCommandes.Cursor = Cursors.Hand;
+            navCommandes.FlatAppearance.BorderSize = 0;
+            navCommandes.FlatStyle = FlatStyle.Flat;
+            navCommandes.Font = new Font("Segoe UI", 11.5F);
+            navCommandes.ForeColor = Color.White;
+            navCommandes.Location = new Point(20, 624);
+            navCommandes.Name = "navCommandes";
+            navCommandes.Padding = new Padding(14, 0, 0, 0);
+            navCommandes.Size = new Size(302, 44);
+            navCommandes.TabIndex = 17;
+            navCommandes.Text = "⚙️  Préparées";
+            navCommandes.TextAlign = ContentAlignment.MiddleLeft;
+            navCommandes.UseVisualStyleBackColor = false;
+            navCommandes.Click += navCommandes_Click;
             // 
             // button1
             // 
@@ -448,24 +445,6 @@ namespace Fromagerie
             yellowLine.Name = "yellowLine";
             yellowLine.Size = new Size(276, 918);
             yellowLine.TabIndex = 1;
-            // 
-            // navCommandes
-            // 
-            navCommandes.BackColor = Color.FromArgb(65, 103, 39);
-            navCommandes.Cursor = Cursors.Hand;
-            navCommandes.FlatAppearance.BorderSize = 0;
-            navCommandes.FlatStyle = FlatStyle.Flat;
-            navCommandes.Font = new Font("Segoe UI", 11.5F);
-            navCommandes.ForeColor = Color.White;
-            navCommandes.Location = new Point(20, 624);
-            navCommandes.Name = "navCommandes";
-            navCommandes.Padding = new Padding(14, 0, 0, 0);
-            navCommandes.Size = new Size(302, 44);
-            navCommandes.TabIndex = 17;
-            navCommandes.Text = "⚙️  Préparées";
-            navCommandes.TextAlign = ContentAlignment.MiddleLeft;
-            navCommandes.UseVisualStyleBackColor = false;
-            navCommandes.Click += navCommandes_Click;
             // 
             // PageAdmin
             // 

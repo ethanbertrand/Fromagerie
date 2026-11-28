@@ -42,7 +42,6 @@
         private Label cardSubtitle;
 
         private Button navInscription;
-        private Button navVendeur;
         private Button actifAnimalBtn;
         private Button navLogs;
         private Button navCommandes;
@@ -71,7 +70,6 @@
             comptesLabel = new Label();
             navInscription = new Button();
             gestionLabel = new Label();
-            navVendeur = new Button();
             actifAnimalBtn = new Button();
             navLogs = new Button();
             commandesLabel = new Label();
@@ -161,7 +159,6 @@
             sidebar.Controls.Add(comptesLabel);
             sidebar.Controls.Add(navInscription);
             sidebar.Controls.Add(gestionLabel);
-            sidebar.Controls.Add(navVendeur);
             sidebar.Controls.Add(actifAnimalBtn);
             sidebar.Controls.Add(navLogs);
             sidebar.Controls.Add(commandesLabel);
@@ -273,24 +270,6 @@
             gestionLabel.TabIndex = 6;
             gestionLabel.Text = "GESTION";
             // 
-            // navVendeur
-            // 
-            navVendeur.BackColor = Color.FromArgb(65, 103, 39);
-            navVendeur.Cursor = Cursors.Hand;
-            navVendeur.FlatAppearance.BorderSize = 0;
-            navVendeur.FlatStyle = FlatStyle.Flat;
-            navVendeur.Font = new Font("Segoe UI", 11.5F);
-            navVendeur.ForeColor = Color.White;
-            navVendeur.Location = new Point(20, 260);
-            navVendeur.Name = "navVendeur";
-            navVendeur.Padding = new Padding(14, 0, 0, 0);
-            navVendeur.Size = new Size(276, 44);
-            navVendeur.TabIndex = 7;
-            navVendeur.Text = "🏪  Page Vendeur";
-            navVendeur.TextAlign = ContentAlignment.MiddleLeft;
-            navVendeur.UseVisualStyleBackColor = false;
-            navVendeur.Click += navVendeur_Click;
-            // 
             // actifAnimalBtn
             // 
             actifAnimalBtn.BackColor = Color.White;
@@ -299,7 +278,7 @@
             actifAnimalBtn.FlatStyle = FlatStyle.Flat;
             actifAnimalBtn.Font = new Font("Segoe UI", 11.5F, FontStyle.Bold);
             actifAnimalBtn.ForeColor = Color.FromArgb(49, 83, 29);
-            actifAnimalBtn.Location = new Point(20, 310);
+            actifAnimalBtn.Location = new Point(20, 277);
             actifAnimalBtn.Name = "actifAnimalBtn";
             actifAnimalBtn.Padding = new Padding(14, 0, 0, 0);
             actifAnimalBtn.Size = new Size(276, 46);
@@ -317,7 +296,7 @@
             navLogs.FlatStyle = FlatStyle.Flat;
             navLogs.Font = new Font("Segoe UI", 11.5F);
             navLogs.ForeColor = Color.White;
-            navLogs.Location = new Point(20, 362);
+            navLogs.Location = new Point(20, 349);
             navLogs.Name = "navLogs";
             navLogs.Padding = new Padding(14, 0, 0, 0);
             navLogs.Size = new Size(276, 44);

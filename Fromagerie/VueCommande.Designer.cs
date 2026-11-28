@@ -50,7 +50,6 @@ namespace Fromagerie
         private Label selectLivreurLabel;
 
         private Button navInscription;
-        private Button navVendeur;
         private Button navAnimal;
         private Button navLogs;
         private Button actifPrepareesBtn;
@@ -64,9 +63,9 @@ namespace Fromagerie
         /// </summary>
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle4 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle5 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle6 = new DataGridViewCellStyle();
             dataGridView1 = new DataGridView();
             button1 = new Button();
             idComamnde = new ComboBox();
@@ -81,7 +80,6 @@ namespace Fromagerie
             comptesLabel = new Label();
             navInscription = new Button();
             gestionLabel = new Label();
-            navVendeur = new Button();
             navAnimal = new Button();
             navLogs = new Button();
             commandesLabel = new Label();
@@ -109,31 +107,31 @@ namespace Fromagerie
             // 
             // dataGridView1
             // 
-            dataGridViewCellStyle1.BackColor = Color.FromArgb(248, 250, 246);
-            dataGridView1.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle4.BackColor = Color.FromArgb(248, 250, 246);
+            dataGridView1.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle4;
             dataGridView1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             dataGridView1.BackgroundColor = Color.White;
             dataGridView1.BorderStyle = BorderStyle.None;
             dataGridView1.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
             dataGridView1.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle2.BackColor = Color.FromArgb(65, 103, 39);
-            dataGridViewCellStyle2.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
-            dataGridViewCellStyle2.ForeColor = Color.White;
-            dataGridViewCellStyle2.Padding = new Padding(10, 0, 10, 0);
-            dataGridViewCellStyle2.SelectionBackColor = Color.FromArgb(65, 103, 39);
-            dataGridViewCellStyle2.SelectionForeColor = Color.White;
-            dataGridView1.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle5.BackColor = Color.FromArgb(65, 103, 39);
+            dataGridViewCellStyle5.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
+            dataGridViewCellStyle5.ForeColor = Color.White;
+            dataGridViewCellStyle5.Padding = new Padding(10, 0, 10, 0);
+            dataGridViewCellStyle5.SelectionBackColor = Color.FromArgb(65, 103, 39);
+            dataGridViewCellStyle5.SelectionForeColor = Color.White;
+            dataGridView1.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle5;
             dataGridView1.ColumnHeadersHeight = 42;
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
-            dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle3.BackColor = Color.White;
-            dataGridViewCellStyle3.Font = new Font("Segoe UI", 10F);
-            dataGridViewCellStyle3.ForeColor = Color.FromArgb(35, 42, 32);
-            dataGridViewCellStyle3.Padding = new Padding(10, 0, 10, 0);
-            dataGridViewCellStyle3.SelectionBackColor = Color.FromArgb(232, 241, 211);
-            dataGridViewCellStyle3.SelectionForeColor = Color.FromArgb(49, 83, 29);
-            dataGridViewCellStyle3.WrapMode = DataGridViewTriState.False;
-            dataGridView1.DefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle6.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle6.BackColor = Color.White;
+            dataGridViewCellStyle6.Font = new Font("Segoe UI", 10F);
+            dataGridViewCellStyle6.ForeColor = Color.FromArgb(35, 42, 32);
+            dataGridViewCellStyle6.Padding = new Padding(10, 0, 10, 0);
+            dataGridViewCellStyle6.SelectionBackColor = Color.FromArgb(232, 241, 211);
+            dataGridViewCellStyle6.SelectionForeColor = Color.FromArgb(49, 83, 29);
+            dataGridViewCellStyle6.WrapMode = DataGridViewTriState.False;
+            dataGridView1.DefaultCellStyle = dataGridViewCellStyle6;
             dataGridView1.EnableHeadersVisualStyles = false;
             dataGridView1.GridColor = Color.FromArgb(234, 238, 231);
             dataGridView1.Location = new Point(24, 78);
@@ -216,7 +214,6 @@ namespace Fromagerie
             sidebar.Controls.Add(comptesLabel);
             sidebar.Controls.Add(navInscription);
             sidebar.Controls.Add(gestionLabel);
-            sidebar.Controls.Add(navVendeur);
             sidebar.Controls.Add(navAnimal);
             sidebar.Controls.Add(navLogs);
             sidebar.Controls.Add(commandesLabel);
@@ -328,24 +325,6 @@ namespace Fromagerie
             gestionLabel.TabIndex = 6;
             gestionLabel.Text = "GESTION";
             // 
-            // navVendeur
-            // 
-            navVendeur.BackColor = Color.FromArgb(65, 103, 39);
-            navVendeur.Cursor = Cursors.Hand;
-            navVendeur.FlatAppearance.BorderSize = 0;
-            navVendeur.FlatStyle = FlatStyle.Flat;
-            navVendeur.Font = new Font("Segoe UI", 11.5F);
-            navVendeur.ForeColor = Color.White;
-            navVendeur.Location = new Point(20, 250);
-            navVendeur.Name = "navVendeur";
-            navVendeur.Padding = new Padding(14, 0, 0, 0);
-            navVendeur.Size = new Size(276, 44);
-            navVendeur.TabIndex = 7;
-            navVendeur.Text = "🏪  Page Vendeur";
-            navVendeur.TextAlign = ContentAlignment.MiddleLeft;
-            navVendeur.UseVisualStyleBackColor = false;
-            navVendeur.Click += navVendeur_Click;
-            // 
             // navAnimal
             // 
             navAnimal.BackColor = Color.FromArgb(65, 103, 39);
@@ -354,7 +333,7 @@ namespace Fromagerie
             navAnimal.FlatStyle = FlatStyle.Flat;
             navAnimal.Font = new Font("Segoe UI", 11.5F);
             navAnimal.ForeColor = Color.White;
-            navAnimal.Location = new Point(20, 300);
+            navAnimal.Location = new Point(20, 260);
             navAnimal.Name = "navAnimal";
             navAnimal.Padding = new Padding(14, 0, 0, 0);
             navAnimal.Size = new Size(276, 44);
@@ -372,7 +351,7 @@ namespace Fromagerie
             navLogs.FlatStyle = FlatStyle.Flat;
             navLogs.Font = new Font("Segoe UI", 11.5F);
             navLogs.ForeColor = Color.White;
-            navLogs.Location = new Point(20, 350);
+            navLogs.Location = new Point(22, 328);
             navLogs.Name = "navLogs";
             navLogs.Padding = new Padding(14, 0, 0, 0);
             navLogs.Size = new Size(276, 44);

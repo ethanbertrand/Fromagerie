@@ -3,12 +3,52 @@
   "WorkspaceRootPath": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|c:\\users\\ethan\\onedrive\\bureau\\fromagerie\\fromagerie\\pagevendeur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\pagevendeur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\fromagerie\\commandeslivrees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\commandeslivrees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|c:\\users\\ethan\\onedrive\\bureau\\fromagerie\\fromagerie\\pagevendeur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\fromagerie\\finalisercommandes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\finalisercommandes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\fromagerie\\livraison_commande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\livraison_commande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\fromagerie\\vuecommande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\vuecommande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|c:\\users\\ethan\\onedrive\\bureau\\fromagerie\\fromagerie\\vuecommande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\vuecommande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\fromagerie\\logs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\logs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\fromagerie\\ajoutanimal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\ajoutanimal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\fromagerie\\pageadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\pageadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|c:\\users\\ethan\\onedrive\\bureau\\fromagerie\\fromagerie\\pageadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\pageadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\fromagerie\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\fromagerie\\pagevendeur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\pagevendeur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|c:\\users\\ethan\\onedrive\\bureau\\fromagerie\\fromagerie\\pagevendeur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\pagevendeur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\fromagerie\\pagelivreur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
@@ -19,10 +59,6 @@
       "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\pagelivreur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|c:\\users\\ethan\\onedrive\\bureau\\fromagerie\\fromagerie\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|c:\\users\\ethan\\onedrive\\bureau\\fromagerie\\fromagerie\\pagevendeur.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\pagevendeur.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -31,44 +67,16 @@
       "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\pagelivreur.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\fromagerie\\vuecommande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\vuecommande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|c:\\users\\ethan\\onedrive\\bureau\\fromagerie\\fromagerie\\livraison_commande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\livraison_commande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\fromagerie\\livraison_commande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\livraison_commande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\fromagerie\\commandeslivrees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\commandeslivrees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|c:\\users\\ethan\\onedrive\\bureau\\fromagerie\\fromagerie\\commandeslivrees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\commandeslivrees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|c:\\users\\ethan\\onedrive\\bureau\\fromagerie\\fromagerie\\vuecommande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\vuecommande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|c:\\users\\ethan\\onedrive\\bureau\\fromagerie\\fromagerie\\finalisercommandes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\finalisercommandes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\fromagerie\\finalisercommandes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\finalisercommandes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\fromagerie\\ajoutanimal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\ajoutanimal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\fromagerie\\logs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\logs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|c:\\users\\ethan\\onedrive\\bureau\\fromagerie\\fromagerie\\commandeslivrees.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -83,16 +91,8 @@
       "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\logs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|c:\\users\\ethan\\onedrive\\bureau\\fromagerie\\fromagerie\\pageadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\pageadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|c:\\users\\ethan\\onedrive\\bureau\\fromagerie\\fromagerie\\inscription.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\inscription.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\fromagerie\\pageadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|solutionrelative:fromagerie\\pageadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DDFEFA61-17EA-4800-C7D1-DA967A99C6CF}|Fromagerie\\Fromagerie.csproj|c:\\users\\ethan\\onedrive\\bureau\\fromagerie\\fromagerie\\inscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -110,24 +110,137 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "PageVendeur.cs",
-              "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\PageVendeur.cs",
-              "RelativeDocumentMoniker": "Fromagerie\\PageVendeur.cs",
-              "ToolTip": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\PageVendeur.cs",
-              "RelativeToolTip": "Fromagerie\\PageVendeur.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAuwBoAAAAMAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "VueCommande.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\VueCommande.cs",
+              "RelativeDocumentMoniker": "Fromagerie\\VueCommande.cs",
+              "ToolTip": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\VueCommande.cs [Conception]",
+              "RelativeToolTip": "Fromagerie\\VueCommande.cs [Conception]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T22:39:50.166Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T21:26:49.576Z",
+              "EditorCaption": " [Conception]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Livraison_commande.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\Livraison_commande.cs",
+              "RelativeDocumentMoniker": "Fromagerie\\Livraison_commande.cs",
+              "ToolTip": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\Livraison_commande.cs [Conception]",
+              "RelativeToolTip": "Fromagerie\\Livraison_commande.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T22:10:39.008Z",
+              "EditorCaption": " [Conception]"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "FinaliserCommandes.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\FinaliserCommandes.cs",
+              "RelativeDocumentMoniker": "Fromagerie\\FinaliserCommandes.cs",
+              "ToolTip": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\FinaliserCommandes.cs [Conception]",
+              "RelativeToolTip": "Fromagerie\\FinaliserCommandes.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T22:01:45.438Z",
+              "EditorCaption": " [Conception]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "commandeslivrees.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\commandeslivrees.cs",
+              "RelativeDocumentMoniker": "Fromagerie\\commandeslivrees.cs",
+              "ToolTip": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\commandeslivrees.cs [Conception]",
+              "RelativeToolTip": "Fromagerie\\commandeslivrees.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T17:07:38.802Z",
+              "EditorCaption": " [Conception]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VueCommande.cs",
+              "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\VueCommande.cs",
+              "RelativeDocumentMoniker": "Fromagerie\\VueCommande.cs",
+              "ToolTip": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\VueCommande.cs",
+              "RelativeToolTip": "Fromagerie\\VueCommande.cs",
+              "ViewState": "AgIAADMBAAAAAAAAAAAQwD8BAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T21:46:46.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "logs.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\logs.cs",
+              "RelativeDocumentMoniker": "Fromagerie\\logs.cs",
+              "ToolTip": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\logs.cs [Conception]",
+              "RelativeToolTip": "Fromagerie\\logs.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T16:45:07.171Z",
+              "EditorCaption": " [Conception]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AjoutAnimal.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\AjoutAnimal.cs",
+              "RelativeDocumentMoniker": "Fromagerie\\AjoutAnimal.cs",
+              "ToolTip": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\AjoutAnimal.cs [Conception]",
+              "RelativeToolTip": "Fromagerie\\AjoutAnimal.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T16:04:44.983Z",
+              "EditorCaption": " [Conception]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PageAdmin.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\PageAdmin.cs",
+              "RelativeDocumentMoniker": "Fromagerie\\PageAdmin.cs",
+              "ToolTip": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\PageAdmin.cs [Conception]",
+              "RelativeToolTip": "Fromagerie\\PageAdmin.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T14:54:10.552Z",
+              "EditorCaption": " [Conception]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PageAdmin.cs",
+              "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\PageAdmin.cs",
+              "RelativeDocumentMoniker": "Fromagerie\\PageAdmin.cs",
+              "ToolTip": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\PageAdmin.cs",
+              "RelativeToolTip": "Fromagerie\\PageAdmin.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAzwIwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T14:54:12.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form1.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\Form1.cs",
+              "RelativeDocumentMoniker": "Fromagerie\\Form1.cs",
+              "ToolTip": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\Form1.cs [Conception]",
+              "RelativeToolTip": "Fromagerie\\Form1.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T22:35:13.001Z",
+              "EditorCaption": " [Conception]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "PageVendeur.cs [Conception]",
               "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\PageVendeur.cs",
               "RelativeDocumentMoniker": "Fromagerie\\PageVendeur.cs",
@@ -139,35 +252,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Form1.cs [Conception]",
-              "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\Form1.cs",
-              "RelativeDocumentMoniker": "Fromagerie\\Form1.cs",
-              "ToolTip": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\Form1.cs [Conception]",
-              "RelativeToolTip": "Fromagerie\\Form1.cs [Conception]",
+              "DocumentIndex": 11,
+              "Title": "PageVendeur.cs",
+              "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\PageVendeur.cs",
+              "RelativeDocumentMoniker": "Fromagerie\\PageVendeur.cs",
+              "ToolTip": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\PageVendeur.cs",
+              "RelativeToolTip": "Fromagerie\\PageVendeur.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA+wBoAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T22:35:13.001Z",
-              "EditorCaption": " [Conception]"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+              "WhenOpened": "2026-11-28T22:39:50.166Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "PageLivreur.cs [Conception]",
-              "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\PageLivreur.cs",
-              "RelativeDocumentMoniker": "Fromagerie\\PageLivreur.cs",
-              "ToolTip": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\PageLivreur.cs [Conception]",
-              "RelativeToolTip": "Fromagerie\\PageLivreur.cs [Conception]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T22:21:16.657Z",
-              "EditorCaption": " [Conception]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 13,
               "Title": "PageLivreur.cs",
               "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\PageLivreur.cs",
               "RelativeDocumentMoniker": "Fromagerie\\PageLivreur.cs",
@@ -175,12 +273,22 @@
               "RelativeToolTip": "Fromagerie\\PageLivreur.cs",
               "ViewState": "AgIAACYAAAAAAAAAAAAuwDQAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T22:21:20.27Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T22:21:20.27Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 12,
+              "Title": "PageLivreur.cs [Conception]",
+              "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\PageLivreur.cs",
+              "RelativeDocumentMoniker": "Fromagerie\\PageLivreur.cs",
+              "ToolTip": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\PageLivreur.cs [Conception]",
+              "RelativeToolTip": "Fromagerie\\PageLivreur.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T22:21:16.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "PageVendeur.Designer.cs",
               "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\PageVendeur.Designer.cs",
               "RelativeDocumentMoniker": "Fromagerie\\PageVendeur.Designer.cs",
@@ -193,7 +301,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 15,
               "Title": "PageLivreur.Designer.cs",
               "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\PageLivreur.Designer.cs",
               "RelativeDocumentMoniker": "Fromagerie\\PageLivreur.Designer.cs",
@@ -201,46 +309,11 @@
               "RelativeToolTip": "Fromagerie\\PageLivreur.Designer.cs",
               "ViewState": "AgIAAO4AAAAAAAAAAAAgwCEBAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T22:22:00.725Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T22:22:00.725Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "VueCommande.cs [Conception]",
-              "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\VueCommande.cs",
-              "RelativeDocumentMoniker": "Fromagerie\\VueCommande.cs",
-              "ToolTip": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\VueCommande.cs [Conception]",
-              "RelativeToolTip": "Fromagerie\\VueCommande.cs [Conception]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T21:26:49.576Z",
-              "EditorCaption": " [Conception]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Livraison_commande.cs [Conception]",
-              "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\Livraison_commande.cs",
-              "RelativeDocumentMoniker": "Fromagerie\\Livraison_commande.cs",
-              "ToolTip": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\Livraison_commande.cs [Conception]",
-              "RelativeToolTip": "Fromagerie\\Livraison_commande.cs [Conception]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T22:10:39.008Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "commandeslivrees.cs [Conception]",
-              "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\commandeslivrees.cs",
-              "RelativeDocumentMoniker": "Fromagerie\\commandeslivrees.cs",
-              "ToolTip": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\commandeslivrees.cs [Conception]",
-              "RelativeToolTip": "Fromagerie\\commandeslivrees.cs [Conception]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T17:07:38.802Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 17,
               "Title": "commandeslivrees.cs",
               "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\commandeslivrees.cs",
               "RelativeDocumentMoniker": "Fromagerie\\commandeslivrees.cs",
@@ -252,7 +325,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 16,
               "Title": "Livraison_commande.cs",
               "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\Livraison_commande.cs",
               "RelativeDocumentMoniker": "Fromagerie\\Livraison_commande.cs",
@@ -264,20 +337,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "VueCommande.cs",
-              "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\VueCommande.cs",
-              "RelativeDocumentMoniker": "Fromagerie\\VueCommande.cs",
-              "ToolTip": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\VueCommande.cs",
-              "RelativeToolTip": "Fromagerie\\VueCommande.cs",
-              "ViewState": "AgIAAAwBAAAAAAAAAAAowBwBAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T21:46:46.895Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 18,
               "Title": "FinaliserCommandes.cs",
               "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\FinaliserCommandes.cs",
               "RelativeDocumentMoniker": "Fromagerie\\FinaliserCommandes.cs",
@@ -290,40 +350,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "FinaliserCommandes.cs [Conception]",
-              "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\FinaliserCommandes.cs",
-              "RelativeDocumentMoniker": "Fromagerie\\FinaliserCommandes.cs",
-              "ToolTip": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\FinaliserCommandes.cs [Conception]",
-              "RelativeToolTip": "Fromagerie\\FinaliserCommandes.cs [Conception]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T22:01:45.438Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "AjoutAnimal.cs [Conception]",
-              "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\AjoutAnimal.cs",
-              "RelativeDocumentMoniker": "Fromagerie\\AjoutAnimal.cs",
-              "ToolTip": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\AjoutAnimal.cs [Conception]",
-              "RelativeToolTip": "Fromagerie\\AjoutAnimal.cs [Conception]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T16:04:44.983Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "logs.cs [Conception]",
-              "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\logs.cs",
-              "RelativeDocumentMoniker": "Fromagerie\\logs.cs",
-              "ToolTip": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\logs.cs [Conception]",
-              "RelativeToolTip": "Fromagerie\\logs.cs [Conception]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T16:45:07.171Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 19,
               "Title": "commandeslivrees.Designer.cs",
               "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\commandeslivrees.Designer.cs",
               "RelativeDocumentMoniker": "Fromagerie\\commandeslivrees.Designer.cs",
@@ -331,11 +358,12 @@
               "RelativeToolTip": "Fromagerie\\commandeslivrees.Designer.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T21:19:36.087Z"
+              "WhenOpened": "2026-11-28T21:19:36.087Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 20,
               "Title": "AjoutEmplacement.Designer.cs",
               "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\AjoutEmplacement.Designer.cs",
               "RelativeDocumentMoniker": "Fromagerie\\AjoutEmplacement.Designer.cs",
@@ -347,7 +375,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 21,
               "Title": "logs.cs",
               "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\logs.cs",
               "RelativeDocumentMoniker": "Fromagerie\\logs.cs",
@@ -356,30 +384,6 @@
               "ViewState": "AgIAAJoAAAAAAAAAAAArwKcAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-28T16:08:08.621Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "PageAdmin.cs",
-              "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\PageAdmin.cs",
-              "RelativeDocumentMoniker": "Fromagerie\\PageAdmin.cs",
-              "ToolTip": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\PageAdmin.cs",
-              "RelativeToolTip": "Fromagerie\\PageAdmin.cs",
-              "ViewState": "AgIAAKwAAAAAAAAAAAAowL0AAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T14:54:12.784Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "PageAdmin.cs [Conception]",
-              "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\PageAdmin.cs",
-              "RelativeDocumentMoniker": "Fromagerie\\PageAdmin.cs",
-              "ToolTip": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\PageAdmin.cs [Conception]",
-              "RelativeToolTip": "Fromagerie\\PageAdmin.cs [Conception]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T14:54:10.552Z"
             },
             {
               "$type": "Document",
@@ -403,12 +407,11 @@
               "RelativeToolTip": "Fromagerie\\Form1.cs",
               "ViewState": "AgIAABAAAAAAAAAAAADwvxwAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T10:28:59.221Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T10:28:59.221Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "Inscription.Designer.cs",
               "DocumentMoniker": "C:\\Users\\ethan\\OneDrive\\Bureau\\Fromagerie\\Fromagerie\\Inscription.Designer.cs",
               "RelativeDocumentMoniker": "Fromagerie\\Inscription.Designer.cs",
