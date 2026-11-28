@@ -61,6 +61,8 @@
             dataGridView1 = new DataGridView();
             button1 = new Button();
             sidebar = new Panel();
+            navCommandes = new Button();
+            button2 = new Button();
             logo = new Label();
             logoTitle = new Label();
             logoSubtitle = new Label();
@@ -144,6 +146,8 @@
             // 
             sidebar.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             sidebar.BackColor = Color.FromArgb(65, 103, 39);
+            sidebar.Controls.Add(navCommandes);
+            sidebar.Controls.Add(button2);
             sidebar.Controls.Add(logo);
             sidebar.Controls.Add(logoTitle);
             sidebar.Controls.Add(logoSubtitle);
@@ -162,6 +166,42 @@
             sidebar.Name = "sidebar";
             sidebar.Size = new Size(316, 918);
             sidebar.TabIndex = 0;
+            // 
+            // navCommandes
+            // 
+            navCommandes.BackColor = Color.FromArgb(65, 103, 39);
+            navCommandes.Cursor = Cursors.Hand;
+            navCommandes.FlatAppearance.BorderSize = 0;
+            navCommandes.FlatStyle = FlatStyle.Flat;
+            navCommandes.Font = new Font("Segoe UI", 11.5F);
+            navCommandes.ForeColor = Color.White;
+            navCommandes.Location = new Point(20, 548);
+            navCommandes.Name = "navCommandes";
+            navCommandes.Padding = new Padding(14, 0, 0, 0);
+            navCommandes.Size = new Size(302, 44);
+            navCommandes.TabIndex = 18;
+            navCommandes.Text = "⚙️  Préparé";
+            navCommandes.TextAlign = ContentAlignment.MiddleLeft;
+            navCommandes.UseVisualStyleBackColor = false;
+            navCommandes.Click += navCommandes_Click;
+            // 
+            // button2
+            // 
+            button2.BackColor = Color.FromArgb(65, 103, 39);
+            button2.Cursor = Cursors.Hand;
+            button2.FlatAppearance.BorderSize = 0;
+            button2.FlatStyle = FlatStyle.Flat;
+            button2.Font = new Font("Segoe UI", 11.5F);
+            button2.ForeColor = Color.White;
+            button2.Location = new Point(22, 495);
+            button2.Name = "button2";
+            button2.Padding = new Padding(14, 0, 0, 0);
+            button2.Size = new Size(278, 44);
+            button2.TabIndex = 17;
+            button2.Text = "⏳  Non préparé";
+            button2.TextAlign = ContentAlignment.MiddleLeft;
+            button2.UseVisualStyleBackColor = false;
+            button2.Click += button2_Click;
             // 
             // logo
             // 
@@ -303,7 +343,7 @@
             commandesLabel.BackColor = Color.Transparent;
             commandesLabel.Font = new Font("Segoe UI", 8.5F, FontStyle.Bold);
             commandesLabel.ForeColor = Color.FromArgb(182, 206, 162);
-            commandesLabel.Location = new Point(22, 422);
+            commandesLabel.Location = new Point(20, 447);
             commandesLabel.Name = "commandesLabel";
             commandesLabel.Size = new Size(260, 20);
             commandesLabel.TabIndex = 10;
@@ -317,7 +357,7 @@
             navLivraison.FlatStyle = FlatStyle.Flat;
             navLivraison.Font = new Font("Segoe UI", 11.5F);
             navLivraison.ForeColor = Color.White;
-            navLivraison.Location = new Point(20, 450);
+            navLivraison.Location = new Point(20, 598);
             navLivraison.Name = "navLivraison";
             navLivraison.Padding = new Padding(14, 0, 0, 0);
             navLivraison.Size = new Size(276, 44);
@@ -335,7 +375,7 @@
             navLivrees.FlatStyle = FlatStyle.Flat;
             navLivrees.Font = new Font("Segoe UI", 11.5F);
             navLivrees.ForeColor = Color.White;
-            navLivrees.Location = new Point(20, 500);
+            navLivrees.Location = new Point(20, 648);
             navLivrees.Name = "navLivrees";
             navLivrees.Padding = new Padding(14, 0, 0, 0);
             navLivrees.Size = new Size(276, 44);
@@ -437,5 +477,8 @@
         }
 
         #endregion
+
+        private Button button2;
+        private Button navCommandes;
     }
 }

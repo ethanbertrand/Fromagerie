@@ -55,9 +55,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle7 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle8 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle9 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(commandeslivrees));
             dataGridView1 = new DataGridView();
             label1 = new Label();
@@ -92,31 +92,31 @@
             // 
             // dataGridView1
             // 
-            dataGridViewCellStyle7.BackColor = Color.FromArgb(248, 250, 246);
-            dataGridView1.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle7;
+            dataGridViewCellStyle1.BackColor = Color.FromArgb(248, 250, 246);
+            dataGridView1.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
             dataGridView1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             dataGridView1.BackgroundColor = Color.White;
             dataGridView1.BorderStyle = BorderStyle.None;
             dataGridView1.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
             dataGridView1.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle8.BackColor = Color.FromArgb(65, 103, 39);
-            dataGridViewCellStyle8.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
-            dataGridViewCellStyle8.ForeColor = Color.White;
-            dataGridViewCellStyle8.Padding = new Padding(10, 0, 10, 0);
-            dataGridViewCellStyle8.SelectionBackColor = Color.FromArgb(65, 103, 39);
-            dataGridViewCellStyle8.SelectionForeColor = Color.White;
-            dataGridView1.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle8;
+            dataGridViewCellStyle2.BackColor = Color.FromArgb(65, 103, 39);
+            dataGridViewCellStyle2.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
+            dataGridViewCellStyle2.ForeColor = Color.White;
+            dataGridViewCellStyle2.Padding = new Padding(10, 0, 10, 0);
+            dataGridViewCellStyle2.SelectionBackColor = Color.FromArgb(65, 103, 39);
+            dataGridViewCellStyle2.SelectionForeColor = Color.White;
+            dataGridView1.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
             dataGridView1.ColumnHeadersHeight = 44;
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
-            dataGridViewCellStyle9.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle9.BackColor = Color.White;
-            dataGridViewCellStyle9.Font = new Font("Segoe UI", 10F);
-            dataGridViewCellStyle9.ForeColor = Color.FromArgb(35, 42, 32);
-            dataGridViewCellStyle9.Padding = new Padding(10, 0, 10, 0);
-            dataGridViewCellStyle9.SelectionBackColor = Color.FromArgb(232, 241, 211);
-            dataGridViewCellStyle9.SelectionForeColor = Color.FromArgb(49, 83, 29);
-            dataGridViewCellStyle9.WrapMode = DataGridViewTriState.False;
-            dataGridView1.DefaultCellStyle = dataGridViewCellStyle9;
+            dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = Color.White;
+            dataGridViewCellStyle3.Font = new Font("Segoe UI", 10F);
+            dataGridViewCellStyle3.ForeColor = Color.FromArgb(35, 42, 32);
+            dataGridViewCellStyle3.Padding = new Padding(10, 0, 10, 0);
+            dataGridViewCellStyle3.SelectionBackColor = Color.FromArgb(232, 241, 211);
+            dataGridViewCellStyle3.SelectionForeColor = Color.FromArgb(49, 83, 29);
+            dataGridViewCellStyle3.WrapMode = DataGridViewTriState.False;
+            dataGridView1.DefaultCellStyle = dataGridViewCellStyle3;
             dataGridView1.EnableHeadersVisualStyles = false;
             dataGridView1.GridColor = Color.FromArgb(234, 238, 231);
             dataGridView1.Location = new Point(28, 88);
@@ -155,7 +155,7 @@
             retouradmin.Name = "retouradmin";
             retouradmin.Size = new Size(276, 52);
             retouradmin.TabIndex = 13;
-            retouradmin.Text = "←  Revenir au menu  Acheteur";
+            retouradmin.Text = "←  Déconnexion";
             retouradmin.UseVisualStyleBackColor = false;
             retouradmin.Click += retouradmin_Click;
             // 
@@ -192,12 +192,12 @@
             button1.FlatStyle = FlatStyle.Flat;
             button1.Font = new Font("Segoe UI", 11.5F);
             button1.ForeColor = Color.White;
-            button1.Location = new Point(20, 475);
+            button1.Location = new Point(20, 486);
             button1.Name = "button1";
             button1.Padding = new Padding(14, 0, 0, 0);
             button1.Size = new Size(276, 44);
             button1.TabIndex = 15;
-            button1.Text = "⚙️ Commandé";
+            button1.Text = "⏳  Non préparé";
             button1.TextAlign = ContentAlignment.MiddleLeft;
             button1.UseVisualStyleBackColor = false;
             button1.Click += button1_Click;
@@ -210,12 +210,12 @@
             preparation.FlatStyle = FlatStyle.Flat;
             preparation.Font = new Font("Segoe UI", 11.5F);
             preparation.ForeColor = Color.White;
-            preparation.Location = new Point(12, 536);
+            preparation.Location = new Point(20, 536);
             preparation.Name = "preparation";
             preparation.Padding = new Padding(14, 0, 0, 0);
             preparation.Size = new Size(284, 44);
             preparation.TabIndex = 14;
-            preparation.Text = "📦 Commandes préparées";
+            preparation.Text = "📦 Préparé";
             preparation.TextAlign = ContentAlignment.MiddleLeft;
             preparation.UseVisualStyleBackColor = false;
             preparation.Click += preparation_Click;
@@ -395,6 +395,7 @@
             actifLivreesBtn.Text = "✔  Commandes livrées";
             actifLivreesBtn.TextAlign = ContentAlignment.MiddleLeft;
             actifLivreesBtn.UseVisualStyleBackColor = false;
+            actifLivreesBtn.Click += actifLivreesBtn_Click;
             // 
             // yellowLine
             // 

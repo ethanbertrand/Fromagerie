@@ -1,99 +1,218 @@
+
 namespace Fromagerie
 {
     partial class PageVendeur
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
-            if (disposing && (components != null))
-            {
+            if (disposing && components != null)
                 components.Dispose();
-            }
+
             base.Dispose(disposing);
         }
 
-        #region Windows Form Designer generated code
+        private Panel mainPanel;
+        private Panel headerCard;
+        private Panel cardCommande;
+        private Panel accentCommande;
 
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
+        private Label labelv;
+        private Label pageSubtitle;
+        private Label roleBadgeLabel;
+        private Label commandeTitle;
+        private Label commandeDesc;
+
+        private Button button1;
+        private Button AjoutCommande;
+
         private void InitializeComponent()
         {
-            labelVendeur = new Label();
-            button1 = new Button();
-            AjoutCommande = new Button();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(PageVendeur));
+            mainPanel = new Panel();
+            headerCard = new Panel();
             labelv = new Label();
+            pageSubtitle = new Label();
+            roleBadgeLabel = new Label();
+            cardCommande = new Panel();
+            accentCommande = new Panel();
+            commandeTitle = new Label();
+            commandeDesc = new Label();
+            AjoutCommande = new Button();
+            button1 = new Button();
+            brandLogo = new PictureBox();
+            mainPanel.SuspendLayout();
+            headerCard.SuspendLayout();
+            cardCommande.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)brandLogo).BeginInit();
             SuspendLayout();
             // 
-            // labelVendeur
+            // mainPanel
             // 
-            labelVendeur.AutoSize = true;
-            labelVendeur.Location = new Point(299, 95);
-            labelVendeur.Name = "labelVendeur";
-            labelVendeur.Size = new Size(0, 15);
-            labelVendeur.TabIndex = 0;
-            labelVendeur.Click += label1_Click;
+            mainPanel.BackColor = Color.FromArgb(250, 251, 249);
+            mainPanel.BackgroundImage = (Image)resources.GetObject("mainPanel.BackgroundImage");
+            mainPanel.Controls.Add(brandLogo);
+            mainPanel.Controls.Add(headerCard);
+            mainPanel.Controls.Add(cardCommande);
+            mainPanel.Controls.Add(button1);
+            mainPanel.Dock = DockStyle.Fill;
+            mainPanel.Location = new Point(0, 0);
+            mainPanel.Name = "mainPanel";
+            mainPanel.Size = new Size(1337, 809);
+            mainPanel.TabIndex = 0;
             // 
-            // button1
+            // headerCard
             // 
-            button1.Location = new Point(328, 337);
-            button1.Name = "button1";
-            button1.Size = new Size(90, 23);
-            button1.TabIndex = 1;
-            button1.Text = "Déconnexion";
-            button1.UseVisualStyleBackColor = true;
-            button1.Click += button1_Click;
-            // 
-            // AjoutCommande
-            // 
-            AjoutCommande.Location = new Point(285, 182);
-            AjoutCommande.Name = "AjoutCommande";
-            AjoutCommande.Size = new Size(166, 44);
-            AjoutCommande.TabIndex = 3;
-            AjoutCommande.Text = "Commandes non préparées";
-            AjoutCommande.UseVisualStyleBackColor = true;
-            AjoutCommande.Click += AjoutCommande_Click;
+            headerCard.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
+            headerCard.BackColor = Color.White;
+            headerCard.BorderStyle = BorderStyle.FixedSingle;
+            headerCard.Controls.Add(labelv);
+            headerCard.Controls.Add(pageSubtitle);
+            headerCard.Controls.Add(roleBadgeLabel);
+            headerCard.Location = new Point(41, 35);
+            headerCard.Name = "headerCard";
+            headerCard.Size = new Size(1264, 104);
+            headerCard.TabIndex = 0;
             // 
             // labelv
             // 
-            labelv.AutoSize = true;
-            labelv.Location = new Point(328, 73);
+            labelv.Font = new Font("Segoe UI", 22F, FontStyle.Bold);
+            labelv.ForeColor = Color.FromArgb(24, 28, 22);
+            labelv.Location = new Point(24, 0);
             labelv.Name = "labelv";
-            labelv.RightToLeft = RightToLeft.Yes;
-            labelv.Size = new Size(79, 15);
-            labelv.TabIndex = 5;
-            labelv.Text = "Page Vendeur";
+            labelv.Size = new Size(560, 58);
+            labelv.TabIndex = 0;
+            labelv.Text = "Page vendeur";
+            // 
+            // pageSubtitle
+            // 
+            pageSubtitle.Font = new Font("Segoe UI", 10.5F);
+            pageSubtitle.ForeColor = Color.FromArgb(100, 110, 98);
+            pageSubtitle.Location = new Point(24, 58);
+            pageSubtitle.Name = "pageSubtitle";
+            pageSubtitle.Size = new Size(620, 24);
+            pageSubtitle.TabIndex = 1;
+            pageSubtitle.Text = "Gérez les commandes de votre fromagerie.";
+            // 
+            // roleBadgeLabel
+            // 
+            roleBadgeLabel.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            roleBadgeLabel.BackColor = Color.FromArgb(250, 251, 249);
+            roleBadgeLabel.BorderStyle = BorderStyle.FixedSingle;
+            roleBadgeLabel.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            roleBadgeLabel.ForeColor = Color.FromArgb(35, 42, 32);
+            roleBadgeLabel.Location = new Point(1068, 24);
+            roleBadgeLabel.Name = "roleBadgeLabel";
+            roleBadgeLabel.Size = new Size(170, 36);
+            roleBadgeLabel.TabIndex = 2;
+            roleBadgeLabel.Text = "🏪  Vendeur";
+            roleBadgeLabel.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // cardCommande
+            // 
+            cardCommande.BackColor = Color.White;
+            cardCommande.BorderStyle = BorderStyle.FixedSingle;
+            cardCommande.Controls.Add(accentCommande);
+            cardCommande.Controls.Add(commandeTitle);
+            cardCommande.Controls.Add(commandeDesc);
+            cardCommande.Controls.Add(AjoutCommande);
+            cardCommande.Location = new Point(775, 224);
+            cardCommande.Name = "cardCommande";
+            cardCommande.Size = new Size(458, 232);
+            cardCommande.TabIndex = 1;
+            // 
+            // accentCommande
+            // 
+            accentCommande.BackColor = Color.FromArgb(241, 187, 30);
+            accentCommande.Dock = DockStyle.Top;
+            accentCommande.Location = new Point(0, 0);
+            accentCommande.Name = "accentCommande";
+            accentCommande.Size = new Size(456, 6);
+            accentCommande.TabIndex = 0;
+            // 
+            // commandeTitle
+            // 
+            commandeTitle.Font = new Font("Segoe UI", 14F, FontStyle.Bold);
+            commandeTitle.ForeColor = Color.FromArgb(24, 28, 22);
+            commandeTitle.Location = new Point(24, 24);
+            commandeTitle.Name = "commandeTitle";
+            commandeTitle.Size = new Size(408, 30);
+            commandeTitle.TabIndex = 1;
+            commandeTitle.Text = "📦  Commandes non préparées";
+            // 
+            // commandeDesc
+            // 
+            commandeDesc.Font = new Font("Segoe UI", 10F);
+            commandeDesc.ForeColor = Color.FromArgb(100, 110, 98);
+            commandeDesc.Location = new Point(24, 62);
+            commandeDesc.Name = "commandeDesc";
+            commandeDesc.Size = new Size(408, 56);
+            commandeDesc.TabIndex = 2;
+            commandeDesc.Text = "Consultez les commandes reçues et accédez à leur préparation.";
+            // 
+            // AjoutCommande
+            // 
+            AjoutCommande.BackColor = Color.FromArgb(92, 134, 48);
+            AjoutCommande.Cursor = Cursors.Hand;
+            AjoutCommande.FlatAppearance.BorderSize = 0;
+            AjoutCommande.FlatStyle = FlatStyle.Flat;
+            AjoutCommande.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
+            AjoutCommande.ForeColor = Color.White;
+            AjoutCommande.Location = new Point(24, 156);
+            AjoutCommande.Name = "AjoutCommande";
+            AjoutCommande.Size = new Size(280, 48);
+            AjoutCommande.TabIndex = 3;
+            AjoutCommande.Text = "Commandes non préparées";
+            AjoutCommande.UseVisualStyleBackColor = false;
+            AjoutCommande.Click += AjoutCommande_Click;
+            // 
+            // button1
+            // 
+            button1.BackColor = Color.FromArgb(65, 103, 39);
+            button1.Cursor = Cursors.Hand;
+            button1.FlatAppearance.BorderColor = Color.FromArgb(166, 192, 143);
+            button1.FlatStyle = FlatStyle.Flat;
+            button1.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
+            button1.ForeColor = Color.White;
+            button1.Location = new Point(50, 616);
+            button1.Name = "button1";
+            button1.Size = new Size(190, 48);
+            button1.TabIndex = 3;
+            button1.Text = "←  Déconnexion";
+            button1.UseVisualStyleBackColor = false;
+            button1.Click += button1_Click;
+            // 
+            // brandLogo
+            // 
+            brandLogo.BackColor = Color.Transparent;
+            brandLogo.Image = Properties.Resources.brandlogo;
+            brandLogo.Location = new Point(224, 194);
+            brandLogo.Name = "brandLogo";
+            brandLogo.Size = new Size(374, 315);
+            brandLogo.SizeMode = PictureBoxSizeMode.Zoom;
+            brandLogo.TabIndex = 4;
+            brandLogo.TabStop = false;
             // 
             // PageVendeur
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
-            AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
-            Controls.Add(labelv);
-            Controls.Add(AjoutCommande);
-            Controls.Add(button1);
-            Controls.Add(labelVendeur);
+            AutoScaleMode = AutoScaleMode.None;
+            BackColor = Color.FromArgb(250, 251, 249);
+            ClientSize = new Size(1337, 809);
+            Controls.Add(mainPanel);
+            Font = new Font("Segoe UI", 10F);
+            MinimumSize = new Size(1100, 720);
             Name = "PageVendeur";
-            Text = "PageVendeur";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "Page vendeur";
             Load += PageVendeur_Load;
+            mainPanel.ResumeLayout(false);
+            headerCard.ResumeLayout(false);
+            cardCommande.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)brandLogo).EndInit();
             ResumeLayout(false);
-            PerformLayout();
         }
 
-        #endregion
-
-        private Label labelVendeur;
-        private Button button1;
-        private Button AjoutCommande;
-        private Label labelv;
+        private PictureBox brandLogo;
     }
 }

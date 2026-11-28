@@ -109,7 +109,7 @@ namespace Fromagerie
 
         private void button1_Click(object sender, EventArgs e)
         {
-            PageLivreur page = new PageLivreur();
+            Form1 page = new Form1();
             page.Show();
             this.Hide();
         }
@@ -218,6 +218,13 @@ namespace Fromagerie
         private void navLivrees_Click(object sender, EventArgs e)
         {
             commandeslivrees page = new commandeslivrees();
+            page.Show();
+            this.Hide();
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            FinaliserCommandes page = new FinaliserCommandes();
             page.Show();
             this.Hide();
         }

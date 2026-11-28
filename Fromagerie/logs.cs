@@ -162,5 +162,19 @@ namespace Fromagerie
         {
 
         }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            FinaliserCommandes page = new FinaliserCommandes();
+            page.Show();
+            this.Hide();
+        }
+
+        private void navCommandes_Click(object sender, EventArgs e)
+        {
+            VueCommande page = new VueCommande();
+            page.Show();
+            this.Hide();
+        }
     }
 }

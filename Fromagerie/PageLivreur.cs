@@ -35,5 +35,22 @@ namespace Fromagerie
             page.Show();
             this.Close();
         }
+
+        private void PageLivreur_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void infoText_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            Form1 page = new Form1();
+            page.Show();
+            this.Hide();
+        }
     }
 }

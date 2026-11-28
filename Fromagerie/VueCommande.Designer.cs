@@ -73,6 +73,7 @@ namespace Fromagerie
             livrerlescommandes = new Button();
             NomLivreur = new ComboBox();
             sidebar = new Panel();
+            button2 = new Button();
             logo = new Label();
             logoTitle = new Label();
             logoSubtitle = new Label();
@@ -156,7 +157,7 @@ namespace Fromagerie
             button1.Name = "button1";
             button1.Size = new Size(276, 52);
             button1.TabIndex = 14;
-            button1.Text = "←  Revenir sur la page livreur";
+            button1.Text = "←  Déconnexion";
             button1.UseVisualStyleBackColor = false;
             button1.Click += button1_Click;
             // 
@@ -207,6 +208,7 @@ namespace Fromagerie
             // 
             sidebar.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             sidebar.BackColor = Color.FromArgb(65, 103, 39);
+            sidebar.Controls.Add(button2);
             sidebar.Controls.Add(logo);
             sidebar.Controls.Add(logoTitle);
             sidebar.Controls.Add(logoSubtitle);
@@ -226,6 +228,24 @@ namespace Fromagerie
             sidebar.Name = "sidebar";
             sidebar.Size = new Size(316, 924);
             sidebar.TabIndex = 0;
+            // 
+            // button2
+            // 
+            button2.BackColor = Color.FromArgb(65, 103, 39);
+            button2.Cursor = Cursors.Hand;
+            button2.FlatAppearance.BorderSize = 0;
+            button2.FlatStyle = FlatStyle.Flat;
+            button2.Font = new Font("Segoe UI", 11.5F);
+            button2.ForeColor = Color.White;
+            button2.Location = new Point(20, 461);
+            button2.Name = "button2";
+            button2.Padding = new Padding(14, 0, 0, 0);
+            button2.Size = new Size(278, 44);
+            button2.TabIndex = 18;
+            button2.Text = "⏳  Non préparé";
+            button2.TextAlign = ContentAlignment.MiddleLeft;
+            button2.UseVisualStyleBackColor = false;
+            button2.Click += button2_Click;
             // 
             // logo
             // 
@@ -367,7 +387,7 @@ namespace Fromagerie
             commandesLabel.BackColor = Color.Transparent;
             commandesLabel.Font = new Font("Segoe UI", 8.5F, FontStyle.Bold);
             commandesLabel.ForeColor = Color.FromArgb(182, 206, 162);
-            commandesLabel.Location = new Point(22, 412);
+            commandesLabel.Location = new Point(20, 422);
             commandesLabel.Name = "commandesLabel";
             commandesLabel.Size = new Size(260, 20);
             commandesLabel.TabIndex = 10;
@@ -381,7 +401,7 @@ namespace Fromagerie
             actifPrepareesBtn.FlatStyle = FlatStyle.Flat;
             actifPrepareesBtn.Font = new Font("Segoe UI", 11.5F, FontStyle.Bold);
             actifPrepareesBtn.ForeColor = Color.FromArgb(49, 83, 29);
-            actifPrepareesBtn.Location = new Point(20, 440);
+            actifPrepareesBtn.Location = new Point(20, 531);
             actifPrepareesBtn.Name = "actifPrepareesBtn";
             actifPrepareesBtn.Padding = new Padding(14, 0, 0, 0);
             actifPrepareesBtn.Size = new Size(290, 46);
@@ -398,7 +418,7 @@ namespace Fromagerie
             navLivraison.FlatStyle = FlatStyle.Flat;
             navLivraison.Font = new Font("Segoe UI", 11.5F);
             navLivraison.ForeColor = Color.White;
-            navLivraison.Location = new Point(20, 492);
+            navLivraison.Location = new Point(20, 583);
             navLivraison.Name = "navLivraison";
             navLivraison.Padding = new Padding(14, 0, 0, 0);
             navLivraison.Size = new Size(276, 44);
@@ -416,7 +436,7 @@ namespace Fromagerie
             navLivrees.FlatStyle = FlatStyle.Flat;
             navLivrees.Font = new Font("Segoe UI", 11.5F);
             navLivrees.ForeColor = Color.White;
-            navLivrees.Location = new Point(20, 542);
+            navLivrees.Location = new Point(20, 633);
             navLivrees.Name = "navLivrees";
             navLivrees.Padding = new Padding(14, 0, 0, 0);
             navLivrees.Size = new Size(276, 44);
@@ -454,9 +474,9 @@ namespace Fromagerie
             pageTitle.BackColor = Color.Transparent;
             pageTitle.Font = new Font("Segoe UI", 24F, FontStyle.Bold);
             pageTitle.ForeColor = Color.FromArgb(24, 28, 22);
-            pageTitle.Location = new Point(44, 32);
+            pageTitle.Location = new Point(44, 13);
             pageTitle.Name = "pageTitle";
-            pageTitle.Size = new Size(620, 44);
+            pageTitle.Size = new Size(620, 63);
             pageTitle.TabIndex = 0;
             pageTitle.Text = "Commandes préparées";
             // 
@@ -593,5 +613,7 @@ namespace Fromagerie
         }
 
         #endregion
+
+        private Button button2;
     }
 }

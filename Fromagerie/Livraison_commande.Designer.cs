@@ -71,6 +71,8 @@
             commande = new ComboBox();
             commande_livree = new Button();
             sidebar = new Panel();
+            button2 = new Button();
+            navPreparees = new Button();
             logo = new Label();
             logoTitle = new Label();
             logoSubtitle = new Label();
@@ -162,7 +164,7 @@
             commandes_livreur.Name = "commandes_livreur";
             commandes_livreur.Size = new Size(276, 52);
             commandes_livreur.TabIndex = 13;
-            commandes_livreur.Text = "←  Retour au menu Livreur";
+            commandes_livreur.Text = "←  Déconnexion";
             commandes_livreur.UseVisualStyleBackColor = false;
             commandes_livreur.Click += button1_Click;
             // 
@@ -200,6 +202,8 @@
             // 
             sidebar.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             sidebar.BackColor = Color.FromArgb(65, 103, 39);
+            sidebar.Controls.Add(button2);
+            sidebar.Controls.Add(navPreparees);
             sidebar.Controls.Add(logo);
             sidebar.Controls.Add(logoTitle);
             sidebar.Controls.Add(logoSubtitle);
@@ -218,6 +222,41 @@
             sidebar.Name = "sidebar";
             sidebar.Size = new Size(316, 977);
             sidebar.TabIndex = 0;
+            // 
+            // button2
+            // 
+            button2.BackColor = Color.FromArgb(65, 103, 39);
+            button2.Cursor = Cursors.Hand;
+            button2.FlatAppearance.BorderSize = 0;
+            button2.FlatStyle = FlatStyle.Flat;
+            button2.Font = new Font("Segoe UI", 11.5F);
+            button2.ForeColor = Color.White;
+            button2.Location = new Point(20, 469);
+            button2.Name = "button2";
+            button2.Padding = new Padding(14, 0, 0, 0);
+            button2.Size = new Size(302, 44);
+            button2.TabIndex = 16;
+            button2.Text = "⏳  Non préparé";
+            button2.TextAlign = ContentAlignment.MiddleLeft;
+            button2.UseVisualStyleBackColor = false;
+            button2.Click += button2_Click;
+            // 
+            // navPreparees
+            // 
+            navPreparees.BackColor = Color.FromArgb(65, 103, 39);
+            navPreparees.Cursor = Cursors.Hand;
+            navPreparees.FlatAppearance.BorderSize = 0;
+            navPreparees.FlatStyle = FlatStyle.Flat;
+            navPreparees.Font = new Font("Segoe UI", 11.5F);
+            navPreparees.ForeColor = Color.White;
+            navPreparees.Location = new Point(20, 519);
+            navPreparees.Name = "navPreparees";
+            navPreparees.Padding = new Padding(14, 0, 0, 0);
+            navPreparees.Size = new Size(276, 44);
+            navPreparees.TabIndex = 14;
+            navPreparees.Text = "📦  Préparé";
+            navPreparees.TextAlign = ContentAlignment.MiddleLeft;
+            navPreparees.UseVisualStyleBackColor = false;
             // 
             // logo
             // 
@@ -373,7 +412,7 @@
             actifLivraisonBtn.FlatStyle = FlatStyle.Flat;
             actifLivraisonBtn.Font = new Font("Segoe UI", 11.5F, FontStyle.Bold);
             actifLivraisonBtn.ForeColor = Color.FromArgb(49, 83, 29);
-            actifLivraisonBtn.Location = new Point(20, 450);
+            actifLivraisonBtn.Location = new Point(20, 581);
             actifLivraisonBtn.Name = "actifLivraisonBtn";
             actifLivraisonBtn.Padding = new Padding(14, 0, 0, 0);
             actifLivraisonBtn.Size = new Size(276, 46);
@@ -390,7 +429,7 @@
             navLivrees.FlatStyle = FlatStyle.Flat;
             navLivrees.Font = new Font("Segoe UI", 11.5F);
             navLivrees.ForeColor = Color.White;
-            navLivrees.Location = new Point(20, 502);
+            navLivrees.Location = new Point(20, 646);
             navLivrees.Name = "navLivrees";
             navLivrees.Padding = new Padding(14, 0, 0, 0);
             navLivrees.Size = new Size(276, 44);
@@ -543,5 +582,8 @@
         }
 
         #endregion
+
+        private Button navPreparees;
+        private Button button2;
     }
 }

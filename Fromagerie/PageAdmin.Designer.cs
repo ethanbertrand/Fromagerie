@@ -58,6 +58,7 @@ namespace Fromagerie
             livrees = new Button();
             livraison_ = new Button();
             sidebar = new Panel();
+            button1 = new Button();
             logoTitle = new Label();
             logoSubtitle = new Label();
             separator = new Panel();
@@ -67,6 +68,7 @@ namespace Fromagerie
             logo = new Label();
             mainPanel = new Panel();
             yellowLine = new Panel();
+            navCommandes = new Button();
             inscriptionPanel.SuspendLayout();
             sidebar.SuspendLayout();
             mainPanel.SuspendLayout();
@@ -280,7 +282,7 @@ namespace Fromagerie
             livrees.FlatStyle = FlatStyle.Flat;
             livrees.Font = new Font("Segoe UI", 11.5F);
             livrees.ForeColor = Color.White;
-            livrees.Location = new Point(20, 634);
+            livrees.Location = new Point(20, 730);
             livrees.Name = "livrees";
             livrees.Padding = new Padding(14, 0, 0, 0);
             livrees.Size = new Size(276, 44);
@@ -298,7 +300,7 @@ namespace Fromagerie
             livraison_.FlatStyle = FlatStyle.Flat;
             livraison_.Font = new Font("Segoe UI", 11.5F);
             livraison_.ForeColor = Color.White;
-            livraison_.Location = new Point(20, 584);
+            livraison_.Location = new Point(20, 674);
             livraison_.Name = "livraison_";
             livraison_.Padding = new Padding(14, 0, 0, 0);
             livraison_.Size = new Size(276, 44);
@@ -312,6 +314,8 @@ namespace Fromagerie
             // 
             sidebar.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             sidebar.BackColor = Color.FromArgb(65, 103, 39);
+            sidebar.Controls.Add(navCommandes);
+            sidebar.Controls.Add(button1);
             sidebar.Controls.Add(logoTitle);
             sidebar.Controls.Add(logoSubtitle);
             sidebar.Controls.Add(separator);
@@ -329,6 +333,24 @@ namespace Fromagerie
             sidebar.Name = "sidebar";
             sidebar.Size = new Size(316, 918);
             sidebar.TabIndex = 2;
+            // 
+            // button1
+            // 
+            button1.BackColor = Color.FromArgb(65, 103, 39);
+            button1.Cursor = Cursors.Hand;
+            button1.FlatAppearance.BorderSize = 0;
+            button1.FlatStyle = FlatStyle.Flat;
+            button1.Font = new Font("Segoe UI", 11.5F);
+            button1.ForeColor = Color.White;
+            button1.Location = new Point(20, 574);
+            button1.Name = "button1";
+            button1.Padding = new Padding(14, 0, 0, 0);
+            button1.Size = new Size(278, 44);
+            button1.TabIndex = 16;
+            button1.Text = "⏳  Non préparées";
+            button1.TextAlign = ContentAlignment.MiddleLeft;
+            button1.UseVisualStyleBackColor = false;
+            button1.Click += button1_Click;
             // 
             // logoTitle
             // 
@@ -427,6 +449,24 @@ namespace Fromagerie
             yellowLine.Size = new Size(276, 918);
             yellowLine.TabIndex = 1;
             // 
+            // navCommandes
+            // 
+            navCommandes.BackColor = Color.FromArgb(65, 103, 39);
+            navCommandes.Cursor = Cursors.Hand;
+            navCommandes.FlatAppearance.BorderSize = 0;
+            navCommandes.FlatStyle = FlatStyle.Flat;
+            navCommandes.Font = new Font("Segoe UI", 11.5F);
+            navCommandes.ForeColor = Color.White;
+            navCommandes.Location = new Point(20, 624);
+            navCommandes.Name = "navCommandes";
+            navCommandes.Padding = new Padding(14, 0, 0, 0);
+            navCommandes.Size = new Size(302, 44);
+            navCommandes.TabIndex = 17;
+            navCommandes.Text = "⚙️  Préparées";
+            navCommandes.TextAlign = ContentAlignment.MiddleLeft;
+            navCommandes.UseVisualStyleBackColor = false;
+            navCommandes.Click += navCommandes_Click;
+            // 
             // PageAdmin
             // 
             AutoScaleMode = AutoScaleMode.None;
@@ -465,5 +505,8 @@ namespace Fromagerie
                 e.Graphics.DrawString("👤+", iconFont, iconBrush, new PointF(34, 34));
             }
         }
+
+        private Button button1;
+        private Button navCommandes;
     }
 }

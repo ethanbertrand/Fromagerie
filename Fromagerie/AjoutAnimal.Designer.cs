@@ -45,6 +45,7 @@
         private Button navVendeur;
         private Button actifAnimalBtn;
         private Button navLogs;
+        private Button navCommandes;
         private Button navLivraison;
         private Button navLivrees;
 
@@ -62,6 +63,7 @@
             button1 = new Button();
             retouradmin = new Button();
             sidebar = new Panel();
+            button2 = new Button();
             logo = new Label();
             logoTitle = new Label();
             logoSubtitle = new Label();
@@ -73,15 +75,16 @@
             actifAnimalBtn = new Button();
             navLogs = new Button();
             commandesLabel = new Label();
+            navCommandes = new Button();
             navLivraison = new Button();
             navLivrees = new Button();
             yellowLine = new Panel();
             mainPanel = new Panel();
+            label2 = new Label();
             adminLabel = new Label();
             animalCard = new Panel();
             cardTitle = new Label();
             cardSubtitle = new Label();
-            label2 = new Label();
             sidebar.SuspendLayout();
             mainPanel.SuspendLayout();
             animalCard.SuspendLayout();
@@ -141,7 +144,7 @@
             retouradmin.Location = new Point(20, 845);
             retouradmin.Name = "retouradmin";
             retouradmin.Size = new Size(276, 46);
-            retouradmin.TabIndex = 13;
+            retouradmin.TabIndex = 14;
             retouradmin.Text = "←   Déconnexion";
             retouradmin.UseVisualStyleBackColor = false;
             retouradmin.Click += retouradmin_Click;
@@ -150,6 +153,7 @@
             // 
             sidebar.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             sidebar.BackColor = Color.FromArgb(65, 103, 39);
+            sidebar.Controls.Add(button2);
             sidebar.Controls.Add(logo);
             sidebar.Controls.Add(logoTitle);
             sidebar.Controls.Add(logoSubtitle);
@@ -161,6 +165,7 @@
             sidebar.Controls.Add(actifAnimalBtn);
             sidebar.Controls.Add(navLogs);
             sidebar.Controls.Add(commandesLabel);
+            sidebar.Controls.Add(navCommandes);
             sidebar.Controls.Add(navLivraison);
             sidebar.Controls.Add(navLivrees);
             sidebar.Controls.Add(retouradmin);
@@ -168,6 +173,24 @@
             sidebar.Name = "sidebar";
             sidebar.Size = new Size(316, 918);
             sidebar.TabIndex = 0;
+            // 
+            // button2
+            // 
+            button2.BackColor = Color.FromArgb(65, 103, 39);
+            button2.Cursor = Cursors.Hand;
+            button2.FlatAppearance.BorderSize = 0;
+            button2.FlatStyle = FlatStyle.Flat;
+            button2.Font = new Font("Segoe UI", 11.5F);
+            button2.ForeColor = Color.White;
+            button2.Location = new Point(14, 468);
+            button2.Name = "button2";
+            button2.Padding = new Padding(14, 0, 0, 0);
+            button2.Size = new Size(302, 44);
+            button2.TabIndex = 15;
+            button2.Text = "⏳  Non préparé";
+            button2.TextAlign = ContentAlignment.MiddleLeft;
+            button2.UseVisualStyleBackColor = false;
+            button2.Click += button2_Click;
             // 
             // logo
             // 
@@ -315,6 +338,24 @@
             commandesLabel.TabIndex = 10;
             commandesLabel.Text = "COMMANDES";
             // 
+            // navCommandes
+            // 
+            navCommandes.BackColor = Color.FromArgb(65, 103, 39);
+            navCommandes.Cursor = Cursors.Hand;
+            navCommandes.FlatAppearance.BorderSize = 0;
+            navCommandes.FlatStyle = FlatStyle.Flat;
+            navCommandes.Font = new Font("Segoe UI", 11.5F);
+            navCommandes.ForeColor = Color.White;
+            navCommandes.Location = new Point(14, 522);
+            navCommandes.Name = "navCommandes";
+            navCommandes.Padding = new Padding(14, 0, 0, 0);
+            navCommandes.Size = new Size(302, 44);
+            navCommandes.TabIndex = 11;
+            navCommandes.Text = "⚙️  Préparées";
+            navCommandes.TextAlign = ContentAlignment.MiddleLeft;
+            navCommandes.UseVisualStyleBackColor = false;
+            navCommandes.Click += navCommandes_Click;
+            // 
             // navLivraison
             // 
             navLivraison.BackColor = Color.FromArgb(65, 103, 39);
@@ -323,11 +364,11 @@
             navLivraison.FlatStyle = FlatStyle.Flat;
             navLivraison.Font = new Font("Segoe UI", 11.5F);
             navLivraison.ForeColor = Color.White;
-            navLivraison.Location = new Point(20, 452);
+            navLivraison.Location = new Point(12, 572);
             navLivraison.Name = "navLivraison";
             navLivraison.Padding = new Padding(14, 0, 0, 0);
             navLivraison.Size = new Size(276, 44);
-            navLivraison.TabIndex = 11;
+            navLivraison.TabIndex = 12;
             navLivraison.Text = "🚚  En cours de livraison";
             navLivraison.TextAlign = ContentAlignment.MiddleLeft;
             navLivraison.UseVisualStyleBackColor = false;
@@ -341,11 +382,11 @@
             navLivrees.FlatStyle = FlatStyle.Flat;
             navLivrees.Font = new Font("Segoe UI", 11.5F);
             navLivrees.ForeColor = Color.White;
-            navLivrees.Location = new Point(20, 502);
+            navLivrees.Location = new Point(12, 622);
             navLivrees.Name = "navLivrees";
             navLivrees.Padding = new Padding(14, 0, 0, 0);
             navLivrees.Size = new Size(276, 44);
-            navLivrees.TabIndex = 12;
+            navLivrees.TabIndex = 13;
             navLivrees.Text = "✔  Commandes livrées";
             navLivrees.TextAlign = ContentAlignment.MiddleLeft;
             navLivrees.UseVisualStyleBackColor = false;
@@ -374,6 +415,17 @@
             mainPanel.Size = new Size(1213, 918);
             mainPanel.TabIndex = 2;
             // 
+            // label2
+            // 
+            label2.BackColor = Color.FromArgb(232, 241, 211);
+            label2.Font = new Font("Segoe UI Emoji", 30F);
+            label2.Image = Properties.Resources.brandlogo;
+            label2.Location = new Point(349, 32);
+            label2.Name = "label2";
+            label2.Size = new Size(260, 268);
+            label2.TabIndex = 4;
+            label2.TextAlign = ContentAlignment.MiddleCenter;
+            // 
             // adminLabel
             // 
             adminLabel.Anchor = AnchorStyles.Top | AnchorStyles.Right;
@@ -396,7 +448,7 @@
             animalCard.Controls.Add(cardSubtitle);
             animalCard.Controls.Add(animal);
             animalCard.Controls.Add(button1);
-            animalCard.Location = new Point(239, 452);
+            animalCard.Location = new Point(218, 439);
             animalCard.Name = "animalCard";
             animalCard.Size = new Size(539, 304);
             animalCard.TabIndex = 3;
@@ -423,17 +475,6 @@
             cardSubtitle.TabIndex = 1;
             cardSubtitle.Text = "Saisissez le libellé de l'animal à ajouter.";
             // 
-            // label2
-            // 
-            label2.BackColor = Color.FromArgb(232, 241, 211);
-            label2.Font = new Font("Segoe UI Emoji", 30F);
-            label2.Image = Properties.Resources.brandlogo;
-            label2.Location = new Point(349, 32);
-            label2.Name = "label2";
-            label2.Size = new Size(260, 268);
-            label2.TabIndex = 4;
-            label2.TextAlign = ContentAlignment.MiddleCenter;
-            // 
             // AjoutAnimal
             // 
             AutoScaleMode = AutoScaleMode.None;
@@ -459,5 +500,6 @@
         #endregion
 
         private Label label2;
+        private Button button2;
     }
 }

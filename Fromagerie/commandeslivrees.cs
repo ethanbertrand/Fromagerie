@@ -192,7 +192,7 @@ namespace Fromagerie
 
         private void retouradmin_Click(object sender, EventArgs e)
         {
-            PageAjoutCommande page = new PageAjoutCommande();
+            Form1 page = new Form1();
             page.Show();
             this.Hide();
         }
@@ -212,6 +212,13 @@ namespace Fromagerie
         private void preparation_Click(object sender, EventArgs e)
         {
 
+        }
+
+        private void actifLivreesBtn_Click(object sender, EventArgs e)
+        {
+            Form1 page = new Form1();
+            page.Show();
+            this.Hide();
         }
     }
 }

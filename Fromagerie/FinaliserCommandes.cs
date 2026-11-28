@@ -26,7 +26,7 @@ namespace Fromagerie
         }
 
         // Chargement des commandes depuis MySQL
-        
+
         private void ChargerDonnees()
         {
             try
@@ -244,7 +244,7 @@ namespace Fromagerie
 
         }
 
-        
+
         private void button1_Click(object sender, EventArgs e)
         {
             int idCommande = Convert.ToInt32(NumeroCommande.SelectedValue);
@@ -282,7 +282,33 @@ namespace Fromagerie
 
         private void button2_Click(object sender, EventArgs e)
         {
-            PageVendeur page = new PageVendeur();
+            Form1 page = new Form1();
+            page.Show();
+            this.Hide();
+        }
+
+        private void actifNonPrepareBtn_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void navPreparees_Click(object sender, EventArgs e)
+        {
+            VueCommande page = new VueCommande();
+            page.Show();
+            this.Hide();
+        }
+
+        private void navLivraison_Click(object sender, EventArgs e)
+        {
+            Livraison_commande page = new Livraison_commande();
+            page.Show();
+            this.Hide();
+        }
+
+        private void navLivrees_Click(object sender, EventArgs e)
+        {
+            commandeslivrees page = new commandeslivrees();
             page.Show();
             this.Hide();
         }

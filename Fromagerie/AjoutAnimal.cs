@@ -1,4 +1,5 @@
-﻿using System;
+﻿using MySql.Data.MySqlClient;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -17,20 +18,25 @@ namespace Fromagerie
 
         private void animal_TextChanged(object sender, EventArgs e)
         {
-
-
         }
 
         private void button1_Click(object sender, EventArgs e)
         {
-            string libelle = animal.Text;
-            using (MySql.Data.MySqlClient.MySqlConnection conn = new MySql.Data.MySqlClient.MySqlConnection(Global.ConnectionString))
+            string libelle = animal.Text.Trim();
+
+            if (string.IsNullOrEmpty(libelle))
+            {
+                MessageBox.Show("Veuillez saisir un libellé d'animal.");
+                return;
+            }
+
+            using (MySqlConnection conn = new MySqlConnection(Global.ConnectionString))
             {
                 try
                 {
                     conn.Open();
                     string query = "INSERT INTO Animal(libelle) VALUES (@Libelle)";
-                    using (MySql.Data.MySqlClient.MySqlCommand cmd = new MySql.Data.MySqlClient.MySqlCommand(query, conn))
+                    using (MySqlCommand cmd = new MySqlCommand(query, conn))
                     {
                         cmd.Parameters.AddWithValue("@Libelle", libelle);
 
@@ -39,9 +45,8 @@ namespace Fromagerie
                         if (lignesAffectees > 0)
                         {
                             MessageBox.Show("Enregistrement ajouté avec succès !");
-
+                            animal.Clear();
                         }
-
                     }
                 }
                 catch (Exception ex)
@@ -60,12 +65,10 @@ namespace Fromagerie
 
         private void AjoutAnimal_Load(object sender, EventArgs e)
         {
-
         }
 
         private void actifAnimalBtn_Click(object sender, EventArgs e)
         {
-
         }
 
         private void navInscription_Click(object sender, EventArgs e)
@@ -89,6 +92,13 @@ namespace Fromagerie
             this.Hide();
         }
 
+        private void navCommandes_Click(object sender, EventArgs e)
+        {
+            VueCommande page = new VueCommande();
+            page.Show();
+            this.Hide();
+        }
+
         private void navLivraison_Click(object sender, EventArgs e)
         {
             Livraison_commande page = new Livraison_commande();
@@ -99,6 +109,13 @@ namespace Fromagerie
         private void navLivrees_Click(object sender, EventArgs e)
         {
             commandeslivrees page = new commandeslivrees();
+            page.Show();
+            this.Hide();
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            FinaliserCommandes page = new FinaliserCommandes();
             page.Show();
             this.Hide();
         }
