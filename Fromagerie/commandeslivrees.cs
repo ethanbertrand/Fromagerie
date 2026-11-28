@@ -201,5 +201,17 @@ namespace Fromagerie
         {
 
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            FinaliserCommandes page = new FinaliserCommandes();
+            page.Show();
+            this.Hide();
+        }
+
+        private void preparation_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
