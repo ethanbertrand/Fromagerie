@@ -190,7 +190,7 @@ namespace Fromagerie
 
         }
 
-        
+
 
         private void commandeslivrees_Load(object sender, EventArgs e)
         {
@@ -209,7 +209,9 @@ namespace Fromagerie
 
         }
 
-        private void actifLivreesBtn_Click(object sender, EventArgs e)
+        
+
+        private void button2_Click(object sender, EventArgs e)
         {
             Form1 page = new Form1();
             page.Show();

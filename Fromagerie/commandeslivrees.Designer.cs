@@ -82,6 +82,7 @@
             roleBadgeLabel = new Label();
             tableCard = new Panel();
             cardTitle = new Label();
+            button2 = new Button();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             sidebar.SuspendLayout();
             mainPanel.SuspendLayout();
@@ -141,26 +142,16 @@
             // 
             // retouradmin
             // 
-            retouradmin.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
-            retouradmin.BackColor = Color.FromArgb(65, 103, 39);
-            retouradmin.Cursor = Cursors.Hand;
-            retouradmin.FlatAppearance.BorderColor = Color.FromArgb(166, 192, 143);
-            retouradmin.FlatStyle = FlatStyle.Flat;
-            retouradmin.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
-            retouradmin.ForeColor = Color.White;
-            retouradmin.Location = new Point(20, 895);
-            retouradmin.Margin = new Padding(3, 4, 3, 4);
+            retouradmin.Location = new Point(207, 297);
             retouradmin.Name = "retouradmin";
-            retouradmin.Size = new Size(276, 52);
-            retouradmin.TabIndex = 13;
-            retouradmin.Text = "←  Déconnexion";
-            retouradmin.UseVisualStyleBackColor = false;
-            retouradmin.Click += retouradmin_Click;
+            retouradmin.Size = new Size(75, 23);
+            retouradmin.TabIndex = 16;
             // 
             // sidebar
             // 
             sidebar.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             sidebar.BackColor = Color.FromArgb(65, 103, 39);
+            sidebar.Controls.Add(button2);
             sidebar.Controls.Add(button1);
             sidebar.Controls.Add(preparation);
             sidebar.Controls.Add(logo);
@@ -375,7 +366,7 @@
             actifLivreesBtn.Text = "✔  Commandes livrées";
             actifLivreesBtn.TextAlign = ContentAlignment.MiddleLeft;
             actifLivreesBtn.UseVisualStyleBackColor = false;
-            actifLivreesBtn.Click += actifLivreesBtn_Click;
+            actifLivreesBtn.Click += button2_Click;
             // 
             // yellowLine
             // 
@@ -448,6 +439,23 @@
             cardTitle.TabIndex = 0;
             cardTitle.Text = "📦  Détail des commandes livrées";
             // 
+            // button2
+            // 
+            button2.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            button2.BackColor = Color.FromArgb(65, 103, 39);
+            button2.Cursor = Cursors.Hand;
+            button2.FlatAppearance.BorderColor = Color.FromArgb(166, 192, 143);
+            button2.FlatStyle = FlatStyle.Flat;
+            button2.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            button2.ForeColor = Color.White;
+            button2.Location = new Point(20, 881);
+            button2.Name = "button2";
+            button2.Size = new Size(276, 46);
+            button2.TabIndex = 17;
+            button2.Text = "←   Déconnexion";
+            button2.UseVisualStyleBackColor = false;
+            button2.Click += button2_Click;
+            // 
             // commandeslivrees
             // 
             AutoScaleDimensions = new SizeF(9F, 23F);
@@ -475,5 +483,6 @@
 
         private Button preparation;
         private Button button1;
+        private Button button2;
     }
 }
