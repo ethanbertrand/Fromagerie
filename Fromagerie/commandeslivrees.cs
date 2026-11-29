@@ -190,12 +190,7 @@ namespace Fromagerie
 
         }
 
-        private void retouradmin_Click(object sender, EventArgs e)
-        {
-            Form1 page = new Form1();
-            page.Show();
-            this.Hide();
-        }
+        
 
         private void commandeslivrees_Load(object sender, EventArgs e)
         {
