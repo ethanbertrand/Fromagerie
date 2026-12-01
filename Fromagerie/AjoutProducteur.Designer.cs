@@ -35,71 +35,96 @@
             TelephoneTB = new TextBox();
             AdresseTB = new TextBox();
             EnregistrezB = new Button();
+            ville = new TextBox();
+            villeproducteur = new Label();
             SuspendLayout();
             // 
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(95, 168);
+            label1.Location = new Point(83, 126);
             label1.Name = "label1";
-            label1.Size = new Size(42, 20);
+            label1.Size = new Size(34, 15);
             label1.TabIndex = 0;
             label1.Text = "Nom";
             // 
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(740, 168);
+            label2.Location = new Point(617, 126);
             label2.Name = "label2";
-            label2.Size = new Size(61, 20);
+            label2.Size = new Size(48, 15);
             label2.TabIndex = 1;
             label2.Text = "Adresse";
             // 
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(378, 168);
+            label3.Location = new Point(331, 126);
             label3.Name = "label3";
-            label3.Size = new Size(78, 20);
+            label3.Size = new Size(62, 15);
             label3.TabIndex = 2;
             label3.Text = "Téléphone";
             // 
             // NomTB
             // 
-            NomTB.Location = new Point(56, 215);
+            NomTB.Location = new Point(49, 161);
+            NomTB.Margin = new Padding(3, 2, 3, 2);
             NomTB.Name = "NomTB";
-            NomTB.Size = new Size(151, 27);
+            NomTB.Size = new Size(133, 23);
             NomTB.TabIndex = 3;
             // 
             // TelephoneTB
             // 
-            TelephoneTB.Location = new Point(340, 215);
+            TelephoneTB.Location = new Point(298, 161);
+            TelephoneTB.Margin = new Padding(3, 2, 3, 2);
             TelephoneTB.Name = "TelephoneTB";
-            TelephoneTB.Size = new Size(151, 27);
+            TelephoneTB.Size = new Size(133, 23);
             TelephoneTB.TabIndex = 4;
             // 
             // AdresseTB
             // 
-            AdresseTB.Location = new Point(617, 215);
+            AdresseTB.Location = new Point(557, 161);
+            AdresseTB.Margin = new Padding(3, 2, 3, 2);
             AdresseTB.Name = "AdresseTB";
-            AdresseTB.Size = new Size(334, 27);
+            AdresseTB.Size = new Size(201, 23);
             AdresseTB.TabIndex = 5;
             // 
             // EnregistrezB
             // 
-            EnregistrezB.Location = new Point(453, 455);
+            EnregistrezB.Location = new Point(396, 341);
+            EnregistrezB.Margin = new Padding(3, 2, 3, 2);
             EnregistrezB.Name = "EnregistrezB";
-            EnregistrezB.Size = new Size(94, 29);
+            EnregistrezB.Size = new Size(82, 22);
             EnregistrezB.TabIndex = 6;
             EnregistrezB.Text = "Enregistrez";
             EnregistrezB.UseVisualStyleBackColor = true;
             EnregistrezB.Click += EnregistrezB_Click;
             // 
+            // ville
+            // 
+            ville.Location = new Point(331, 280);
+            ville.Margin = new Padding(3, 2, 3, 2);
+            ville.Name = "ville";
+            ville.Size = new Size(201, 23);
+            ville.TabIndex = 7;
+            // 
+            // villeproducteur
+            // 
+            villeproducteur.AutoSize = true;
+            villeproducteur.Location = new Point(420, 251);
+            villeproducteur.Name = "villeproducteur";
+            villeproducteur.Size = new Size(29, 15);
+            villeproducteur.TabIndex = 8;
+            villeproducteur.Text = "Ville";
+            // 
             // AjoutProducteur
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1018, 885);
+            ClientSize = new Size(891, 664);
+            Controls.Add(villeproducteur);
+            Controls.Add(ville);
             Controls.Add(EnregistrezB);
             Controls.Add(AdresseTB);
             Controls.Add(TelephoneTB);
@@ -107,8 +132,10 @@
             Controls.Add(label3);
             Controls.Add(label2);
             Controls.Add(label1);
+            Margin = new Padding(3, 2, 3, 2);
             Name = "AjoutProducteur";
             Text = "AjoutProducteur";
+            Load += AjoutProducteur_Load;
             ResumeLayout(false);
             PerformLayout();
         }
@@ -122,5 +149,7 @@
         private TextBox TelephoneTB;
         private TextBox AdresseTB;
         private Button EnregistrezB;
+        private TextBox ville;
+        private Label villeproducteur;
     }
 }

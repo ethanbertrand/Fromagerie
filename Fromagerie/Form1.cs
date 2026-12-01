@@ -24,10 +24,25 @@ namespace Fromagerie
 
         }
 
+       
         private void TestMDP_Click(object sender, EventArgs e)
         {
             string saisieUtilisateur = NomTB.Text.Trim();
             string saisieMDP = mdp.Text;
+
+            // Vérification des champs obligatoires
+            if (string.IsNullOrWhiteSpace(saisieUtilisateur) ||
+                string.IsNullOrWhiteSpace(saisieMDP))
+            {
+                MessageBox.Show(
+                    "Veuillez remplir tous les champs avant de vous connecter.",
+                    "Champs obligatoires",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning
+                );
+
+                return;
+            }
 
             try
             {
@@ -41,13 +56,13 @@ namespace Fromagerie
                     string role;
 
                     string querySelect = @"
-                        SELECT Utilisateur.id,
-                               Utilisateur.mdp,
-                               Role.libelle
-                        FROM Utilisateur
-                        LEFT JOIN Role
-                            ON Role.id = Utilisateur.id_1
-                        WHERE Utilisateur.nom = @Nom";
+                SELECT Utilisateur.id,
+                       Utilisateur.mdp,
+                       Role.libelle
+                FROM Utilisateur
+                LEFT JOIN Role
+                    ON Role.id = Utilisateur.id_1
+                WHERE Utilisateur.nom = @Nom";
 
                     using (MySqlCommand cmdSelect =
                            new MySqlCommand(querySelect, conn))
@@ -64,27 +79,32 @@ namespace Fromagerie
                                     "Nom d'utilisateur ou mot de passe incorrect.");
                                 return;
                             }
+
                             idUtilisateur = reader.GetInt32("id");
                             hashStocke = reader.GetString("mdp");
                             role = reader["libelle"].ToString();
                         }
                     }
 
-
+                    // Vérification du mot de passe
                     if (!BCrypt.Net.BCrypt.Verify(saisieMDP, hashStocke))
                     {
                         MessageBox.Show(
                             "Nom d'utilisateur ou mot de passe incorrect.");
                         return;
                     }
+
+                    // Enregistrement de la session
                     Session.IdUtilisateur = idUtilisateur;
                     Session.NomUtilisateur = saisieUtilisateur;
                     Session.Role = role;
+
+                    // Enregistrement de la connexion
                     string queryLog = @"
-                        INSERT INTO Log_utilisateur
-                            (Date_, id_utilisateur)
-                        VALUES
-                            (@DateConnexion, @IdUtilisateur)";
+                INSERT INTO Log_utilisateur
+                    (Date_, id_utilisateur)
+                VALUES
+                    (@DateConnexion, @IdUtilisateur)";
 
                     using (MySqlCommand cmdLog =
                            new MySqlCommand(queryLog, conn))
@@ -98,17 +118,16 @@ namespace Fromagerie
                         cmdLog.ExecuteNonQuery();
                     }
 
-
+                    // Redirection selon le rôle
                     if (role == "Vendeur")
                     {
                         PageVendeur page = new PageVendeur();
                         page.Show();
                         this.Hide();
                     }
-
                     else if (role == "Acheteur")
                     {
-                        PageAjoutCommande page = new PageAjoutCommande();
+                        catalogue page = new catalogue();
                         page.Show();
                         this.Hide();
                     }
@@ -135,6 +154,7 @@ namespace Fromagerie
                 MessageBox.Show("Erreur : " + ex.Message);
             }
         }
+
 
         private void envoiepage_Click(object sender, EventArgs e)
         {
@@ -255,6 +275,11 @@ namespace Fromagerie
         }
 
         private void brandLogo_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Form1_Load_1(object sender, EventArgs e)
         {
 
         }

@@ -81,7 +81,7 @@ namespace Fromagerie
             NomTB.Location = new Point(82, 20);
             NomTB.Name = "NomTB";
             NomTB.PlaceholderText = "Identifiant";
-            NomTB.Size = new Size(510, 38);
+            NomTB.Size = new Size(510, 31);
             NomTB.TabIndex = 1;
             NomTB.TextChanged += Nom_TextChanged;
             // 
@@ -94,7 +94,7 @@ namespace Fromagerie
             mdp.Name = "mdp";
             mdp.PasswordChar = '•';
             mdp.PlaceholderText = "Mot de passe";
-            mdp.Size = new Size(510, 38);
+            mdp.Size = new Size(510, 31);
             mdp.TabIndex = 1;
             mdp.TextChanged += mdp_TextChanged;
             // 
@@ -102,7 +102,7 @@ namespace Fromagerie
             // 
             mdpinscription.Location = new Point(0, 0);
             mdpinscription.Name = "mdpinscription";
-            mdpinscription.Size = new Size(100, 27);
+            mdpinscription.Size = new Size(100, 23);
             mdpinscription.TabIndex = 0;
             mdpinscription.Visible = false;
             // 
@@ -260,7 +260,7 @@ namespace Fromagerie
             // 
             // Form1
             // 
-            AutoScaleDimensions = new SizeF(120F, 120F);
+            AutoScaleDimensions = new SizeF(96F, 96F);
             AutoScaleMode = AutoScaleMode.Dpi;
             BackColor = Color.FromArgb(248, 249, 245);
             BackgroundImage = Properties.Resources.Designer__1_;
@@ -272,6 +272,7 @@ namespace Fromagerie
             Name = "Form1";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Connexion - Eure-et-Loir Fromage";
+            Load += Form1_Load_1;
             card.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)brandLogo).EndInit();
             usernamePanel.ResumeLayout(false);

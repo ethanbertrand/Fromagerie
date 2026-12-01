@@ -130,7 +130,7 @@ namespace Fromagerie
             EmailTB.Location = new Point(64, 15);
             EmailTB.Name = "EmailTB";
             EmailTB.PlaceholderText = "Adresse e-mail";
-            EmailTB.Size = new Size(551, 36);
+            EmailTB.Size = new Size(551, 29);
             EmailTB.TabIndex = 0;
             EmailTB.TextChanged += EmailTB_TextChanged;
             // 
@@ -165,7 +165,7 @@ namespace Fromagerie
             mdp.Name = "mdp";
             mdp.PasswordChar = '•';
             mdp.PlaceholderText = "Mot de passe";
-            mdp.Size = new Size(551, 36);
+            mdp.Size = new Size(551, 29);
             mdp.TabIndex = 0;
             // 
             // TestMDP
@@ -212,16 +212,17 @@ namespace Fromagerie
             // 
             mdpinscription.Location = new Point(0, 0);
             mdpinscription.Name = "mdpinscription";
-            mdpinscription.Size = new Size(100, 27);
+            mdpinscription.Size = new Size(100, 23);
             mdpinscription.TabIndex = 0;
             mdpinscription.Visible = false;
             // 
             // Inscription
             // 
-            AutoScaleDimensions = new SizeF(120F, 120F);
+            AutoScaleDimensions = new SizeF(96F, 96F);
             AutoScaleMode = AutoScaleMode.Dpi;
             BackColor = Color.FromArgb(248, 249, 245);
             BackgroundImage = Properties.Resources.Designer__1_;
+            BackgroundImageLayout = ImageLayout.Stretch;
             ClientSize = new Size(1536, 1024);
             Controls.Add(card);
             Font = new Font("Segoe UI", 10F);
@@ -229,6 +230,7 @@ namespace Fromagerie
             Name = "Inscription";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Inscription - Eure-et-Loir Fromage";
+            Load += Inscription_Load;
             card.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)brandLogo).EndInit();
             emailPanel.ResumeLayout(false);

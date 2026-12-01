@@ -16,11 +16,13 @@ namespace Fromagerie
             InitializeComponent();
         }
 
+
         private void TestMDP_Click(object sender, EventArgs e)
         {
             string nom = EmailTB.Text.Trim();
-            string motDePasse = mdpinscription.Text;
+            string motDePasse = mdp.Text;
 
+            // Vérification des champs
             if (string.IsNullOrWhiteSpace(nom) ||
                 string.IsNullOrWhiteSpace(motDePasse))
             {
@@ -28,7 +30,7 @@ namespace Fromagerie
                 return;
             }
 
-            string mdp = BCrypt.Net.BCrypt.HashPassword(
+            string mdpHash = BCrypt.Net.BCrypt.HashPassword(
                 motDePasse, workFactor: 12);
 
             using (MySqlConnection conn =
@@ -42,12 +44,9 @@ namespace Fromagerie
                            new MySqlCommand("VerifierUtilisateur", conn))
                     {
                         cmdVerif.CommandType = CommandType.StoredProcedure;
-
                         cmdVerif.Parameters.AddWithValue("@p_nom", nom);
-
                         cmdVerif.ExecuteNonQuery();
                     }
-
 
                     string query = @"
                 INSERT INTO Utilisateur(nom, mdp, id_1)
@@ -57,35 +56,28 @@ namespace Fromagerie
                            new MySqlCommand(query, conn))
                     {
                         cmd.Parameters.AddWithValue("@Nom", nom);
-                        cmd.Parameters.AddWithValue("@mdp", mdp);
+                        cmd.Parameters.AddWithValue("@mdp", mdpHash);
 
                         int lignesAffectees = cmd.ExecuteNonQuery();
 
                         if (lignesAffectees > 0)
                         {
-                            MessageBox.Show(
-                                "Enregistrement ajouté avec succès !");
+                            MessageBox.Show("Inscription réussie !");
 
                             EmailTB.Clear();
-                            mdpinscription.Clear();
+                            mdp.Clear();
                         }
                     }
                 }
                 catch (MySqlException ex)
                 {
-                    if (ex.SqlState == "45000")
+                    if (ex.SqlState == "45000" || ex.Number == 1062)
                     {
-                        MessageBox.Show(
-                            "Ce nom d'utilisateur existe déjà !");
-                    }
-                    else if (ex.Number == 1062)
-                    {
-                        MessageBox.Show(
-                            "Ce nom d'utilisateur existe déjà !");
+                        MessageBox.Show("Ce nom d'utilisateur existe déjà !");
                     }
                     else
                     {
-                        MessageBox.Show("Inscription refusée : " + ex.Message);
+                        MessageBox.Show("Erreur MySQL : " + ex.Message);
                     }
                 }
                 catch (Exception ex)
@@ -94,6 +86,7 @@ namespace Fromagerie
                 }
             }
         }
+
 
 
         private void textBox2_TextChanged(object sender, EventArgs e)
@@ -123,6 +116,9 @@ namespace Fromagerie
             this.Close();
         }
 
-        
+        private void Inscription_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

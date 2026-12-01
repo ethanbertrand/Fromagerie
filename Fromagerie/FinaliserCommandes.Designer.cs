@@ -181,7 +181,7 @@
             // 
             // RoleVendeur
             // 
-            RoleVendeur.BackColor = Color.White;
+            RoleVendeur.BackColor = Color.LightGray;
             RoleVendeur.DropDownStyle = ComboBoxStyle.DropDownList;
             RoleVendeur.FlatStyle = FlatStyle.Flat;
             RoleVendeur.Font = new Font("Segoe UI", 10.5F);
@@ -189,13 +189,13 @@
             RoleVendeur.FormattingEnabled = true;
             RoleVendeur.Location = new Point(24, 98);
             RoleVendeur.Name = "RoleVendeur";
-            RoleVendeur.Size = new Size(250, 31);
+            RoleVendeur.Size = new Size(250, 27);
             RoleVendeur.TabIndex = 3;
             RoleVendeur.SelectedIndexChanged += RoleVendeur_SelectedIndexChanged;
             // 
             // NumeroCommande
             // 
-            NumeroCommande.BackColor = Color.White;
+            NumeroCommande.BackColor = Color.LightGray;
             NumeroCommande.DropDownStyle = ComboBoxStyle.DropDownList;
             NumeroCommande.FlatStyle = FlatStyle.Flat;
             NumeroCommande.Font = new Font("Segoe UI", 10.5F);
@@ -203,7 +203,7 @@
             NumeroCommande.FormattingEnabled = true;
             NumeroCommande.Location = new Point(304, 98);
             NumeroCommande.Name = "NumeroCommande";
-            NumeroCommande.Size = new Size(210, 31);
+            NumeroCommande.Size = new Size(210, 27);
             NumeroCommande.TabIndex = 5;
             NumeroCommande.SelectedIndexChanged += NumeroCommande_SelectedIndexChanged;
             // 
@@ -333,6 +333,7 @@
             navInscription.Text = "👤+  Inscription utilisateur";
             navInscription.TextAlign = ContentAlignment.MiddleLeft;
             navInscription.UseVisualStyleBackColor = false;
+            navInscription.Click += navInscription_Click;
             // 
             // gestionLabel
             // 
@@ -361,6 +362,7 @@
             navAnimal.Text = "🐄  Ajouter Animal";
             navAnimal.TextAlign = ContentAlignment.MiddleLeft;
             navAnimal.UseVisualStyleBackColor = false;
+            navAnimal.Click += navAnimal_Click;
             // 
             // navLogs
             // 
@@ -378,6 +380,7 @@
             navLogs.Text = "📄  Afficher les logs";
             navLogs.TextAlign = ContentAlignment.MiddleLeft;
             navLogs.UseVisualStyleBackColor = false;
+            navLogs.Click += navLogs_Click;
             // 
             // commandesLabel
             // 
@@ -484,6 +487,7 @@
             mainPanel.Name = "mainPanel";
             mainPanel.Size = new Size(1176, 916);
             mainPanel.TabIndex = 2;
+            mainPanel.Paint += mainPanel_Paint;
             // 
             // pageSubtitle
             // 

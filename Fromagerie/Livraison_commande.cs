@@ -16,10 +16,13 @@ namespace Fromagerie
             this.Load += Livraison_commande_Load;
         }
 
+        
         private void Livraison_commande_Load(object sender, EventArgs e)
         {
             ChargerDonnees();
+            GererBouton();
         }
+
 
         private void ChargerDonnees()
         {
@@ -66,7 +69,7 @@ namespace Fromagerie
                         dataGridView1.Rows.Clear();
                         dataGridView1.Columns.Clear();
 
-                        dataGridView1.Columns.Add("IdCommande", "ID commande");
+                        dataGridView1.Columns.Add("IdCommande", "N° de commande");
                         dataGridView1.Columns.Add("PrixTotal", "Prix total");
                         dataGridView1.Columns.Add("Client", "Client");
                         dataGridView1.Columns.Add("Vendeur", "Vendeur");
@@ -227,6 +230,33 @@ namespace Fromagerie
             FinaliserCommandes page = new FinaliserCommandes();
             page.Show();
             this.Hide();
+        }
+
+        private void navPreparees_Click(object sender, EventArgs e)
+        {
+            VueCommande page = new VueCommande();
+            page.Show();
+            this.Hide();
+        }
+
+        private void sidebar_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void GererBouton()
+        {
+
+            // Acheteur
+            if (Session.Role == "Acheteur")
+            {
+                navLogs.Visible = false;
+                navAnimal.Visible = false;
+                navInscription.Visible = false;
+                comptesLabel.Visible = false;
+                gestionLabel.Visible = false;
+
+            }
         }
     }
 }

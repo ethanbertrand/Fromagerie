@@ -1,4 +1,5 @@
 ﻿
+using Microsoft.VisualBasic.Logging;
 using MySql.Data.MySqlClient;
 using System;
 using System.Data;
@@ -14,7 +15,6 @@ namespace Fromagerie
             RemplirCBid();
             RemplirCBCommande();
 
-
             // Chargement automatique
             this.Load += FinaliserCommandes_Load;
         }
@@ -22,11 +22,11 @@ namespace Fromagerie
         // Chargement du formulaire
         private void FinaliserCommandes_Load(object sender, EventArgs e)
         {
+            GererBouton();
             ChargerDonnees();
         }
 
         // Chargement des commandes depuis MySQL
-
         private void ChargerDonnees()
         {
             try
@@ -81,7 +81,7 @@ namespace Fromagerie
                             dataGridView1.Rows.Clear();
                             dataGridView1.Columns.Clear();
 
-                            dataGridView1.Columns.Add("IdCommande", "ID commande");
+                            dataGridView1.Columns.Add("IdCommande", "Numéro commande");
                             dataGridView1.Columns.Add("PrixTotal", "Prix total");
                             dataGridView1.Columns.Add("Fromage", "Fromage");
                             dataGridView1.Columns.Add("Quantite", "Quantité");
@@ -244,7 +244,6 @@ namespace Fromagerie
 
         }
 
-
         private void button1_Click(object sender, EventArgs e)
         {
             int idCommande = Convert.ToInt32(NumeroCommande.SelectedValue);
@@ -311,6 +310,64 @@ namespace Fromagerie
             commandeslivrees page = new commandeslivrees();
             page.Show();
             this.Hide();
+        }
+
+        private void navLogs_Click(object sender, EventArgs e)
+        {
+            logs page = new logs();
+            page.Show();
+            this.Hide();
+        }
+
+        private void navAnimal_Click(object sender, EventArgs e)
+        {
+            AjoutAnimal page = new AjoutAnimal();
+            page.Show();
+            this.Hide();
+        }
+
+        private void navInscription_Click(object sender, EventArgs e)
+        {
+            PageAdmin page = new PageAdmin();
+            page.Show();
+            this.Hide();
+        }
+
+        private void mainPanel_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void GererBouton()
+        {
+            
+
+            // Vendeur
+            if (Session.Role == "Vendeur")
+            {
+                navInscription.Visible = false;
+                navAnimal.Visible = false;
+                navLogs.Visible = false;
+                navPreparees.Visible = false;
+                navLivrees.Visible = false;
+                navLivraison.Visible = false;
+                comptesLabel.Visible = false;
+                gestionLabel.Visible = false;
+
+            }
+
+            // Acheteur
+            else if (Session.Role == "Acheteur")
+            {
+                navInscription.Visible = false;
+                navAnimal.Visible = false;
+                navLogs.Visible = false;
+                comptesLabel.Visible = false;
+                gestionLabel.Visible = false;
+                actionCard.Visible = false;
+                comptesLabel.Visible = false;
+                gestionLabel.Visible = false;
+            }
         }
     }
 }

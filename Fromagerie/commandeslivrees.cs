@@ -1,5 +1,4 @@
-﻿
-using MySql.Data.MySqlClient;
+﻿using MySql.Data.MySqlClient;
 using System;
 using System.Data;
 using System.Drawing;
@@ -12,7 +11,7 @@ namespace Fromagerie
         public commandeslivrees()
         {
             InitializeComponent();
-            this.Load += Livraison_commande_Load;
+            this.Load += commandeslivrees_Load;
         }
 
         private void Livraison_commande_Load(object sender, EventArgs e)
@@ -190,11 +189,10 @@ namespace Fromagerie
 
         }
 
-
-
         private void commandeslivrees_Load(object sender, EventArgs e)
         {
-
+            GererBouton();
+            ChargerDonnees();
         }
 
         private void button1_Click(object sender, EventArgs e)
@@ -206,16 +204,65 @@ namespace Fromagerie
 
         private void preparation_Click(object sender, EventArgs e)
         {
-
+            VueCommande page = new VueCommande();
+            page.Show();
+            this.Hide();
         }
 
-        
 
-        private void button2_Click(object sender, EventArgs e)
+        private void navLivraison_Click(object sender, EventArgs e)
+        {
+            Livraison_commande page = new Livraison_commande();
+            page.Show();
+            this.Hide();
+        }
+
+        private void navLogs_Click(object sender, EventArgs e)
+        {
+            logs page = new logs();
+            page.Show();
+            this.Hide();
+        }
+
+        private void navAnimal_Click(object sender, EventArgs e)
+        {
+            AjoutAnimal page = new AjoutAnimal();
+            page.Show();
+            this.Hide();
+        }
+
+        private void navInscription_Click(object sender, EventArgs e)
         {
             Form1 page = new Form1();
             page.Show();
             this.Hide();
+        }
+
+        private void GererBouton()
+        {
+
+            // Acheteur
+            if (Session.Role == "Acheteur")
+            {
+                navLogs.Visible = false;
+                navAnimal.Visible = false;
+                navInscription.Visible = false;
+                comptesLabel.Visible = false;
+                gestionLabel.Visible = false;
+
+            }
+        }
+
+        private void deconnexion_Click(object sender, EventArgs e)
+        {
+            Form1 page = new Form1();
+            page.Show();
+            this.Hide();
+        }
+
+        private void actifNonPrepareBtn_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

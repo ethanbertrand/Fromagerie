@@ -22,7 +22,10 @@ namespace Fromagerie
         private void VueCommande_Load(object sender, EventArgs e)
         {
             ChargerDonnees();
+            Gerervue();
         }
+
+
 
         // Charger les commandes dans le DataGridView
         private void ChargerDonnees()
@@ -344,6 +347,39 @@ namespace Fromagerie
             FinaliserCommandes page = new FinaliserCommandes();
             page.Show();
             this.Hide();
+        }
+
+        private void sidebar_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void Gerervue()
+        {
+
+            // Acheteur
+            if (Session.Role == "Acheteur")
+            {
+                navLogs.Visible = false;
+                navAnimal.Visible = false;
+                navInscription.Visible = false;
+                comptesLabel.Visible = false;
+                gestionLabel.Visible = false;
+                actionCard.Visible = false;
+
+
+
+            }
+        }
+
+        private void actifPrepareesBtn_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void mainPanel_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }

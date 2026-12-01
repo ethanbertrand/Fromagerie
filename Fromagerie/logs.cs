@@ -34,7 +34,7 @@ namespace Fromagerie
 
                     string query = @"
                         SELECT
-                            Log_utilisateur.Date_  AS Date_de_Connexion,
+                            Log_utilisateur.Date_  AS ""Date et heure de Connexion"",
                             Utilisateur.nom AS Utilisateur,
                             Role.libelle As Role
                         FROM Log_utilisateur

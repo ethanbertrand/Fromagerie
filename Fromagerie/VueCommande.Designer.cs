@@ -63,9 +63,9 @@ namespace Fromagerie
         /// </summary>
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle4 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle5 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle6 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
             dataGridView1 = new DataGridView();
             button1 = new Button();
             idComamnde = new ComboBox();
@@ -107,31 +107,31 @@ namespace Fromagerie
             // 
             // dataGridView1
             // 
-            dataGridViewCellStyle4.BackColor = Color.FromArgb(248, 250, 246);
-            dataGridView1.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle4;
+            dataGridViewCellStyle1.BackColor = Color.FromArgb(248, 250, 246);
+            dataGridView1.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
             dataGridView1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             dataGridView1.BackgroundColor = Color.White;
             dataGridView1.BorderStyle = BorderStyle.None;
             dataGridView1.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
             dataGridView1.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle5.BackColor = Color.FromArgb(65, 103, 39);
-            dataGridViewCellStyle5.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
-            dataGridViewCellStyle5.ForeColor = Color.White;
-            dataGridViewCellStyle5.Padding = new Padding(10, 0, 10, 0);
-            dataGridViewCellStyle5.SelectionBackColor = Color.FromArgb(65, 103, 39);
-            dataGridViewCellStyle5.SelectionForeColor = Color.White;
-            dataGridView1.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle5;
+            dataGridViewCellStyle2.BackColor = Color.FromArgb(65, 103, 39);
+            dataGridViewCellStyle2.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
+            dataGridViewCellStyle2.ForeColor = Color.White;
+            dataGridViewCellStyle2.Padding = new Padding(10, 0, 10, 0);
+            dataGridViewCellStyle2.SelectionBackColor = Color.FromArgb(65, 103, 39);
+            dataGridViewCellStyle2.SelectionForeColor = Color.White;
+            dataGridView1.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
             dataGridView1.ColumnHeadersHeight = 42;
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
-            dataGridViewCellStyle6.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle6.BackColor = Color.White;
-            dataGridViewCellStyle6.Font = new Font("Segoe UI", 10F);
-            dataGridViewCellStyle6.ForeColor = Color.FromArgb(35, 42, 32);
-            dataGridViewCellStyle6.Padding = new Padding(10, 0, 10, 0);
-            dataGridViewCellStyle6.SelectionBackColor = Color.FromArgb(232, 241, 211);
-            dataGridViewCellStyle6.SelectionForeColor = Color.FromArgb(49, 83, 29);
-            dataGridViewCellStyle6.WrapMode = DataGridViewTriState.False;
-            dataGridView1.DefaultCellStyle = dataGridViewCellStyle6;
+            dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = Color.White;
+            dataGridViewCellStyle3.Font = new Font("Segoe UI", 10F);
+            dataGridViewCellStyle3.ForeColor = Color.FromArgb(35, 42, 32);
+            dataGridViewCellStyle3.Padding = new Padding(10, 0, 10, 0);
+            dataGridViewCellStyle3.SelectionBackColor = Color.FromArgb(232, 241, 211);
+            dataGridViewCellStyle3.SelectionForeColor = Color.FromArgb(49, 83, 29);
+            dataGridViewCellStyle3.WrapMode = DataGridViewTriState.False;
+            dataGridView1.DefaultCellStyle = dataGridViewCellStyle3;
             dataGridView1.EnableHeadersVisualStyles = false;
             dataGridView1.GridColor = Color.FromArgb(234, 238, 231);
             dataGridView1.Location = new Point(24, 78);
@@ -161,7 +161,7 @@ namespace Fromagerie
             // 
             // idComamnde
             // 
-            idComamnde.BackColor = Color.White;
+            idComamnde.BackColor = Color.LightGray;
             idComamnde.DropDownStyle = ComboBoxStyle.DropDownList;
             idComamnde.FlatStyle = FlatStyle.Flat;
             idComamnde.Font = new Font("Segoe UI", 11F);
@@ -169,7 +169,7 @@ namespace Fromagerie
             idComamnde.FormattingEnabled = true;
             idComamnde.Location = new Point(24, 104);
             idComamnde.Name = "idComamnde";
-            idComamnde.Size = new Size(180, 33);
+            idComamnde.Size = new Size(180, 28);
             idComamnde.TabIndex = 3;
             // 
             // livrerlescommandes
@@ -190,7 +190,7 @@ namespace Fromagerie
             // 
             // NomLivreur
             // 
-            NomLivreur.BackColor = Color.White;
+            NomLivreur.BackColor = Color.LightGray;
             NomLivreur.DropDownStyle = ComboBoxStyle.DropDownList;
             NomLivreur.FlatStyle = FlatStyle.Flat;
             NomLivreur.Font = new Font("Segoe UI", 11F);
@@ -198,7 +198,7 @@ namespace Fromagerie
             NomLivreur.FormattingEnabled = true;
             NomLivreur.Location = new Point(224, 104);
             NomLivreur.Name = "NomLivreur";
-            NomLivreur.Size = new Size(240, 33);
+            NomLivreur.Size = new Size(240, 28);
             NomLivreur.TabIndex = 5;
             NomLivreur.SelectedIndexChanged += livreurcommande_SelectedIndexChanged;
             // 
@@ -225,6 +225,7 @@ namespace Fromagerie
             sidebar.Name = "sidebar";
             sidebar.Size = new Size(316, 924);
             sidebar.TabIndex = 0;
+            sidebar.Paint += sidebar_Paint;
             // 
             // button2
             // 
@@ -234,7 +235,7 @@ namespace Fromagerie
             button2.FlatStyle = FlatStyle.Flat;
             button2.Font = new Font("Segoe UI", 11.5F);
             button2.ForeColor = Color.White;
-            button2.Location = new Point(20, 461);
+            button2.Location = new Point(20, 471);
             button2.Name = "button2";
             button2.Padding = new Padding(14, 0, 0, 0);
             button2.Size = new Size(278, 44);
@@ -366,7 +367,7 @@ namespace Fromagerie
             commandesLabel.BackColor = Color.Transparent;
             commandesLabel.Font = new Font("Segoe UI", 8.5F, FontStyle.Bold);
             commandesLabel.ForeColor = Color.FromArgb(182, 206, 162);
-            commandesLabel.Location = new Point(20, 422);
+            commandesLabel.Location = new Point(20, 438);
             commandesLabel.Name = "commandesLabel";
             commandesLabel.Size = new Size(260, 20);
             commandesLabel.TabIndex = 10;
@@ -388,6 +389,7 @@ namespace Fromagerie
             actifPrepareesBtn.Text = "📦  Commandes préparées";
             actifPrepareesBtn.TextAlign = ContentAlignment.MiddleLeft;
             actifPrepareesBtn.UseVisualStyleBackColor = false;
+            actifPrepareesBtn.Click += actifPrepareesBtn_Click;
             // 
             // navLivraison
             // 
@@ -447,6 +449,7 @@ namespace Fromagerie
             mainPanel.Name = "mainPanel";
             mainPanel.Size = new Size(1007, 924);
             mainPanel.TabIndex = 2;
+            mainPanel.Paint += mainPanel_Paint;
             // 
             // pageTitle
             // 
@@ -503,7 +506,7 @@ namespace Fromagerie
             cardTitle.ForeColor = Color.FromArgb(24, 28, 22);
             cardTitle.Location = new Point(24, 18);
             cardTitle.Name = "cardTitle";
-            cardTitle.Size = new Size(460, 26);
+            cardTitle.Size = new Size(460, 36);
             cardTitle.TabIndex = 0;
             cardTitle.Text = "📦  Liste des commandes préparées";
             // 
@@ -521,7 +524,7 @@ namespace Fromagerie
             actionCard.Controls.Add(livrerlescommandes);
             actionCard.Location = new Point(44, 632);
             actionCard.Name = "actionCard";
-            actionCard.Size = new Size(922, 172);
+            actionCard.Size = new Size(922, 230);
             actionCard.TabIndex = 4;
             // 
             // actionTitle
@@ -529,9 +532,9 @@ namespace Fromagerie
             actionTitle.BackColor = Color.Transparent;
             actionTitle.Font = new Font("Segoe UI", 13F, FontStyle.Bold);
             actionTitle.ForeColor = Color.FromArgb(24, 28, 22);
-            actionTitle.Location = new Point(24, 18);
+            actionTitle.Location = new Point(24, 10);
             actionTitle.Name = "actionTitle";
-            actionTitle.Size = new Size(460, 26);
+            actionTitle.Size = new Size(460, 34);
             actionTitle.TabIndex = 0;
             actionTitle.Text = "🚚  Mettre une commande en livraison";
             // 
@@ -570,7 +573,7 @@ namespace Fromagerie
             // 
             // VueCommande
             // 
-            AutoScaleDimensions = new SizeF(9F, 23F);
+            AutoScaleDimensions = new SizeF(7F, 17F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
             ClientSize = new Size(1329, 924);

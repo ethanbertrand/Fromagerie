@@ -31,6 +31,7 @@ namespace Fromagerie
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(PageVendeur));
             mainPanel = new Panel();
+            brandLogo = new PictureBox();
             headerCard = new Panel();
             labelv = new Label();
             pageSubtitle = new Label();
@@ -41,17 +42,19 @@ namespace Fromagerie
             commandeDesc = new Label();
             AjoutCommande = new Button();
             button1 = new Button();
-            brandLogo = new PictureBox();
+            dataGridView1 = new DataGridView();
             mainPanel.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)brandLogo).BeginInit();
             headerCard.SuspendLayout();
             cardCommande.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)brandLogo).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             SuspendLayout();
             // 
             // mainPanel
             // 
             mainPanel.BackColor = Color.FromArgb(250, 251, 249);
             mainPanel.BackgroundImage = (Image)resources.GetObject("mainPanel.BackgroundImage");
+            mainPanel.Controls.Add(dataGridView1);
             mainPanel.Controls.Add(brandLogo);
             mainPanel.Controls.Add(headerCard);
             mainPanel.Controls.Add(cardCommande);
@@ -59,8 +62,20 @@ namespace Fromagerie
             mainPanel.Dock = DockStyle.Fill;
             mainPanel.Location = new Point(0, 0);
             mainPanel.Name = "mainPanel";
-            mainPanel.Size = new Size(1337, 809);
+            mainPanel.Size = new Size(1670, 943);
             mainPanel.TabIndex = 0;
+            mainPanel.Paint += mainPanel_Paint;
+            // 
+            // brandLogo
+            // 
+            brandLogo.BackColor = Color.Transparent;
+            brandLogo.Image = Properties.Resources.brandlogo;
+            brandLogo.Location = new Point(56, 168);
+            brandLogo.Name = "brandLogo";
+            brandLogo.Size = new Size(374, 315);
+            brandLogo.SizeMode = PictureBoxSizeMode.Zoom;
+            brandLogo.TabIndex = 4;
+            brandLogo.TabStop = false;
             // 
             // headerCard
             // 
@@ -72,7 +87,7 @@ namespace Fromagerie
             headerCard.Controls.Add(roleBadgeLabel);
             headerCard.Location = new Point(41, 35);
             headerCard.Name = "headerCard";
-            headerCard.Size = new Size(1264, 104);
+            headerCard.Size = new Size(1597, 104);
             headerCard.TabIndex = 0;
             // 
             // labelv
@@ -102,7 +117,7 @@ namespace Fromagerie
             roleBadgeLabel.BorderStyle = BorderStyle.FixedSingle;
             roleBadgeLabel.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
             roleBadgeLabel.ForeColor = Color.FromArgb(35, 42, 32);
-            roleBadgeLabel.Location = new Point(1068, 24);
+            roleBadgeLabel.Location = new Point(1401, 24);
             roleBadgeLabel.Name = "roleBadgeLabel";
             roleBadgeLabel.Size = new Size(170, 36);
             roleBadgeLabel.TabIndex = 2;
@@ -117,7 +132,7 @@ namespace Fromagerie
             cardCommande.Controls.Add(commandeTitle);
             cardCommande.Controls.Add(commandeDesc);
             cardCommande.Controls.Add(AjoutCommande);
-            cardCommande.Location = new Point(775, 224);
+            cardCommande.Location = new Point(465, 682);
             cardCommande.Name = "cardCommande";
             cardCommande.Size = new Size(458, 232);
             cardCommande.TabIndex = 1;
@@ -175,7 +190,7 @@ namespace Fromagerie
             button1.FlatStyle = FlatStyle.Flat;
             button1.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
             button1.ForeColor = Color.White;
-            button1.Location = new Point(50, 616);
+            button1.Location = new Point(41, 804);
             button1.Name = "button1";
             button1.Size = new Size(190, 48);
             button1.TabIndex = 3;
@@ -183,22 +198,21 @@ namespace Fromagerie
             button1.UseVisualStyleBackColor = false;
             button1.Click += button1_Click;
             // 
-            // brandLogo
+            // dataGridView1
             // 
-            brandLogo.BackColor = Color.Transparent;
-            brandLogo.Image = Properties.Resources.brandlogo;
-            brandLogo.Location = new Point(224, 194);
-            brandLogo.Name = "brandLogo";
-            brandLogo.Size = new Size(374, 315);
-            brandLogo.SizeMode = PictureBoxSizeMode.Zoom;
-            brandLogo.TabIndex = 4;
-            brandLogo.TabStop = false;
+            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridView1.Location = new Point(511, 168);
+            dataGridView1.Name = "dataGridView1";
+            dataGridView1.Size = new Size(1127, 465);
+            dataGridView1.TabIndex = 5;
+            dataGridView1.CellContentClick += dataGridView1_CellContentClick;
             // 
             // PageVendeur
             // 
             AutoScaleMode = AutoScaleMode.None;
             BackColor = Color.FromArgb(250, 251, 249);
-            ClientSize = new Size(1337, 809);
+            BackgroundImageLayout = ImageLayout.Stretch;
+            ClientSize = new Size(1670, 943);
             Controls.Add(mainPanel);
             Font = new Font("Segoe UI", 10F);
             MinimumSize = new Size(1100, 720);
@@ -207,12 +221,14 @@ namespace Fromagerie
             Text = "Page vendeur";
             Load += PageVendeur_Load;
             mainPanel.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)brandLogo).EndInit();
             headerCard.ResumeLayout(false);
             cardCommande.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)brandLogo).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
             ResumeLayout(false);
         }
 
         private PictureBox brandLogo;
+        private DataGridView dataGridView1;
     }
 }

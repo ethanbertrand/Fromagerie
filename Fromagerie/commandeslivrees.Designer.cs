@@ -44,7 +44,6 @@
         private Button navAnimal;
         private Button navLogs;
         private Button navLivraison;
-        private Button actifLivreesBtn;
 
         #region Windows Form Designer generated code
 
@@ -62,6 +61,8 @@
             label1 = new Label();
             retouradmin = new Button();
             sidebar = new Panel();
+            deconnexion = new Button();
+            actifNonPrepareBtn = new Button();
             button1 = new Button();
             preparation = new Button();
             logo = new Label();
@@ -75,14 +76,12 @@
             navLogs = new Button();
             commandesLabel = new Label();
             navLivraison = new Button();
-            actifLivreesBtn = new Button();
             yellowLine = new Panel();
             mainPanel = new Panel();
             pageSubtitle = new Label();
             roleBadgeLabel = new Label();
             tableCard = new Panel();
             cardTitle = new Label();
-            button2 = new Button();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             sidebar.SuspendLayout();
             mainPanel.SuspendLayout();
@@ -123,7 +122,7 @@
             dataGridView1.Name = "dataGridView1";
             dataGridView1.RowHeadersWidth = 51;
             dataGridView1.RowTemplate.Height = 36;
-            dataGridView1.Size = new Size(1126, 660);
+            dataGridView1.Size = new Size(1490, 660);
             dataGridView1.TabIndex = 2;
             dataGridView1.CellContentClick += dataGridView1_CellContentClick;
             // 
@@ -151,7 +150,8 @@
             // 
             sidebar.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             sidebar.BackColor = Color.FromArgb(65, 103, 39);
-            sidebar.Controls.Add(button2);
+            sidebar.Controls.Add(deconnexion);
+            sidebar.Controls.Add(actifNonPrepareBtn);
             sidebar.Controls.Add(button1);
             sidebar.Controls.Add(preparation);
             sidebar.Controls.Add(logo);
@@ -165,12 +165,46 @@
             sidebar.Controls.Add(navLogs);
             sidebar.Controls.Add(commandesLabel);
             sidebar.Controls.Add(navLivraison);
-            sidebar.Controls.Add(actifLivreesBtn);
             sidebar.Controls.Add(retouradmin);
             sidebar.Location = new Point(0, 0);
             sidebar.Name = "sidebar";
             sidebar.Size = new Size(316, 977);
             sidebar.TabIndex = 0;
+            // 
+            // deconnexion
+            // 
+            deconnexion.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            deconnexion.BackColor = Color.FromArgb(65, 103, 39);
+            deconnexion.Cursor = Cursors.Hand;
+            deconnexion.FlatAppearance.BorderColor = Color.FromArgb(166, 192, 143);
+            deconnexion.FlatStyle = FlatStyle.Flat;
+            deconnexion.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
+            deconnexion.ForeColor = Color.White;
+            deconnexion.Location = new Point(20, 862);
+            deconnexion.Name = "deconnexion";
+            deconnexion.Size = new Size(276, 52);
+            deconnexion.TabIndex = 18;
+            deconnexion.Text = "←  Déconnexion";
+            deconnexion.UseVisualStyleBackColor = false;
+            deconnexion.Click += deconnexion_Click;
+            // 
+            // actifNonPrepareBtn
+            // 
+            actifNonPrepareBtn.BackColor = Color.White;
+            actifNonPrepareBtn.Cursor = Cursors.Hand;
+            actifNonPrepareBtn.FlatAppearance.BorderSize = 0;
+            actifNonPrepareBtn.FlatStyle = FlatStyle.Flat;
+            actifNonPrepareBtn.Font = new Font("Segoe UI", 11.5F, FontStyle.Bold);
+            actifNonPrepareBtn.ForeColor = Color.FromArgb(49, 83, 29);
+            actifNonPrepareBtn.Location = new Point(20, 636);
+            actifNonPrepareBtn.Name = "actifNonPrepareBtn";
+            actifNonPrepareBtn.Padding = new Padding(14, 0, 0, 0);
+            actifNonPrepareBtn.Size = new Size(276, 46);
+            actifNonPrepareBtn.TabIndex = 17;
+            actifNonPrepareBtn.Text = "✔  Commandes livrées";
+            actifNonPrepareBtn.TextAlign = ContentAlignment.MiddleLeft;
+            actifNonPrepareBtn.UseVisualStyleBackColor = false;
+            actifNonPrepareBtn.Click += actifNonPrepareBtn_Click;
             // 
             // button1
             // 
@@ -276,6 +310,7 @@
             navInscription.Text = "👤+  Inscription utilisateur";
             navInscription.TextAlign = ContentAlignment.MiddleLeft;
             navInscription.UseVisualStyleBackColor = false;
+            navInscription.Click += navInscription_Click;
             // 
             // gestionLabel
             // 
@@ -304,6 +339,7 @@
             navAnimal.Text = "🐄  Ajouter Animal";
             navAnimal.TextAlign = ContentAlignment.MiddleLeft;
             navAnimal.UseVisualStyleBackColor = false;
+            navAnimal.Click += navAnimal_Click;
             // 
             // navLogs
             // 
@@ -321,13 +357,14 @@
             navLogs.Text = "📄  Afficher les logs";
             navLogs.TextAlign = ContentAlignment.MiddleLeft;
             navLogs.UseVisualStyleBackColor = false;
+            navLogs.Click += navLogs_Click;
             // 
             // commandesLabel
             // 
             commandesLabel.BackColor = Color.Transparent;
             commandesLabel.Font = new Font("Segoe UI", 8.5F, FontStyle.Bold);
             commandesLabel.ForeColor = Color.FromArgb(182, 206, 162);
-            commandesLabel.Location = new Point(22, 422);
+            commandesLabel.Location = new Point(22, 444);
             commandesLabel.Name = "commandesLabel";
             commandesLabel.Size = new Size(260, 20);
             commandesLabel.TabIndex = 10;
@@ -349,24 +386,7 @@
             navLivraison.Text = "🚚  En cours de livraison";
             navLivraison.TextAlign = ContentAlignment.MiddleLeft;
             navLivraison.UseVisualStyleBackColor = false;
-            // 
-            // actifLivreesBtn
-            // 
-            actifLivreesBtn.BackColor = Color.White;
-            actifLivreesBtn.Cursor = Cursors.Hand;
-            actifLivreesBtn.FlatAppearance.BorderSize = 0;
-            actifLivreesBtn.FlatStyle = FlatStyle.Flat;
-            actifLivreesBtn.Font = new Font("Segoe UI", 11.5F, FontStyle.Bold);
-            actifLivreesBtn.ForeColor = Color.FromArgb(49, 83, 29);
-            actifLivreesBtn.Location = new Point(20, 654);
-            actifLivreesBtn.Name = "actifLivreesBtn";
-            actifLivreesBtn.Padding = new Padding(14, 0, 0, 0);
-            actifLivreesBtn.Size = new Size(276, 46);
-            actifLivreesBtn.TabIndex = 12;
-            actifLivreesBtn.Text = "✔  Commandes livrées";
-            actifLivreesBtn.TextAlign = ContentAlignment.MiddleLeft;
-            actifLivreesBtn.UseVisualStyleBackColor = false;
-            actifLivreesBtn.Click += button2_Click;
+            navLivraison.Click += navLivraison_Click;
             // 
             // yellowLine
             // 
@@ -388,7 +408,7 @@
             mainPanel.Controls.Add(tableCard);
             mainPanel.Location = new Point(322, 0);
             mainPanel.Name = "mainPanel";
-            mainPanel.Size = new Size(1256, 977);
+            mainPanel.Size = new Size(1620, 977);
             mainPanel.TabIndex = 2;
             // 
             // pageSubtitle
@@ -409,7 +429,7 @@
             roleBadgeLabel.BorderStyle = BorderStyle.FixedSingle;
             roleBadgeLabel.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
             roleBadgeLabel.ForeColor = Color.FromArgb(35, 42, 32);
-            roleBadgeLabel.Location = new Point(1062, 32);
+            roleBadgeLabel.Location = new Point(1426, 32);
             roleBadgeLabel.Name = "roleBadgeLabel";
             roleBadgeLabel.Size = new Size(148, 38);
             roleBadgeLabel.TabIndex = 2;
@@ -425,7 +445,7 @@
             tableCard.Controls.Add(dataGridView1);
             tableCard.Location = new Point(48, 136);
             tableCard.Name = "tableCard";
-            tableCard.Size = new Size(1182, 778);
+            tableCard.Size = new Size(1546, 778);
             tableCard.TabIndex = 3;
             // 
             // cardTitle
@@ -439,29 +459,12 @@
             cardTitle.TabIndex = 0;
             cardTitle.Text = "📦  Détail des commandes livrées";
             // 
-            // button2
-            // 
-            button2.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
-            button2.BackColor = Color.FromArgb(65, 103, 39);
-            button2.Cursor = Cursors.Hand;
-            button2.FlatAppearance.BorderColor = Color.FromArgb(166, 192, 143);
-            button2.FlatStyle = FlatStyle.Flat;
-            button2.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
-            button2.ForeColor = Color.White;
-            button2.Location = new Point(20, 881);
-            button2.Name = "button2";
-            button2.Size = new Size(276, 46);
-            button2.TabIndex = 17;
-            button2.Text = "←   Déconnexion";
-            button2.UseVisualStyleBackColor = false;
-            button2.Click += button2_Click;
-            // 
             // commandeslivrees
             // 
-            AutoScaleDimensions = new SizeF(9F, 23F);
+            AutoScaleDimensions = new SizeF(7F, 17F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
-            ClientSize = new Size(1578, 977);
+            ClientSize = new Size(1942, 977);
             Controls.Add(mainPanel);
             Controls.Add(yellowLine);
             Controls.Add(sidebar);
@@ -483,6 +486,7 @@
 
         private Button preparation;
         private Button button1;
-        private Button button2;
+        private Button actifNonPrepareBtn;
+        private Button deconnexion;
     }
 }

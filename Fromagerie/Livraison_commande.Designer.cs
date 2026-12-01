@@ -141,11 +141,11 @@
             dataGridView1.DefaultCellStyle = dataGridViewCellStyle3;
             dataGridView1.EnableHeadersVisualStyles = false;
             dataGridView1.GridColor = Color.FromArgb(234, 238, 231);
-            dataGridView1.Location = new Point(24, 80);
+            dataGridView1.Location = new Point(24, 63);
             dataGridView1.Name = "dataGridView1";
             dataGridView1.RowHeadersWidth = 51;
             dataGridView1.RowTemplate.Height = 36;
-            dataGridView1.Size = new Size(1134, 455);
+            dataGridView1.Size = new Size(1134, 472);
             dataGridView1.TabIndex = 2;
             dataGridView1.CellContentClick += dataGridView1_CellContentClick;
             // 
@@ -168,7 +168,7 @@
             // 
             // commande
             // 
-            commande.BackColor = Color.White;
+            commande.BackColor = Color.LightGray;
             commande.DropDownStyle = ComboBoxStyle.DropDownList;
             commande.FlatStyle = FlatStyle.Flat;
             commande.Font = new Font("Segoe UI", 11.5F);
@@ -176,7 +176,7 @@
             commande.FormattingEnabled = true;
             commande.Location = new Point(24, 104);
             commande.Name = "commande";
-            commande.Size = new Size(220, 33);
+            commande.Size = new Size(220, 28);
             commande.TabIndex = 4;
             commande.SelectedIndexChanged += comboBox1_SelectedIndexChanged;
             // 
@@ -219,6 +219,7 @@
             sidebar.Name = "sidebar";
             sidebar.Size = new Size(316, 977);
             sidebar.TabIndex = 0;
+            sidebar.Paint += sidebar_Paint;
             // 
             // button2
             // 
@@ -254,6 +255,7 @@
             navPreparees.Text = "📦  Préparé";
             navPreparees.TextAlign = ContentAlignment.MiddleLeft;
             navPreparees.UseVisualStyleBackColor = false;
+            navPreparees.Click += navPreparees_Click;
             // 
             // logo
             // 
@@ -484,9 +486,9 @@
             cardTitle.BackColor = Color.Transparent;
             cardTitle.Font = new Font("Segoe UI", 13.5F, FontStyle.Bold);
             cardTitle.ForeColor = Color.FromArgb(24, 28, 22);
-            cardTitle.Location = new Point(24, 20);
+            cardTitle.Location = new Point(24, 13);
             cardTitle.Name = "cardTitle";
-            cardTitle.Size = new Size(460, 26);
+            cardTitle.Size = new Size(460, 33);
             cardTitle.TabIndex = 0;
             cardTitle.Text = "📋  Commandes à livrer";
             // 
@@ -540,7 +542,7 @@
             // 
             // Livraison_commande
             // 
-            AutoScaleDimensions = new SizeF(9F, 23F);
+            AutoScaleDimensions = new SizeF(7F, 17F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
             ClientSize = new Size(1578, 977);

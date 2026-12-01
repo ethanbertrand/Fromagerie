@@ -17,7 +17,7 @@ namespace Fromagerie
 
         private void button1_Click(object sender, EventArgs e)
         {
-            PageAjoutCommande page = new PageAjoutCommande();
+            catalogue page = new catalogue();
             page.Show();
             this.Hide();
         }
