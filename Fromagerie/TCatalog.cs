@@ -58,21 +58,10 @@ namespace Fromagerie
 
         private void BoutonFromage_Click(object sender, EventArgs e)
         {
-            /*
-            var btnFromage = (Button)sender;
-            string nomFromage = btnFromage.Tag.ToString();
-            */
-
             Button btnFromage = (Button)sender;
             string nomFromage = btnFromage.Tag.ToString();
-
-            // 3. Ouvrir Form2 en lui envoyant ce nom
             PAgeFromage pageDetails = new PAgeFromage(nomFromage);
             pageDetails.ShowDialog();
-
-
-
-
         }
 
         private void BtnPanier_Click(object sender, EventArgs e)

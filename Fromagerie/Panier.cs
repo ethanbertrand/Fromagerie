@@ -1,4 +1,5 @@
-﻿using System;
+﻿using MySql.Data.MySqlClient;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -14,13 +15,15 @@ namespace Fromagerie
         private object panierEnCours;
         private Label lblTotalPanier = new Label();
 
-        public Panier()
+        public Panier(string nomFromageRecu)
         {
             InitializeComponent();
+
+            //cmdPanier -> flowLayoutPanel
             cmdPanier.Dock = DockStyle.Top;
             cmdPanier.AutoSize = true;
             cmdPanier.AutoSizeMode = AutoSizeMode.GrowAndShrink;
-            AfficherPanier(); // Recharge la liste mise à jour
+            AfficherPanier();
 
         }
 
@@ -30,10 +33,21 @@ namespace Fromagerie
             TableauDuPanier.DataSource = null;
             TableauDuPanier.DataSource = panierEnCours;*/
 
-            cmdPanier.Controls.Clear();
-            foreach (var article in SessionPanier.Articles)
+            /*DataTable dt = new DataTable();
+
+            using (var connection = new MySqlConnection(Global.ConnectionString))
+            using (var adapter = new MySqlDataAdapter("SELECT nom, Poids, prix_kg FROM Fromage ", connection))
             {
-                // Création d'un panneau pour chaque ligne du panier
+                adapter.Fill(dt); // ouvre et ferme la connexion automatiquement
+            }*/
+
+            cmdPanier.SuspendLayout();
+
+            cmdPanier.Controls.Clear();
+
+            foreach (var article in SessionPanier.Articles.ToList())
+            {
+                
                 Panel ligne = new Panel
                 {
                     Width = cmdPanier.Width - 25,
@@ -41,12 +55,26 @@ namespace Fromagerie
                     BorderStyle = BorderStyle.FixedSingle
                 };
 
-                Label lblInfos = new Label
+                /*Label lblInfos = new Label
                 {
-                    Text = $"{article.nomDuFromage} | Poids total : {article.PoidsTotal} kg | {article.Total:C2}",
+                    Text = $"{article.nomDuFromage} | Poids total : {article.PoidsTotal} kg | {article.Total:C2} " + nomFromageRecu,
                     AutoSize = true,
                     Location = new Point(10, 14)
+                };*/
+
+                Label lblInfos = new Label
+                {
+                    AutoSize = true,
+                    Location = new Point(10, 10),
+
+                    Text =
+               "Nom : " + article.nomDuFromage + "\n" +
+               "Poids : " + article.PoidsTotal + " kg\n" +
+               "Prix au kg : " + article.prix_kg.ToString("C2") + "\n" +
+               "Quantité : " + article.Quantite + "\n" +
+               "Total : " + article.Total.ToString("C2")
                 };
+
 
                 Button btnMoins = new Button
                 {
@@ -70,7 +98,7 @@ namespace Fromagerie
                     Location = new Point(390, 10)
                 };
 
-                // Action bouton "-" : diminue la quantité ou supprime l'article à 0
+                // bouton -
                 btnMoins.Click += (s, e) =>
                 {
                     if (article.Quantite > 1)
@@ -81,7 +109,7 @@ namespace Fromagerie
                     AfficherPanier(); // Rafraîchit l'affichage
                 };
 
-                // Action bouton "+" : augmente la quantité
+                // bouton +
                 btnPlus.Click += (s, e) =>
                 {
                     article.Quantite++;

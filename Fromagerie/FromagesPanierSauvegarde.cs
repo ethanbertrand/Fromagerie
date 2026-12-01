@@ -1,4 +1,5 @@
-﻿using System;
+﻿using MySql.Data.MySqlClient;
+using System;
 using System.Collections.Generic;
 using System.Text;
 
@@ -14,6 +15,9 @@ namespace Fromagerie
         public int Quantite { get; set; }
         public decimal prix_kg { get; set; }
 
+
+
+
         public decimal PoidsTotal => Poids * Quantite;
         public decimal Total => prix_kg * Quantite;
 
@@ -22,6 +26,8 @@ namespace Fromagerie
         {
             // Cette liste reste en mémoire tant que l'application est ouverte
             public static List<FromagesPanierSauvegarde> Articles { get; } = new List<FromagesPanierSauvegarde>();
+
+
 
             public static void AjouterOuAugmenter(FromagesPanierSauvegarde nouvelArticle)
             {
