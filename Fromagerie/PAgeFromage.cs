@@ -105,7 +105,7 @@ namespace Fromagerie
         {
             Button btnFromageForm2 = new Button();
             btnFromageForm2.Text = nomFromageRecu;
-            /*btnFromageForm2.Size = new Size(200, 60);*/
+            /*btnFromageForm2.Size = new Size(200, 60);*/ //à mettre dans designer
             fromages.Controls.Add(btnFromageForm2);
 
         }
@@ -117,36 +117,32 @@ namespace Fromagerie
             InfosF.Height = 200;
             InfosF.Location = new Point(780, 223);
             //NumericUpDown quantite = new NumericUpDown();
+            quantite.Minimum = 0.250M;
+            quantite.Maximum = 20M;
+            quantite.Increment = 0.250M;
+            quantite.DecimalPlaces = 3;
+            quantite.Value = 0.500M;
+            quantite.Size = new Size(100, 20);
 
-            quantite.Minimum = 1;
-            quantite.Value = 1;
+
+
+            
             quantite.Size = new Size(100, 20);
             quantite.Location = new Point(780, 340);
-            /*InfosF.Text = "Nom du fromage : " + nomFromageRecu + "\n" +
-                          "Type de lait : " + "\n" +
-                          "Pays d'origine : " + "\n" +
-                          "Région : " + "\n" +
-                          "Quantité : " + "\n"+
-                          "prix/kg : ";*/
-            InfosF.Text =
-                    "ID : " + IdFromage + "\n" +
+                    InfosF.Text =
                     "Nom du fromage : " + nomFromage + "\n" +
                     "Poids : " + Poids + " kg\n" +
                     "Prix/kg : " + prix_kg.ToString("C2");
-
-
             fromages.Controls.Add(InfosF);
             fromages.Controls.Add(quantite);
-            
-
         }
 
         private void BtnAjtAuPanier()
         {
             Button btnPanier = new Button();
             btnPanier.Text = "Ajouter au panier";
-            btnPanier.Size = new Size(150, 30);
-            btnPanier.Location = new Point(850, 300);
+            /*btnPanier.Size = new Size(150, 30); //à mettre dans designer
+            btnPanier.Location = new Point(850, 300);*/
             btnPanier.Click += (s, e) => BtnAjtPanier_Click();
             fromages.Controls.Add(btnPanier);
         }
@@ -161,11 +157,13 @@ namespace Fromagerie
                 nomDuFromage = nomFromage,
                 Poids = Poids,
                 prix_kg = prix_kg,
-                Quantite = (int)quantite.Value
+                Quantite = quantite.Value
             });
 
             Panier Paniers = new Panier(nomFromage);
+            
             Paniers.ShowDialog();
+            
         }
 
         private void flowLayoutPanel1_Paint(object sender, PaintEventArgs e)

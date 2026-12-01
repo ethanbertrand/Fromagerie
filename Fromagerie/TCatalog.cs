@@ -13,7 +13,7 @@ namespace Fromagerie
     {
         public TCatalog()
         {
-            InitializeComponent();
+            InitializeComponent();              //catalog -> flowLayoutPanel
             catalog.Dock = DockStyle.Top;          // colle en haut, largeur de la fenêtre
             catalog.AutoSize = true;               // la hauteur s'adapte au contenu
             catalog.AutoSizeMode = AutoSizeMode.GrowAndShrink;
