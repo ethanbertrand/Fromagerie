@@ -62,6 +62,7 @@
             button1 = new Button();
             retouradmin = new Button();
             sidebar = new Panel();
+            ajoutproducteur = new Button();
             button2 = new Button();
             logo = new Label();
             logoTitle = new Label();
@@ -83,6 +84,7 @@
             animalCard = new Panel();
             cardTitle = new Label();
             cardSubtitle = new Label();
+            button5 = new Button();
             sidebar.SuspendLayout();
             mainPanel.SuspendLayout();
             animalCard.SuspendLayout();
@@ -109,7 +111,7 @@
             animal.Margin = new Padding(3, 4, 3, 4);
             animal.Name = "animal";
             animal.PlaceholderText = "🐄   Libellé de l'animal (ex. Vache, Chèvre...)";
-            animal.Size = new Size(436, 34);
+            animal.Size = new Size(436, 29);
             animal.TabIndex = 2;
             animal.TextChanged += animal_TextChanged;
             // 
@@ -151,6 +153,8 @@
             // 
             sidebar.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             sidebar.BackColor = Color.FromArgb(65, 103, 39);
+            sidebar.Controls.Add(button5);
+            sidebar.Controls.Add(ajoutproducteur);
             sidebar.Controls.Add(button2);
             sidebar.Controls.Add(logo);
             sidebar.Controls.Add(logoTitle);
@@ -171,6 +175,25 @@
             sidebar.Size = new Size(316, 918);
             sidebar.TabIndex = 0;
             // 
+            // ajoutproducteur
+            // 
+            ajoutproducteur.BackColor = Color.FromArgb(65, 103, 39);
+            ajoutproducteur.Cursor = Cursors.Hand;
+            ajoutproducteur.FlatAppearance.BorderSize = 0;
+            ajoutproducteur.FlatStyle = FlatStyle.Flat;
+            ajoutproducteur.Font = new Font("Segoe UI", 11.5F);
+            ajoutproducteur.ForeColor = Color.White;
+            ajoutproducteur.Location = new Point(20, 349);
+            ajoutproducteur.Name = "ajoutproducteur";
+            ajoutproducteur.Padding = new Padding(14, 0, 0, 0);
+            ajoutproducteur.RightToLeft = RightToLeft.No;
+            ajoutproducteur.Size = new Size(276, 44);
+            ajoutproducteur.TabIndex = 20;
+            ajoutproducteur.Text = "℗ Ajouter Producteur";
+            ajoutproducteur.TextAlign = ContentAlignment.MiddleLeft;
+            ajoutproducteur.UseVisualStyleBackColor = false;
+            ajoutproducteur.Click += ajoutproducteur_Click;
+            // 
             // button2
             // 
             button2.BackColor = Color.FromArgb(65, 103, 39);
@@ -179,10 +202,10 @@
             button2.FlatStyle = FlatStyle.Flat;
             button2.Font = new Font("Segoe UI", 11.5F);
             button2.ForeColor = Color.White;
-            button2.Location = new Point(14, 468);
+            button2.Location = new Point(20, 519);
             button2.Name = "button2";
             button2.Padding = new Padding(14, 0, 0, 0);
-            button2.Size = new Size(302, 44);
+            button2.Size = new Size(276, 44);
             button2.TabIndex = 15;
             button2.Text = "⏳  Non préparé";
             button2.TextAlign = ContentAlignment.MiddleLeft;
@@ -278,7 +301,7 @@
             actifAnimalBtn.FlatStyle = FlatStyle.Flat;
             actifAnimalBtn.Font = new Font("Segoe UI", 11.5F, FontStyle.Bold);
             actifAnimalBtn.ForeColor = Color.FromArgb(49, 83, 29);
-            actifAnimalBtn.Location = new Point(20, 277);
+            actifAnimalBtn.Location = new Point(20, 255);
             actifAnimalBtn.Name = "actifAnimalBtn";
             actifAnimalBtn.Padding = new Padding(14, 0, 0, 0);
             actifAnimalBtn.Size = new Size(276, 46);
@@ -296,7 +319,7 @@
             navLogs.FlatStyle = FlatStyle.Flat;
             navLogs.Font = new Font("Segoe UI", 11.5F);
             navLogs.ForeColor = Color.White;
-            navLogs.Location = new Point(20, 349);
+            navLogs.Location = new Point(20, 307);
             navLogs.Name = "navLogs";
             navLogs.Padding = new Padding(14, 0, 0, 0);
             navLogs.Size = new Size(276, 44);
@@ -311,7 +334,7 @@
             commandesLabel.BackColor = Color.Transparent;
             commandesLabel.Font = new Font("Segoe UI", 8.5F, FontStyle.Bold);
             commandesLabel.ForeColor = Color.FromArgb(182, 206, 162);
-            commandesLabel.Location = new Point(22, 424);
+            commandesLabel.Location = new Point(22, 496);
             commandesLabel.Name = "commandesLabel";
             commandesLabel.Size = new Size(260, 20);
             commandesLabel.TabIndex = 10;
@@ -325,10 +348,10 @@
             navCommandes.FlatStyle = FlatStyle.Flat;
             navCommandes.Font = new Font("Segoe UI", 11.5F);
             navCommandes.ForeColor = Color.White;
-            navCommandes.Location = new Point(14, 522);
+            navCommandes.Location = new Point(20, 569);
             navCommandes.Name = "navCommandes";
             navCommandes.Padding = new Padding(14, 0, 0, 0);
-            navCommandes.Size = new Size(302, 44);
+            navCommandes.Size = new Size(276, 44);
             navCommandes.TabIndex = 11;
             navCommandes.Text = "⚙️  Préparées";
             navCommandes.TextAlign = ContentAlignment.MiddleLeft;
@@ -343,7 +366,7 @@
             navLivraison.FlatStyle = FlatStyle.Flat;
             navLivraison.Font = new Font("Segoe UI", 11.5F);
             navLivraison.ForeColor = Color.White;
-            navLivraison.Location = new Point(12, 572);
+            navLivraison.Location = new Point(20, 619);
             navLivraison.Name = "navLivraison";
             navLivraison.Padding = new Padding(14, 0, 0, 0);
             navLivraison.Size = new Size(276, 44);
@@ -361,7 +384,7 @@
             navLivrees.FlatStyle = FlatStyle.Flat;
             navLivrees.Font = new Font("Segoe UI", 11.5F);
             navLivrees.ForeColor = Color.White;
-            navLivrees.Location = new Point(12, 622);
+            navLivrees.Location = new Point(20, 662);
             navLivrees.Name = "navLivrees";
             navLivrees.Padding = new Padding(14, 0, 0, 0);
             navLivrees.Size = new Size(276, 44);
@@ -454,6 +477,25 @@
             cardSubtitle.TabIndex = 1;
             cardSubtitle.Text = "Saisissez le libellé de l'animal à ajouter.";
             // 
+            // button5
+            // 
+            button5.BackColor = Color.FromArgb(65, 103, 39);
+            button5.Cursor = Cursors.Hand;
+            button5.FlatAppearance.BorderSize = 0;
+            button5.FlatStyle = FlatStyle.Flat;
+            button5.Font = new Font("Segoe UI", 11.5F);
+            button5.ForeColor = Color.White;
+            button5.Location = new Point(20, 399);
+            button5.Name = "button5";
+            button5.Padding = new Padding(14, 0, 0, 0);
+            button5.RightToLeft = RightToLeft.No;
+            button5.Size = new Size(276, 44);
+            button5.TabIndex = 21;
+            button5.Text = "🏢 Ajout entrepot";
+            button5.TextAlign = ContentAlignment.MiddleLeft;
+            button5.UseVisualStyleBackColor = false;
+            button5.Click += button5_Click;
+            // 
             // AjoutAnimal
             // 
             AutoScaleMode = AutoScaleMode.None;
@@ -480,5 +522,7 @@
 
         private Label label2;
         private Button button2;
+        private Button ajoutproducteur;
+        private Button button5;
     }
 }

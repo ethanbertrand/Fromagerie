@@ -122,7 +122,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(891, 664);
+            ClientSize = new Size(860, 664);
             Controls.Add(villeproducteur);
             Controls.Add(ville);
             Controls.Add(EnregistrezB);

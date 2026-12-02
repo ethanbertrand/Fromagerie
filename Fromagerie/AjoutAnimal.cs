@@ -119,5 +119,19 @@ namespace Fromagerie
             page.Show();
             this.Hide();
         }
+
+        private void ajoutproducteur_Click(object sender, EventArgs e)
+        {
+            AjoutProducteur page = new AjoutProducteur();
+            page.Show();
+            this.Hide();
+        }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+            AjoutEntrepot page = new AjoutEntrepot();
+            page.Show();
+            this.Hide();
+        }
     }
 }

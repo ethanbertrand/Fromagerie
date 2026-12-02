@@ -1,0 +1,9 @@
+D:\users\bertrand2\Desktop\Fromagerie\Fromagerie\bin\Release\net10.0-windows\publish\win-x64\Fromagerie.pdb
+D:\users\bertrand2\Desktop\Fromagerie\Fromagerie\bin\Release\net10.0-windows\publish\win-x64\Assets\fond-authentification.jpg
+D:\users\bertrand2\Desktop\Fromagerie\Fromagerie\bin\Release\net10.0-windows\publish\win-x64\Assets\logo-eure-et-loir.png
+D:\users\bertrand2\Desktop\Fromagerie\Fromagerie\bin\Release\net10.0-windows\publish\win-x64\comerr64.dll
+D:\users\bertrand2\Desktop\Fromagerie\Fromagerie\bin\Release\net10.0-windows\publish\win-x64\gssapi64.dll
+D:\users\bertrand2\Desktop\Fromagerie\Fromagerie\bin\Release\net10.0-windows\publish\win-x64\k5sprt64.dll
+D:\users\bertrand2\Desktop\Fromagerie\Fromagerie\bin\Release\net10.0-windows\publish\win-x64\krb5_64.dll
+D:\users\bertrand2\Desktop\Fromagerie\Fromagerie\bin\Release\net10.0-windows\publish\win-x64\krbcc64.dll
+D:\users\bertrand2\Desktop\Fromagerie\Fromagerie\bin\Release\net10.0-windows\publish\win-x64\Fromagerie.exe
