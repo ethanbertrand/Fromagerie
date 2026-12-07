@@ -22,28 +22,27 @@ namespace Fromagerie
         {
             InitializeComponent();
 
+            
             //cmdPanier -> flowLayoutPanel
-            cmdPanier.Dock = DockStyle.Top;
-            cmdPanier.AutoSize = true;
-            cmdPanier.AutoSizeMode = AutoSizeMode.GrowAndShrink;
+            cmdPanier.Dock = DockStyle.Fill;
+            cmdPanier.AutoSize = false;
+            cmdPanier.AutoScroll = true;
+            //cmdPanier.AutoSizeMode = AutoSizeMode.GrowAndShrink;
+            cmdPanier.FlowDirection = FlowDirection.TopDown;
+            cmdPanier.WrapContents = false;
             AfficherPanier();
 
         }
 
         private void AfficherPanier()
         {
-            
+            //MessageBox.Show("Articles : " + SessionPanier.Articles.Count);
+            //MessageBox.Show(string.Join("\n", SessionPanier.Articles.Select(a => a.nomDuFromage + " x" + a.Quantite)));
             cmdPanier.SuspendLayout();
             cmdPanier.Controls.Clear();
 
             decimal prixTotalPanier = 0;
             decimal poidsTotalPanier = 0;
-
-            //FAUT AJT LES AUTRES LIGNES EN PANIER QUAND J'AJT UN FROMAGE car ça
-            //m'affiche que le dernier fromage ajouté au panier, pas les autres.
-            //finalement le problème c'est par rapport à l'id dans la bdd askip 
-            //donc il faut renommer les id!
-            
 
             foreach (var article in SessionPanier.Articles.ToList())
             {
@@ -59,8 +58,6 @@ namespace Fromagerie
                     AutoSize = true,
                     Location = new Point(10, 10),
                     Text = article.nomDuFromage + "\n" 
-                    /*+
-                           "Prix au kg : " + article.prix_kg.ToString("C2")*/
                 };
 
                 Button btnMoins = new Button { Text = "-", Width = 30, Location = new Point(250, 20) };
@@ -110,105 +107,6 @@ namespace Fromagerie
             }
 
 
-
-            /*
-            foreach (var article in SessionPanier.Articles.ToList())
-            {
-                
-                Panel ligne = new Panel
-                {
-                    Width = cmdPanier.Width - 25,
-                    Height = 45,
-                    BorderStyle = BorderStyle.FixedSingle
-                };
-
-                Label lblInfos = new Label
-                {
-                    AutoSize = true,
-                    Location = new Point(10, 10),
-
-                    Text =
-               "Nom : " + article.nomDuFromage + "\n" +
-               //"Poids : " + article.PoidsTotal + " kg\n" +
-               "Prix au kg : " + article.prix_kg.ToString("C2") + "\n" +
-               "Quantité : " + article.Quantite.ToString("F3") + " kg\n" +
-               "Total : " + article.Total.ToString("C2")
-                };
-
-
-                Button btnMoins = new Button
-                {
-                    Text = "-",
-                    Width = 30,
-                    Location = new Point(320, 10)
-                };
-
-                Label lblQte = new Label
-                {
-                    Text = article.Quantite.ToString("F3") + " kg",
-                    Width = 30,
-                    TextAlign = ContentAlignment.MiddleCenter,
-                    Location = new Point(355, 14)
-                };
-
-                Button btnPlus = new Button
-                {
-                    Text = "+",
-                    Width = 30,
-                    Location = new Point(390, 10)
-                };
-
-                // bouton -
-                btnMoins.Click += (s, e) =>
-                {
-                    if (article.Quantite > PAS)
-                    {
-                        article.Quantite -= PAS;
-                    }
-                    else
-                    {
-                        SessionPanier.Articles.Remove(article);
-                    }
-                    AfficherPanier(); // Rafraîchit l'affichage
-                };
-
-
-                /* btnPlus.Click += (s, e) =>
-                 {
-                     article.Quantite++;
-                     AfficherPanier(); // Rafraîchit l'affichage
-                 };*/
-
-            // bouton +
-            //pour l'instant ça affiche plus la quantité quand j'suis sur cette page Panier.cs!
-            /*btnPlus.Click += (s, e) =>
-            {
-                article.Quantite += PAS;
-
-                AfficherPanier();
-            };
-
-
-            ligne.Controls.Add(lblInfos);
-            ligne.Controls.Add(btnMoins);
-            ligne.Controls.Add(lblQte);
-            ligne.Controls.Add(btnPlus);
-
-            cmdPanier.Controls.Add(ligne);
-
-            // Calcul des totaux
-            poidsTotalPanier += article.Quantite;
-            prixTotalPanier += article.Total;
-        }
-        */
-            /*// Mettre à jour le total global du panier
-            decimal totalGeneral = SessionPanier.Articles.Sum(a => a.Total);
-            //Total marche pas encore
-            lblTotalPanier.Text = $"Total : {totalGeneral:C2}";
-            */
-
-
-            // Récapitulatif du panier
             Label lblTotalPanier = new Label
             {
                 AutoSize = true,
@@ -221,6 +119,7 @@ namespace Fromagerie
                     prixTotalPanier.ToString("C2")
             };
             cmdPanier.Controls.Add(lblTotalPanier);
+            cmdPanier.ResumeLayout(true);
         }
 
 
