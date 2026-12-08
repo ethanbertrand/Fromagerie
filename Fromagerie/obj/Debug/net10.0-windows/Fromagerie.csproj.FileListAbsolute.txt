@@ -207,10 +207,7 @@ D:\users\zhou\Projets\Fromagerie\Fromagerie\bin\Debug\net10.0-windows\runtimes\w
 D:\users\zhou\Projets\Fromagerie\Fromagerie\bin\Debug\net10.0-windows\runtimes\win-x64\native\krbcc64.dll
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.csproj.AssemblyReference.cache
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.AjoutAchat.resources
-<<<<<<< Updated upstream
-=======
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.AjoutAnimal.resources
->>>>>>> Stashed changes
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.AjoutCommande.resources
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.AjoutEmplacement.resources
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.AjoutEntrepot.resources
@@ -222,14 +219,11 @@ D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.AjoutRole.resources
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.AjoutTypeFromage.resources
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.AjoutZone.resources
-<<<<<<< Updated upstream
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.Form1.resources
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.TableauFromage.resources
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.TableauLog.resources
-=======
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.commandeslivrees.resources
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.FinaliserCommandes.resources
-D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.Form1.resources
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.Histoire.resources
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.Inscription.resources
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.Livraison_commande.resources
@@ -239,10 +233,7 @@ D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.PageLivreur.resources
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.PageVendeur.resources
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.Properties.Resources.resources
-D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.TableauFromage.resources
-D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.TableauLog.resources
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.VueCommande.resources
->>>>>>> Stashed changes
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.csproj.GenerateResource.cache
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.GeneratedMSBuildEditorConfig.editorconfig
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.AssemblyInfoInputs.cache
@@ -256,13 +247,9 @@ D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.genruntimeconfig.cache
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\ref\Fromagerie.dll
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.Catalog.resources
-<<<<<<< Updated upstream
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.TCatalog.resources
-D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.Inscription.resources
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.PageDepart.resources
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.Connexion.resources
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.PAgeFromage.resources
-=======
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.PageCmdFromage.resources
->>>>>>> Stashed changes
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.Panier.resources
