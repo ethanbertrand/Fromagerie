@@ -6,6 +6,7 @@ using System.Data;
 using System.Drawing;
 using System.Text;
 using System.Windows.Forms;
+using System.Reflection.PortableExecutable;
 
 namespace Fromagerie
 {
@@ -14,11 +15,11 @@ namespace Fromagerie
         public TCatalog()
         {
             InitializeComponent();              //catalog -> flowLayoutPanel
-            catalog.Dock = DockStyle.Top;          // colle en haut, largeur de la fenêtre
+            /*catalog.Dock = DockStyle.Top;          // colle en haut, largeur de la fenêtre
             catalog.AutoSize = true;               // la hauteur s'adapte au contenu
-            catalog.AutoSizeMode = AutoSizeMode.GrowAndShrink;
+            catalog.AutoSizeMode = AutoSizeMode.GrowAndShrink;*/
             ChargerTypesFromages();
-            BtnPanier();
+            //BtnPanier();
         }
 
         private void ChargerTypesFromages()
@@ -54,8 +55,6 @@ namespace Fromagerie
         }
 
    
-
-
         private void BoutonFromage_Click(object sender, EventArgs e)
         {
             Button btnFromage = (Button)sender;
@@ -66,13 +65,12 @@ namespace Fromagerie
 
         private void BtnPanier_Click(object sender, EventArgs e)
         {
-            //var btn = (Button)sender;
             this.Hide();
             Panier pagePanier = new Panier("");
             pagePanier.ShowDialog();
         }
 
-        private void BtnPanier()
+        /*private void BtnPanier()
         {
             var btn = new Button
             {
@@ -84,7 +82,7 @@ namespace Fromagerie
             };
             btn.Click += BtnPanier_Click;
             catalog.Controls.Add(btn);
-        }
+        }*/
 
         /*
         private void button3_Click(object sender, EventArgs e)
