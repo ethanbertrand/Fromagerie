@@ -366,6 +366,8 @@ namespace Fromagerie
                 comptesLabel.Visible = false;
                 gestionLabel.Visible = false;
                 actionCard.Visible = false;
+                ajouterentrepot.Visible = false;
+                ajoutproducteur.Visible = false;
 
 
 
@@ -380,6 +382,20 @@ namespace Fromagerie
         private void mainPanel_Paint(object sender, PaintEventArgs e)
         {
 
+        }
+
+        private void ajoutproducteur_Click(object sender, EventArgs e)
+        {
+            AjoutProducteur page = new AjoutProducteur();
+            page.Show();
+            this.Hide();
+        }
+
+        private void ajouterentrepot_Click(object sender, EventArgs e)
+        {
+            AjoutEntrepot page = new AjoutEntrepot();
+            page.Show();
+            this.Hide();
         }
     }
 }

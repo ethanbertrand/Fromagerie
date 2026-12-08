@@ -62,6 +62,7 @@
             button1 = new Button();
             retouradmin = new Button();
             sidebar = new Panel();
+            button5 = new Button();
             ajoutproducteur = new Button();
             button2 = new Button();
             logo = new Label();
@@ -84,7 +85,6 @@
             animalCard = new Panel();
             cardTitle = new Label();
             cardSubtitle = new Label();
-            button5 = new Button();
             sidebar.SuspendLayout();
             mainPanel.SuspendLayout();
             animalCard.SuspendLayout();
@@ -174,6 +174,25 @@
             sidebar.Name = "sidebar";
             sidebar.Size = new Size(316, 918);
             sidebar.TabIndex = 0;
+            // 
+            // button5
+            // 
+            button5.BackColor = Color.FromArgb(65, 103, 39);
+            button5.Cursor = Cursors.Hand;
+            button5.FlatAppearance.BorderSize = 0;
+            button5.FlatStyle = FlatStyle.Flat;
+            button5.Font = new Font("Segoe UI", 11.5F);
+            button5.ForeColor = Color.White;
+            button5.Location = new Point(20, 399);
+            button5.Name = "button5";
+            button5.Padding = new Padding(14, 0, 0, 0);
+            button5.RightToLeft = RightToLeft.No;
+            button5.Size = new Size(276, 44);
+            button5.TabIndex = 21;
+            button5.Text = "🏢 Ajout entrepot";
+            button5.TextAlign = ContentAlignment.MiddleLeft;
+            button5.UseVisualStyleBackColor = false;
+            button5.Click += button5_Click;
             // 
             // ajoutproducteur
             // 
@@ -416,6 +435,7 @@
             mainPanel.Name = "mainPanel";
             mainPanel.Size = new Size(1213, 918);
             mainPanel.TabIndex = 2;
+            mainPanel.Paint += mainPanel_Paint;
             // 
             // label2
             // 
@@ -476,25 +496,6 @@
             cardSubtitle.Size = new Size(430, 22);
             cardSubtitle.TabIndex = 1;
             cardSubtitle.Text = "Saisissez le libellé de l'animal à ajouter.";
-            // 
-            // button5
-            // 
-            button5.BackColor = Color.FromArgb(65, 103, 39);
-            button5.Cursor = Cursors.Hand;
-            button5.FlatAppearance.BorderSize = 0;
-            button5.FlatStyle = FlatStyle.Flat;
-            button5.Font = new Font("Segoe UI", 11.5F);
-            button5.ForeColor = Color.White;
-            button5.Location = new Point(20, 399);
-            button5.Name = "button5";
-            button5.Padding = new Padding(14, 0, 0, 0);
-            button5.RightToLeft = RightToLeft.No;
-            button5.Size = new Size(276, 44);
-            button5.TabIndex = 21;
-            button5.Text = "🏢 Ajout entrepot";
-            button5.TextAlign = ContentAlignment.MiddleLeft;
-            button5.UseVisualStyleBackColor = false;
-            button5.Click += button5_Click;
             // 
             // AjoutAnimal
             // 

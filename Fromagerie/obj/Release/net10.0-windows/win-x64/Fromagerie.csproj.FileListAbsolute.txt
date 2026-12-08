@@ -228,7 +228,6 @@ D:\users\bertrand2\Desktop\Fromagerie\Fromagerie\bin\Release\net10.0-windows\win
 D:\users\bertrand2\Desktop\Fromagerie\Fromagerie\bin\Release\net10.0-windows\win-x64\hostfxr.dll
 D:\users\bertrand2\Desktop\Fromagerie\Fromagerie\bin\Release\net10.0-windows\win-x64\hostpolicy.dll
 D:\users\bertrand2\Desktop\Fromagerie\Fromagerie\bin\Release\net10.0-windows\win-x64\mscordaccore.dll
-D:\users\bertrand2\Desktop\Fromagerie\Fromagerie\bin\Release\net10.0-windows\win-x64\mscordaccore_amd64_amd64_10.0.1126.37416.dll
 D:\users\bertrand2\Desktop\Fromagerie\Fromagerie\bin\Release\net10.0-windows\win-x64\mscordbi.dll
 D:\users\bertrand2\Desktop\Fromagerie\Fromagerie\bin\Release\net10.0-windows\win-x64\mscorrc.dll
 D:\users\bertrand2\Desktop\Fromagerie\Fromagerie\bin\Release\net10.0-windows\win-x64\msquic.dll
@@ -325,3 +324,4 @@ D:\users\bertrand2\Desktop\Fromagerie\Fromagerie\obj\Release\net10.0-windows\win
 D:\users\bertrand2\Desktop\Fromagerie\Fromagerie\obj\Release\net10.0-windows\win-x64\Fromagerie.pdb
 D:\users\bertrand2\Desktop\Fromagerie\Fromagerie\obj\Release\net10.0-windows\win-x64\Fromagerie.genruntimeconfig.cache
 D:\users\bertrand2\Desktop\Fromagerie\Fromagerie\obj\Release\net10.0-windows\win-x64\ref\Fromagerie.dll
+D:\users\bertrand2\Desktop\Fromagerie\Fromagerie\bin\Release\net10.0-windows\win-x64\mscordaccore_amd64_amd64_10.0.1526.53008.dll

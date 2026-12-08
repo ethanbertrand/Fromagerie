@@ -16,7 +16,7 @@ namespace Fromagerie
             this.Load += Livraison_commande_Load;
         }
 
-        
+
         private void Livraison_commande_Load(object sender, EventArgs e)
         {
             ChargerDonnees();
@@ -255,8 +255,24 @@ namespace Fromagerie
                 navInscription.Visible = false;
                 comptesLabel.Visible = false;
                 gestionLabel.Visible = false;
+                ajoutproducteur.Visible = false;
+                unajoutdentrepot.Visible = false;
 
             }
+        }
+
+        private void unajoutdentrepot_Click(object sender, EventArgs e)
+        {
+            AjoutEntrepot page = new AjoutEntrepot();
+            this.Hide();
+            page.Show();
+        }
+
+        private void ajoutproducteur_Click(object sender, EventArgs e)
+        {
+            AjoutProducteur page = new AjoutProducteur();
+            this.Hide();
+            page.Show();
         }
     }
 }

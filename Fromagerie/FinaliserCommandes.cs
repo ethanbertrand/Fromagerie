@@ -340,7 +340,7 @@ namespace Fromagerie
 
         private void GererBouton()
         {
-            
+
 
             // Vendeur
             if (Session.Role == "Vendeur")
@@ -353,6 +353,8 @@ namespace Fromagerie
                 navLivraison.Visible = false;
                 comptesLabel.Visible = false;
                 gestionLabel.Visible = false;
+                ajoutproducteur.Visible = false;
+                unajoutdentrepot.Visible = false;
 
             }
 
@@ -367,7 +369,23 @@ namespace Fromagerie
                 actionCard.Visible = false;
                 comptesLabel.Visible = false;
                 gestionLabel.Visible = false;
+                ajoutproducteur.Visible = false;
+                unajoutdentrepot.Visible = false;
             }
+        }
+
+        private void unajoutdentrepot_Click(object sender, EventArgs e)
+        {
+            AjoutEntrepot page = new AjoutEntrepot();
+            page.Show();
+            this.Hide();
+        }
+
+        private void ajoutproducteur_Click(object sender, EventArgs e)
+        {
+            AjoutProducteur page = new AjoutProducteur();
+            page.Show();
+            this.Hide();
         }
     }
 }

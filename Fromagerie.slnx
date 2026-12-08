@@ -1,6 +1,6 @@
 <Solution>
-  <Project Path="Fromagerie/Fromagerie.csproj" />
-  <Project Path="msiFromagerie/msiFromagerie.vdproj" Type="Installer">
+  <Project Path="Eure-et-Loir Fromage/Eure-et-Loir Fromage.vdproj" Type="Installer">
     <Build />
   </Project>
+  <Project Path="Fromagerie/Fromagerie.csproj" />
 </Solution>

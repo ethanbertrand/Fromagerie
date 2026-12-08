@@ -22,9 +22,8 @@
 
         private DataGridView dataGridView1;
         private Label label1;
-        private Button retouradmin;
 
-        private Panel sidebar;
+        private Panel unajoutproducteur;
         private Panel yellowLine;
         private Panel mainPanel;
         private Panel tableCard;
@@ -59,8 +58,9 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(commandeslivrees));
             dataGridView1 = new DataGridView();
             label1 = new Label();
-            retouradmin = new Button();
-            sidebar = new Panel();
+            unajoutproducteur = new Panel();
+            unajoutentrepot = new Button();
+            ajoutproducteur = new Button();
             deconnexion = new Button();
             actifNonPrepareBtn = new Button();
             button1 = new Button();
@@ -83,7 +83,7 @@
             tableCard = new Panel();
             cardTitle = new Label();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
-            sidebar.SuspendLayout();
+            unajoutproducteur.SuspendLayout();
             mainPanel.SuspendLayout();
             tableCard.SuspendLayout();
             SuspendLayout();
@@ -139,37 +139,70 @@
             label1.Text = "Commandes livrées";
             label1.Click += label1_Click;
             // 
-            // retouradmin
+            // unajoutproducteur
             // 
-            retouradmin.Location = new Point(207, 297);
-            retouradmin.Name = "retouradmin";
-            retouradmin.Size = new Size(75, 23);
-            retouradmin.TabIndex = 16;
+            unajoutproducteur.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
+            unajoutproducteur.BackColor = Color.FromArgb(65, 103, 39);
+            unajoutproducteur.Controls.Add(unajoutentrepot);
+            unajoutproducteur.Controls.Add(ajoutproducteur);
+            unajoutproducteur.Controls.Add(deconnexion);
+            unajoutproducteur.Controls.Add(actifNonPrepareBtn);
+            unajoutproducteur.Controls.Add(button1);
+            unajoutproducteur.Controls.Add(preparation);
+            unajoutproducteur.Controls.Add(logo);
+            unajoutproducteur.Controls.Add(logoTitle);
+            unajoutproducteur.Controls.Add(logoSubtitle);
+            unajoutproducteur.Controls.Add(separator);
+            unajoutproducteur.Controls.Add(comptesLabel);
+            unajoutproducteur.Controls.Add(navInscription);
+            unajoutproducteur.Controls.Add(gestionLabel);
+            unajoutproducteur.Controls.Add(navAnimal);
+            unajoutproducteur.Controls.Add(navLogs);
+            unajoutproducteur.Controls.Add(commandesLabel);
+            unajoutproducteur.Controls.Add(navLivraison);
+            unajoutproducteur.Location = new Point(0, 0);
+            unajoutproducteur.Name = "unajoutproducteur";
+            unajoutproducteur.Size = new Size(316, 977);
+            unajoutproducteur.TabIndex = 0;
+            unajoutproducteur.Paint += unajoutproducteur_Paint;
             // 
-            // sidebar
+            // unajoutentrepot
             // 
-            sidebar.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
-            sidebar.BackColor = Color.FromArgb(65, 103, 39);
-            sidebar.Controls.Add(deconnexion);
-            sidebar.Controls.Add(actifNonPrepareBtn);
-            sidebar.Controls.Add(button1);
-            sidebar.Controls.Add(preparation);
-            sidebar.Controls.Add(logo);
-            sidebar.Controls.Add(logoTitle);
-            sidebar.Controls.Add(logoSubtitle);
-            sidebar.Controls.Add(separator);
-            sidebar.Controls.Add(comptesLabel);
-            sidebar.Controls.Add(navInscription);
-            sidebar.Controls.Add(gestionLabel);
-            sidebar.Controls.Add(navAnimal);
-            sidebar.Controls.Add(navLogs);
-            sidebar.Controls.Add(commandesLabel);
-            sidebar.Controls.Add(navLivraison);
-            sidebar.Controls.Add(retouradmin);
-            sidebar.Location = new Point(0, 0);
-            sidebar.Name = "sidebar";
-            sidebar.Size = new Size(316, 977);
-            sidebar.TabIndex = 0;
+            unajoutentrepot.BackColor = Color.FromArgb(65, 103, 39);
+            unajoutentrepot.Cursor = Cursors.Hand;
+            unajoutentrepot.FlatAppearance.BorderSize = 0;
+            unajoutentrepot.FlatStyle = FlatStyle.Flat;
+            unajoutentrepot.Font = new Font("Segoe UI", 11.5F);
+            unajoutentrepot.ForeColor = Color.White;
+            unajoutentrepot.Location = new Point(20, 375);
+            unajoutentrepot.Name = "unajoutentrepot";
+            unajoutentrepot.Padding = new Padding(14, 0, 0, 0);
+            unajoutentrepot.RightToLeft = RightToLeft.No;
+            unajoutentrepot.Size = new Size(276, 44);
+            unajoutentrepot.TabIndex = 22;
+            unajoutentrepot.Text = "🏢 Ajout entrepot";
+            unajoutentrepot.TextAlign = ContentAlignment.MiddleLeft;
+            unajoutentrepot.UseVisualStyleBackColor = false;
+            unajoutentrepot.Click += unajoutentrepot_Click;
+            // 
+            // ajoutproducteur
+            // 
+            ajoutproducteur.BackColor = Color.FromArgb(65, 103, 39);
+            ajoutproducteur.Cursor = Cursors.Hand;
+            ajoutproducteur.FlatAppearance.BorderSize = 0;
+            ajoutproducteur.FlatStyle = FlatStyle.Flat;
+            ajoutproducteur.Font = new Font("Segoe UI", 11.5F);
+            ajoutproducteur.ForeColor = Color.White;
+            ajoutproducteur.Location = new Point(20, 337);
+            ajoutproducteur.Name = "ajoutproducteur";
+            ajoutproducteur.Padding = new Padding(14, 0, 0, 0);
+            ajoutproducteur.RightToLeft = RightToLeft.No;
+            ajoutproducteur.Size = new Size(276, 44);
+            ajoutproducteur.TabIndex = 21;
+            ajoutproducteur.Text = "℗ Ajouter Producteur";
+            ajoutproducteur.TextAlign = ContentAlignment.MiddleLeft;
+            ajoutproducteur.UseVisualStyleBackColor = false;
+            ajoutproducteur.Click += ajoutproducteur_Click;
             // 
             // deconnexion
             // 
@@ -331,7 +364,7 @@
             navAnimal.FlatStyle = FlatStyle.Flat;
             navAnimal.Font = new Font("Segoe UI", 11.5F);
             navAnimal.ForeColor = Color.White;
-            navAnimal.Location = new Point(20, 276);
+            navAnimal.Location = new Point(20, 257);
             navAnimal.Name = "navAnimal";
             navAnimal.Padding = new Padding(14, 0, 0, 0);
             navAnimal.Size = new Size(276, 44);
@@ -349,7 +382,7 @@
             navLogs.FlatStyle = FlatStyle.Flat;
             navLogs.Font = new Font("Segoe UI", 11.5F);
             navLogs.ForeColor = Color.White;
-            navLogs.Location = new Point(20, 340);
+            navLogs.Location = new Point(20, 297);
             navLogs.Name = "navLogs";
             navLogs.Padding = new Padding(14, 0, 0, 0);
             navLogs.Size = new Size(276, 44);
@@ -467,7 +500,7 @@
             ClientSize = new Size(1942, 977);
             Controls.Add(mainPanel);
             Controls.Add(yellowLine);
-            Controls.Add(sidebar);
+            Controls.Add(unajoutproducteur);
             Font = new Font("Segoe UI", 10F);
             Margin = new Padding(3, 4, 3, 4);
             MinimumSize = new Size(1100, 750);
@@ -476,7 +509,7 @@
             Text = "Commandes livrées - Eure-et-Loir Fromage";
             Load += commandeslivrees_Load;
             ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
-            sidebar.ResumeLayout(false);
+            unajoutproducteur.ResumeLayout(false);
             mainPanel.ResumeLayout(false);
             tableCard.ResumeLayout(false);
             ResumeLayout(false);
@@ -488,5 +521,7 @@
         private Button button1;
         private Button actifNonPrepareBtn;
         private Button deconnexion;
+        private Button ajoutproducteur;
+        private Button unajoutentrepot;
     }
 }

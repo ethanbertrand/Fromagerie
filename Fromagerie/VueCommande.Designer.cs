@@ -72,6 +72,8 @@ namespace Fromagerie
             livrerlescommandes = new Button();
             NomLivreur = new ComboBox();
             sidebar = new Panel();
+            ajouterentrepot = new Button();
+            ajoutproducteur = new Button();
             button2 = new Button();
             logo = new Label();
             logoTitle = new Label();
@@ -206,6 +208,8 @@ namespace Fromagerie
             // 
             sidebar.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             sidebar.BackColor = Color.FromArgb(65, 103, 39);
+            sidebar.Controls.Add(ajouterentrepot);
+            sidebar.Controls.Add(ajoutproducteur);
             sidebar.Controls.Add(button2);
             sidebar.Controls.Add(logo);
             sidebar.Controls.Add(logoTitle);
@@ -226,6 +230,44 @@ namespace Fromagerie
             sidebar.Size = new Size(316, 924);
             sidebar.TabIndex = 0;
             sidebar.Paint += sidebar_Paint;
+            // 
+            // ajouterentrepot
+            // 
+            ajouterentrepot.BackColor = Color.FromArgb(65, 103, 39);
+            ajouterentrepot.Cursor = Cursors.Hand;
+            ajouterentrepot.FlatAppearance.BorderSize = 0;
+            ajouterentrepot.FlatStyle = FlatStyle.Flat;
+            ajouterentrepot.Font = new Font("Segoe UI", 11.5F);
+            ajouterentrepot.ForeColor = Color.White;
+            ajouterentrepot.Location = new Point(20, 369);
+            ajouterentrepot.Name = "ajouterentrepot";
+            ajouterentrepot.Padding = new Padding(14, 0, 0, 0);
+            ajouterentrepot.RightToLeft = RightToLeft.No;
+            ajouterentrepot.Size = new Size(276, 44);
+            ajouterentrepot.TabIndex = 22;
+            ajouterentrepot.Text = "🏢 Ajout entrepot";
+            ajouterentrepot.TextAlign = ContentAlignment.MiddleLeft;
+            ajouterentrepot.UseVisualStyleBackColor = false;
+            ajouterentrepot.Click += ajouterentrepot_Click;
+            // 
+            // ajoutproducteur
+            // 
+            ajoutproducteur.BackColor = Color.FromArgb(65, 103, 39);
+            ajoutproducteur.Cursor = Cursors.Hand;
+            ajoutproducteur.FlatAppearance.BorderSize = 0;
+            ajoutproducteur.FlatStyle = FlatStyle.Flat;
+            ajoutproducteur.Font = new Font("Segoe UI", 11.5F);
+            ajoutproducteur.ForeColor = Color.White;
+            ajoutproducteur.Location = new Point(22, 329);
+            ajoutproducteur.Name = "ajoutproducteur";
+            ajoutproducteur.Padding = new Padding(14, 0, 0, 0);
+            ajoutproducteur.RightToLeft = RightToLeft.No;
+            ajoutproducteur.Size = new Size(276, 44);
+            ajoutproducteur.TabIndex = 21;
+            ajoutproducteur.Text = "℗ Ajouter Producteur";
+            ajoutproducteur.TextAlign = ContentAlignment.MiddleLeft;
+            ajoutproducteur.UseVisualStyleBackColor = false;
+            ajoutproducteur.Click += ajoutproducteur_Click;
             // 
             // button2
             // 
@@ -334,7 +376,7 @@ namespace Fromagerie
             navAnimal.FlatStyle = FlatStyle.Flat;
             navAnimal.Font = new Font("Segoe UI", 11.5F);
             navAnimal.ForeColor = Color.White;
-            navAnimal.Location = new Point(20, 260);
+            navAnimal.Location = new Point(20, 247);
             navAnimal.Name = "navAnimal";
             navAnimal.Padding = new Padding(14, 0, 0, 0);
             navAnimal.Size = new Size(276, 44);
@@ -352,7 +394,7 @@ namespace Fromagerie
             navLogs.FlatStyle = FlatStyle.Flat;
             navLogs.Font = new Font("Segoe UI", 11.5F);
             navLogs.ForeColor = Color.White;
-            navLogs.Location = new Point(22, 328);
+            navLogs.Location = new Point(20, 288);
             navLogs.Name = "navLogs";
             navLogs.Padding = new Padding(14, 0, 0, 0);
             navLogs.Size = new Size(276, 44);
@@ -597,5 +639,7 @@ namespace Fromagerie
         #endregion
 
         private Button button2;
+        private Button ajoutproducteur;
+        private Button ajouterentrepot;
     }
 }

@@ -120,3 +120,4 @@ D:\users\bertrand2\Desktop\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Froma
 D:\users\bertrand2\Desktop\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.genruntimeconfig.cache
 D:\users\bertrand2\Desktop\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\ref\Fromagerie.dll
 D:\users\bertrand2\Desktop\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.catalogue.resources
+D:\users\bertrand2\Desktop\Fromagerie\Fromagerie\bin\Debug\net10.0-windows\Fromagerie.runtimeconfig.dev.json

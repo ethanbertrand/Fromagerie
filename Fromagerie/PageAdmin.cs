@@ -216,5 +216,12 @@ namespace Fromagerie
             page.Show();
             this.Hide();
         }
+
+        private void pagevendeur_Click(object sender, EventArgs e)
+        {
+            Form1 page = new Form1();
+            page.Show();
+                this.Hide();
+        }
     }
 }

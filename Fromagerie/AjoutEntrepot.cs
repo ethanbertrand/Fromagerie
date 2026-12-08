@@ -31,7 +31,7 @@ namespace Fromagerie
                 return;
             }
 
-            
+
             if (!int.TryParse(nbzone, out int nombreZone) || nombreZone <= 0)
             {
                 MessageBox.Show("Veuillez saisir un nombre de zones valide.");
@@ -44,14 +44,14 @@ namespace Fromagerie
                 {
                     conn.Open();
 
-                    
+
                     using (MySqlTransaction transaction = conn.BeginTransaction())
                     {
                         try
                         {
                             int idVille;
 
-                            
+
                             string queryVille = "SELECT id_ville FROM Ville WHERE Nom = @Ville";
 
                             using (MySqlCommand cmdVille = new MySqlCommand(queryVille, conn, transaction))
@@ -62,7 +62,7 @@ namespace Fromagerie
 
                                 if (resultat != null)
                                 {
-                                    
+
                                     idVille = Convert.ToInt32(resultat);
                                 }
                                 else
@@ -114,6 +114,79 @@ namespace Fromagerie
         private void AjoutEntrepot_Load(object sender, EventArgs e)
         {
 
+        }
+
+        private void villeentrepot_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void navInscription_Click_1(object sender, EventArgs e)
+        {
+            PageAdmin page = new PageAdmin();
+            page.Show();
+            this.Hide();
+        }
+
+        private void ajoutproducteur_Click(object sender, EventArgs e)
+        {
+            AjoutProducteur page = new AjoutProducteur();
+            page.Show();
+            this.Hide();
+        }
+
+        private void navAnimal_Click(object sender, EventArgs e)
+        {
+            AjoutAnimal page = new AjoutAnimal();
+            page.Show();
+            this.Hide();
+        }
+
+        private void navLogs_Click(object sender, EventArgs e)
+        {
+            logs page = new logs();
+            page.Show();
+            this.Hide();
+        }
+
+        private void pageentreepots_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            FinaliserCommandes page = new FinaliserCommandes();
+            page.Show();
+            this.Hide();
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            Form1 page = new Form1();
+            page.Show();
+            this.Hide();
+        }
+
+        private void navCommandes_Click(object sender, EventArgs e)
+        {
+            VueCommande page = new VueCommande();
+            page.Show();
+            this.Hide();
+        }
+
+        private void navLivraison_Click(object sender, EventArgs e)
+        {
+            Livraison_commande page = new Livraison_commande();
+            page.Show();
+            this.Hide();
+        }
+
+        private void navLivrees_Click(object sender, EventArgs e)
+        {
+            commandeslivrees page = new commandeslivrees();
+            page.Show();
+            this.Hide();
         }
     }
 }

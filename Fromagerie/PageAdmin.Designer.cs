@@ -56,6 +56,7 @@ namespace Fromagerie
             livrees = new Button();
             livraison_ = new Button();
             sidebar = new Panel();
+            button5 = new Button();
             button4 = new Button();
             button3 = new Button();
             navCommandes = new Button();
@@ -69,7 +70,7 @@ namespace Fromagerie
             logo = new Label();
             mainPanel = new Panel();
             yellowLine = new Panel();
-            button5 = new Button();
+            pagevendeur = new Button();
             inscriptionPanel.SuspendLayout();
             sidebar.SuspendLayout();
             mainPanel.SuspendLayout();
@@ -297,6 +298,7 @@ namespace Fromagerie
             // 
             sidebar.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             sidebar.BackColor = Color.FromArgb(65, 103, 39);
+            sidebar.Controls.Add(pagevendeur);
             sidebar.Controls.Add(button5);
             sidebar.Controls.Add(button4);
             sidebar.Controls.Add(button3);
@@ -318,6 +320,25 @@ namespace Fromagerie
             sidebar.Name = "sidebar";
             sidebar.Size = new Size(316, 1082);
             sidebar.TabIndex = 2;
+            // 
+            // button5
+            // 
+            button5.BackColor = Color.FromArgb(65, 103, 39);
+            button5.Cursor = Cursors.Hand;
+            button5.FlatAppearance.BorderSize = 0;
+            button5.FlatStyle = FlatStyle.Flat;
+            button5.Font = new Font("Segoe UI", 11.5F);
+            button5.ForeColor = Color.White;
+            button5.Location = new Point(20, 456);
+            button5.Name = "button5";
+            button5.Padding = new Padding(14, 0, 0, 0);
+            button5.RightToLeft = RightToLeft.No;
+            button5.Size = new Size(276, 44);
+            button5.TabIndex = 20;
+            button5.Text = "🏢 Ajout entrepot";
+            button5.TextAlign = ContentAlignment.MiddleLeft;
+            button5.UseVisualStyleBackColor = false;
+            button5.Click += button5_Click;
             // 
             // button4
             // 
@@ -492,24 +513,22 @@ namespace Fromagerie
             yellowLine.Size = new Size(276, 1082);
             yellowLine.TabIndex = 1;
             // 
-            // button5
+            // pagevendeur
             // 
-            button5.BackColor = Color.FromArgb(65, 103, 39);
-            button5.Cursor = Cursors.Hand;
-            button5.FlatAppearance.BorderSize = 0;
-            button5.FlatStyle = FlatStyle.Flat;
-            button5.Font = new Font("Segoe UI", 11.5F);
-            button5.ForeColor = Color.White;
-            button5.Location = new Point(20, 456);
-            button5.Name = "button5";
-            button5.Padding = new Padding(14, 0, 0, 0);
-            button5.RightToLeft = RightToLeft.No;
-            button5.Size = new Size(276, 44);
-            button5.TabIndex = 20;
-            button5.Text = "🏢 Ajout entrepot";
-            button5.TextAlign = ContentAlignment.MiddleLeft;
-            button5.UseVisualStyleBackColor = false;
-            button5.Click += button5_Click;
+            pagevendeur.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            pagevendeur.BackColor = Color.FromArgb(65, 103, 39);
+            pagevendeur.Cursor = Cursors.Hand;
+            pagevendeur.FlatAppearance.BorderColor = Color.FromArgb(166, 192, 143);
+            pagevendeur.FlatStyle = FlatStyle.Flat;
+            pagevendeur.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
+            pagevendeur.ForeColor = Color.White;
+            pagevendeur.Location = new Point(20, 942);
+            pagevendeur.Name = "pagevendeur";
+            pagevendeur.Size = new Size(276, 52);
+            pagevendeur.TabIndex = 21;
+            pagevendeur.Text = "←  Déconnexion";
+            pagevendeur.UseVisualStyleBackColor = false;
+            pagevendeur.Click += pagevendeur_Click;
             // 
             // PageAdmin
             // 
@@ -555,5 +574,6 @@ namespace Fromagerie
         private Button button3;
         private Button button4;
         private Button button5;
+        private Button pagevendeur;
     }
 }

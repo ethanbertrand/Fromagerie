@@ -76,6 +76,8 @@
             button1 = new Button();
             pagevendeur = new Button();
             sidebar = new Panel();
+            unajoutdentrepot = new Button();
+            ajoutproducteur = new Button();
             logo = new Label();
             logoTitle = new Label();
             logoSubtitle = new Label();
@@ -245,6 +247,8 @@
             // 
             sidebar.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             sidebar.BackColor = Color.FromArgb(65, 103, 39);
+            sidebar.Controls.Add(unajoutdentrepot);
+            sidebar.Controls.Add(ajoutproducteur);
             sidebar.Controls.Add(logo);
             sidebar.Controls.Add(logoTitle);
             sidebar.Controls.Add(logoSubtitle);
@@ -264,6 +268,44 @@
             sidebar.Name = "sidebar";
             sidebar.Size = new Size(316, 916);
             sidebar.TabIndex = 0;
+            // 
+            // unajoutdentrepot
+            // 
+            unajoutdentrepot.BackColor = Color.FromArgb(65, 103, 39);
+            unajoutdentrepot.Cursor = Cursors.Hand;
+            unajoutdentrepot.FlatAppearance.BorderSize = 0;
+            unajoutdentrepot.FlatStyle = FlatStyle.Flat;
+            unajoutdentrepot.Font = new Font("Segoe UI", 11.5F);
+            unajoutdentrepot.ForeColor = Color.White;
+            unajoutdentrepot.Location = new Point(20, 374);
+            unajoutdentrepot.Name = "unajoutdentrepot";
+            unajoutdentrepot.Padding = new Padding(14, 0, 0, 0);
+            unajoutdentrepot.RightToLeft = RightToLeft.No;
+            unajoutdentrepot.Size = new Size(276, 44);
+            unajoutdentrepot.TabIndex = 23;
+            unajoutdentrepot.Text = "🏢 Ajout entrepot";
+            unajoutdentrepot.TextAlign = ContentAlignment.MiddleLeft;
+            unajoutdentrepot.UseVisualStyleBackColor = false;
+            unajoutdentrepot.Click += unajoutdentrepot_Click;
+            // 
+            // ajoutproducteur
+            // 
+            ajoutproducteur.BackColor = Color.FromArgb(65, 103, 39);
+            ajoutproducteur.Cursor = Cursors.Hand;
+            ajoutproducteur.FlatAppearance.BorderSize = 0;
+            ajoutproducteur.FlatStyle = FlatStyle.Flat;
+            ajoutproducteur.Font = new Font("Segoe UI", 11.5F);
+            ajoutproducteur.ForeColor = Color.White;
+            ajoutproducteur.Location = new Point(20, 335);
+            ajoutproducteur.Name = "ajoutproducteur";
+            ajoutproducteur.Padding = new Padding(14, 0, 0, 0);
+            ajoutproducteur.RightToLeft = RightToLeft.No;
+            ajoutproducteur.Size = new Size(276, 44);
+            ajoutproducteur.TabIndex = 22;
+            ajoutproducteur.Text = "℗ Ajouter Producteur";
+            ajoutproducteur.TextAlign = ContentAlignment.MiddleLeft;
+            ajoutproducteur.UseVisualStyleBackColor = false;
+            ajoutproducteur.Click += ajoutproducteur_Click;
             // 
             // logo
             // 
@@ -354,7 +396,7 @@
             navAnimal.FlatStyle = FlatStyle.Flat;
             navAnimal.Font = new Font("Segoe UI", 11.5F);
             navAnimal.ForeColor = Color.White;
-            navAnimal.Location = new Point(20, 273);
+            navAnimal.Location = new Point(20, 257);
             navAnimal.Name = "navAnimal";
             navAnimal.Padding = new Padding(14, 0, 0, 0);
             navAnimal.Size = new Size(276, 44);
@@ -372,7 +414,7 @@
             navLogs.FlatStyle = FlatStyle.Flat;
             navLogs.Font = new Font("Segoe UI", 11.5F);
             navLogs.ForeColor = Color.White;
-            navLogs.Location = new Point(20, 323);
+            navLogs.Location = new Point(20, 297);
             navLogs.Name = "navLogs";
             navLogs.Padding = new Padding(14, 0, 0, 0);
             navLogs.Size = new Size(276, 44);
@@ -387,7 +429,7 @@
             commandesLabel.BackColor = Color.Transparent;
             commandesLabel.Font = new Font("Segoe UI", 8.5F, FontStyle.Bold);
             commandesLabel.ForeColor = Color.FromArgb(182, 206, 162);
-            commandesLabel.Location = new Point(22, 412);
+            commandesLabel.Location = new Point(20, 442);
             commandesLabel.Name = "commandesLabel";
             commandesLabel.Size = new Size(260, 20);
             commandesLabel.TabIndex = 10;
@@ -401,7 +443,7 @@
             actifNonPrepareBtn.FlatStyle = FlatStyle.Flat;
             actifNonPrepareBtn.Font = new Font("Segoe UI", 11.5F, FontStyle.Bold);
             actifNonPrepareBtn.ForeColor = Color.FromArgb(49, 83, 29);
-            actifNonPrepareBtn.Location = new Point(20, 440);
+            actifNonPrepareBtn.Location = new Point(20, 479);
             actifNonPrepareBtn.Name = "actifNonPrepareBtn";
             actifNonPrepareBtn.Padding = new Padding(14, 0, 0, 0);
             actifNonPrepareBtn.Size = new Size(276, 46);
@@ -419,7 +461,7 @@
             navPreparees.FlatStyle = FlatStyle.Flat;
             navPreparees.Font = new Font("Segoe UI", 11.5F);
             navPreparees.ForeColor = Color.White;
-            navPreparees.Location = new Point(20, 492);
+            navPreparees.Location = new Point(20, 531);
             navPreparees.Name = "navPreparees";
             navPreparees.Padding = new Padding(14, 0, 0, 0);
             navPreparees.Size = new Size(276, 44);
@@ -437,7 +479,7 @@
             navLivraison.FlatStyle = FlatStyle.Flat;
             navLivraison.Font = new Font("Segoe UI", 11.5F);
             navLivraison.ForeColor = Color.White;
-            navLivraison.Location = new Point(20, 542);
+            navLivraison.Location = new Point(20, 581);
             navLivraison.Name = "navLivraison";
             navLivraison.Padding = new Padding(14, 0, 0, 0);
             navLivraison.Size = new Size(276, 44);
@@ -455,7 +497,7 @@
             navLivrees.FlatStyle = FlatStyle.Flat;
             navLivrees.Font = new Font("Segoe UI", 11.5F);
             navLivrees.ForeColor = Color.White;
-            navLivrees.Location = new Point(20, 592);
+            navLivrees.Location = new Point(20, 631);
             navLivrees.Name = "navLivrees";
             navLivrees.Padding = new Padding(14, 0, 0, 0);
             navLivrees.Size = new Size(276, 44);
@@ -588,5 +630,8 @@
         }
 
         #endregion
+
+        private Button ajoutproducteur;
+        private Button unajoutdentrepot;
     }
 }
