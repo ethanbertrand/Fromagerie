@@ -16,6 +16,7 @@ namespace Fromagerie
             InitializeComponent();
         }
 
+
         private void button1_Click(object sender, EventArgs e)
         {
             Histoire page = new Histoire();
