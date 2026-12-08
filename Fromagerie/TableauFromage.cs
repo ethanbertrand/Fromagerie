@@ -71,17 +71,6 @@ namespace Fromagerie
             }
 
             fromagetb.ResumeLayout();
-
-        }
-
-        private void fromagetb_Paint(object sender, PaintEventArgs e)
-        {
-
-        }
-
-        private void catalog_Paint(object sender, PaintEventArgs e)
-        {
-
         }
     }
 }

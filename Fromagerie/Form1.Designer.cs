@@ -1,394 +1,285 @@
-﻿namespace Fromagerie
+
+namespace Fromagerie
 {
     partial class Form1
     {
-        /// <summary>
-        ///  Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
+        private Button Inscription;
+        private Label label1;
+        private TextBox NomTB;
+        private TextBox mdp;
+        private TextBox mdpinscription;
+        private Button TestMDP;
+        private Label label2;
+        private Label logo;
+        private Label LienInscription;
+        private Panel card;
+        private PictureBox brandLogo;
+        private Label welcomeTitle;
+        private Label subtitle;
+        private Label footer;
+        private Panel usernamePanel;
+        private Panel passwordPanel;
+        private Label userIcon;
+        private Label lockIcon;
 
-        /// <summary>
-        ///  Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
-            {
                 components.Dispose();
-            }
+
             base.Dispose(disposing);
         }
 
-        #region Windows Form Designer generated code
-
-        /// <summary>
-        ///  Required method for Designer support - do not modify
-        ///  the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
             Inscription = new Button();
             label1 = new Label();
-            button1 = new Button();
             NomTB = new TextBox();
             mdp = new TextBox();
+            mdpinscription = new TextBox();
             TestMDP = new Button();
-            InscripUserTb = new TextBox();
-            InscripMDPUser = new TextBox();
-            envoiepagefromage = new Button();
-            AjoutAchatB = new Button();
             label2 = new Label();
-            AjoutCommandeB = new Button();
-            AjoutRoleB = new Button();
-            RoleCB = new ComboBox();
-            AjoutTypeFromageB = new Button();
-            AjoutProducteur = new Button();
-            button2 = new Button();
-            AjoutPermissionDesRolesB = new Button();
-            AjoutEntrepotB = new Button();
-            AjoutZoneB = new Button();
-            AjoutEmplacementB = new Button();
-            AjoutMouvementB = new Button();
-            TableauFromageB = new Button();
-            TableauLogsB = new Button();
-            testCatalogBtn = new Button();
-            button3 = new Button();
+            logo = new Label();
+            LienInscription = new Label();
+            card = new Panel();
+            brandLogo = new PictureBox();
+            welcomeTitle = new Label();
+            subtitle = new Label();
+            usernamePanel = new Panel();
+            userIcon = new Label();
+            passwordPanel = new Panel();
+            lockIcon = new Label();
+            footer = new Label();
+            card.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)brandLogo).BeginInit();
+            usernamePanel.SuspendLayout();
+            passwordPanel.SuspendLayout();
             SuspendLayout();
             // 
             // Inscription
             // 
-            Inscription.Location = new Point(805, 352);
+            Inscription.Location = new Point(0, 0);
             Inscription.Name = "Inscription";
-            Inscription.Size = new Size(101, 41);
+            Inscription.Size = new Size(75, 23);
             Inscription.TabIndex = 0;
-            Inscription.Text = "Inscription";
-            Inscription.UseVisualStyleBackColor = true;
-            Inscription.Click += button1_Click;
+            Inscription.Visible = false;
             // 
             // label1
             // 
-            label1.Location = new Point(476, 101);
+            label1.Location = new Point(0, 0);
             label1.Name = "label1";
-            label1.Size = new Size(126, 20);
-            label1.TabIndex = 4;
-            label1.Text = "Eure-Et-Loir Fromage";
-            label1.Click += label1_Click;
-            // 
-            // button1
-            // 
-            button1.Location = new Point(110, 68);
-            button1.Margin = new Padding(3, 2, 3, 2);
-            button1.Name = "button1";
-            button1.Size = new Size(82, 22);
-            button1.TabIndex = 5;
-            button1.Text = "test";
-            button1.UseVisualStyleBackColor = true;
-            button1.Click += button1_Click_1;
+            label1.Size = new Size(100, 23);
+            label1.TabIndex = 0;
+            label1.Visible = false;
             // 
             // NomTB
             // 
-            NomTB.Location = new Point(223, 223);
-            NomTB.Margin = new Padding(3, 2, 3, 2);
+            NomTB.BorderStyle = BorderStyle.None;
+            NomTB.Font = new Font("Segoe UI", 17F);
+            NomTB.ForeColor = Color.FromArgb(65, 72, 60);
+            NomTB.Location = new Point(82, 20);
             NomTB.Name = "NomTB";
-            NomTB.Size = new Size(110, 23);
-            NomTB.TabIndex = 6;
+            NomTB.PlaceholderText = "Identifiant";
+            NomTB.Size = new Size(510, 31);
+            NomTB.TabIndex = 1;
             NomTB.TextChanged += Nom_TextChanged;
             // 
             // mdp
             // 
-            mdp.Location = new Point(223, 268);
-            mdp.Margin = new Padding(3, 2, 3, 2);
+            mdp.BorderStyle = BorderStyle.None;
+            mdp.Font = new Font("Segoe UI", 17F);
+            mdp.ForeColor = Color.FromArgb(65, 72, 60);
+            mdp.Location = new Point(82, 20);
             mdp.Name = "mdp";
-            mdp.Size = new Size(110, 23);
-            mdp.TabIndex = 7;
+            mdp.PasswordChar = '•';
+            mdp.PlaceholderText = "Mot de passe";
+            mdp.Size = new Size(510, 31);
+            mdp.TabIndex = 1;
             mdp.TextChanged += mdp_TextChanged;
+            // 
+            // mdpinscription
+            // 
+            mdpinscription.Location = new Point(0, 0);
+            mdpinscription.Name = "mdpinscription";
+            mdpinscription.Size = new Size(100, 23);
+            mdpinscription.TabIndex = 0;
+            mdpinscription.Visible = false;
             // 
             // TestMDP
             // 
-            TestMDP.Location = new Point(233, 336);
-            TestMDP.Margin = new Padding(3, 2, 3, 2);
+            TestMDP.BackColor = Color.FromArgb(65, 103, 39);
+            TestMDP.Cursor = Cursors.Hand;
+            TestMDP.FlatAppearance.BorderSize = 0;
+            TestMDP.FlatStyle = FlatStyle.Flat;
+            TestMDP.Font = new Font("Segoe UI", 19F, FontStyle.Bold);
+            TestMDP.ForeColor = Color.White;
+            TestMDP.Location = new Point(70, 680);
             TestMDP.Name = "TestMDP";
-            TestMDP.Size = new Size(82, 22);
-            TestMDP.TabIndex = 8;
-            TestMDP.Text = "Connexion";
-            TestMDP.UseVisualStyleBackColor = true;
+            TestMDP.Size = new Size(620, 82);
+            TestMDP.TabIndex = 6;
+            TestMDP.Text = "➜   Se connecter";
+            TestMDP.UseVisualStyleBackColor = false;
             TestMDP.Click += TestMDP_Click;
-            // 
-            // InscripUserTb
-            // 
-            InscripUserTb.Location = new Point(780, 223);
-            InscripUserTb.Margin = new Padding(3, 2, 3, 2);
-            InscripUserTb.Name = "InscripUserTb";
-            InscripUserTb.Size = new Size(144, 23);
-            InscripUserTb.TabIndex = 9;
-            InscripUserTb.TextChanged += InscripUserTb_TextChanged;
-            // 
-            // InscripMDPUser
-            // 
-            InscripMDPUser.Location = new Point(796, 254);
-            InscripMDPUser.Margin = new Padding(3, 2, 3, 2);
-            InscripMDPUser.Name = "InscripMDPUser";
-            InscripMDPUser.Size = new Size(110, 23);
-            InscripMDPUser.TabIndex = 10;
-            InscripMDPUser.TextChanged += InscripMDPUser_TextChanged;
-            // 
-            // envoiepagefromage
-            // 
-            envoiepagefromage.Location = new Point(100, 590);
-            envoiepagefromage.Margin = new Padding(3, 2, 3, 2);
-            envoiepagefromage.Name = "envoiepagefromage";
-            envoiepagefromage.Size = new Size(125, 28);
-            envoiepagefromage.TabIndex = 11;
-            envoiepagefromage.Text = "AjoutFromage";
-            envoiepagefromage.UseVisualStyleBackColor = true;
-            envoiepagefromage.Click += envoiepage_Click;
-            // 
-            // AjoutAchatB
-            // 
-            AjoutAchatB.Location = new Point(290, 590);
-            AjoutAchatB.Margin = new Padding(3, 2, 3, 2);
-            AjoutAchatB.Name = "AjoutAchatB";
-            AjoutAchatB.Size = new Size(125, 28);
-            AjoutAchatB.TabIndex = 12;
-            AjoutAchatB.Text = "AjoutAchat";
-            AjoutAchatB.UseVisualStyleBackColor = true;
-            AjoutAchatB.Click += AjoutAchatB_Click;
             // 
             // label2
             // 
-            label2.Location = new Point(221, 172);
+            label2.Location = new Point(0, 0);
             label2.Name = "label2";
-            label2.Size = new Size(126, 20);
-            label2.TabIndex = 13;
+            label2.Size = new Size(100, 23);
+            label2.TabIndex = 0;
+            label2.Visible = false;
             // 
-            // AjoutCommandeB
+            // logo
             // 
-            AjoutCommandeB.Location = new Point(486, 590);
-            AjoutCommandeB.Margin = new Padding(3, 2, 3, 2);
-            AjoutCommandeB.Name = "AjoutCommandeB";
-            AjoutCommandeB.Size = new Size(125, 28);
-            AjoutCommandeB.TabIndex = 14;
-            AjoutCommandeB.Text = "AjoutCommande";
-            AjoutCommandeB.UseVisualStyleBackColor = true;
-            AjoutCommandeB.Click += AjoutCommande_Click;
+            logo.Location = new Point(0, 0);
+            logo.Name = "logo";
+            logo.Size = new Size(100, 23);
+            logo.TabIndex = 0;
+            logo.Visible = false;
             // 
-            // AjoutRoleB
+            // LienInscription
             // 
-            AjoutRoleB.Location = new Point(676, 590);
-            AjoutRoleB.Margin = new Padding(3, 2, 3, 2);
-            AjoutRoleB.Name = "AjoutRoleB";
-            AjoutRoleB.Size = new Size(125, 28);
-            AjoutRoleB.TabIndex = 15;
-            AjoutRoleB.Text = "AjoutRole";
-            AjoutRoleB.UseVisualStyleBackColor = true;
-            AjoutRoleB.Click += AjoutRoleB_Click;
+            LienInscription.Cursor = Cursors.Hand;
+            LienInscription.Font = new Font("Segoe UI", 12F, FontStyle.Underline);
+            LienInscription.ForeColor = Color.FromArgb(65, 103, 39);
+            LienInscription.Location = new Point(100, 785);
+            LienInscription.Name = "LienInscription";
+            LienInscription.Size = new Size(560, 36);
+            LienInscription.TabIndex = 7;
+            LienInscription.Text = "Pas encore de compte ?  Créer un compte";
+            LienInscription.TextAlign = ContentAlignment.MiddleCenter;
+            LienInscription.Click += label3_Click;
             // 
-            // RoleCB
+            // card
             // 
-            RoleCB.FormattingEnabled = true;
-            RoleCB.Location = new Point(790, 310);
-            RoleCB.Margin = new Padding(3, 2, 3, 2);
-            RoleCB.Name = "RoleCB";
-            RoleCB.Size = new Size(134, 23);
-            RoleCB.TabIndex = 16;
-            RoleCB.SelectedIndexChanged += RoleCB_SelectedIndexChanged;
+            card.Anchor = AnchorStyles.None;
+            card.BackColor = Color.White;
+            card.Controls.Add(brandLogo);
+            card.Controls.Add(welcomeTitle);
+            card.Controls.Add(subtitle);
+            card.Controls.Add(usernamePanel);
+            card.Controls.Add(passwordPanel);
+            card.Controls.Add(TestMDP);
+            card.Controls.Add(LienInscription);
+            card.Controls.Add(footer);
+            card.Location = new Point(388, 55);
+            card.Name = "card";
+            card.Padding = new Padding(5);
+            card.Size = new Size(760, 900);
+            card.TabIndex = 0;
             // 
-            // AjoutTypeFromageB
+            // brandLogo
             // 
-            AjoutTypeFromageB.Location = new Point(847, 590);
-            AjoutTypeFromageB.Margin = new Padding(3, 2, 3, 2);
-            AjoutTypeFromageB.Name = "AjoutTypeFromageB";
-            AjoutTypeFromageB.Size = new Size(125, 28);
-            AjoutTypeFromageB.TabIndex = 17;
-            AjoutTypeFromageB.Text = "AjoutTypeFromage";
-            AjoutTypeFromageB.UseVisualStyleBackColor = true;
-            AjoutTypeFromageB.Click += AjoutTypeFromageB_Click;
+            brandLogo.BackColor = Color.Transparent;
+            brandLogo.Image = Properties.Resources.brandlogo;
+            brandLogo.Location = new Point(233, 25);
+            brandLogo.Name = "brandLogo";
+            brandLogo.Size = new Size(293, 262);
+            brandLogo.SizeMode = PictureBoxSizeMode.Zoom;
+            brandLogo.TabIndex = 0;
+            brandLogo.TabStop = false;
+            brandLogo.Click += brandLogo_Click;
             // 
-            // AjoutProducteur
+            // welcomeTitle
             // 
-            AjoutProducteur.Location = new Point(100, 660);
-            AjoutProducteur.Margin = new Padding(3, 2, 3, 2);
-            AjoutProducteur.Name = "AjoutProducteur";
-            AjoutProducteur.Size = new Size(125, 28);
-            AjoutProducteur.TabIndex = 18;
-            AjoutProducteur.Text = "AjoutProducteurB";
-            AjoutProducteur.UseVisualStyleBackColor = true;
-            AjoutProducteur.Click += AjoutProducteur_Click;
+            welcomeTitle.Font = new Font("Segoe UI", 36F, FontStyle.Bold);
+            welcomeTitle.ForeColor = Color.FromArgb(35, 69, 20);
+            welcomeTitle.Location = new Point(50, 290);
+            welcomeTitle.Name = "welcomeTitle";
+            welcomeTitle.Size = new Size(660, 72);
+            welcomeTitle.TabIndex = 2;
+            welcomeTitle.Text = "Bienvenue";
+            welcomeTitle.TextAlign = ContentAlignment.MiddleCenter;
             // 
-            // button2
+            // subtitle
             // 
-            button2.Location = new Point(290, 660);
-            button2.Margin = new Padding(3, 2, 3, 2);
-            button2.Name = "button2";
-            button2.Size = new Size(125, 28);
-            button2.TabIndex = 19;
-            button2.Text = "AjoutPermission";
-            button2.UseVisualStyleBackColor = true;
-            button2.Click += button2_Click;
+            subtitle.Font = new Font("Segoe UI", 17F);
+            subtitle.ForeColor = Color.FromArgb(65, 103, 39);
+            subtitle.Location = new Point(35, 365);
+            subtitle.Name = "subtitle";
+            subtitle.Size = new Size(690, 42);
+            subtitle.TabIndex = 3;
+            subtitle.Text = "Connectez-vous pour accéder à votre espace";
+            subtitle.TextAlign = ContentAlignment.MiddleCenter;
             // 
-            // AjoutPermissionDesRolesB
+            // usernamePanel
             // 
-            AjoutPermissionDesRolesB.Location = new Point(459, 660);
-            AjoutPermissionDesRolesB.Margin = new Padding(3, 2, 3, 2);
-            AjoutPermissionDesRolesB.Name = "AjoutPermissionDesRolesB";
-            AjoutPermissionDesRolesB.Size = new Size(164, 28);
-            AjoutPermissionDesRolesB.TabIndex = 20;
-            AjoutPermissionDesRolesB.Text = "AjoutPermissionDesRoles";
-            AjoutPermissionDesRolesB.UseVisualStyleBackColor = true;
-            AjoutPermissionDesRolesB.Click += AjoutPermissionDesRolesB_Click;
+            usernamePanel.BackColor = Color.White;
+            usernamePanel.BorderStyle = BorderStyle.FixedSingle;
+            usernamePanel.Controls.Add(userIcon);
+            usernamePanel.Controls.Add(NomTB);
+            usernamePanel.Location = new Point(70, 465);
+            usernamePanel.Name = "usernamePanel";
+            usernamePanel.Size = new Size(620, 76);
+            usernamePanel.TabIndex = 4;
             // 
-            // AjoutEntrepotB
+            // userIcon
             // 
-            AjoutEntrepotB.Location = new Point(682, 658);
-            AjoutEntrepotB.Margin = new Padding(3, 2, 3, 2);
-            AjoutEntrepotB.Name = "AjoutEntrepotB";
-            AjoutEntrepotB.Size = new Size(119, 30);
-            AjoutEntrepotB.TabIndex = 21;
-            AjoutEntrepotB.Text = "AjoutEntrepot";
-            AjoutEntrepotB.UseVisualStyleBackColor = true;
-            AjoutEntrepotB.Click += AjoutEntrepotB_Click;
+            userIcon.Font = new Font("Segoe UI Symbol", 25F);
+            userIcon.ForeColor = Color.FromArgb(65, 103, 39);
+            userIcon.Location = new Point(12, 8);
+            userIcon.Name = "userIcon";
+            userIcon.Size = new Size(55, 55);
+            userIcon.TabIndex = 0;
+            userIcon.Text = "📧";
+            userIcon.TextAlign = ContentAlignment.MiddleCenter;
             // 
-            // AjoutZoneB
+            // passwordPanel
             // 
-            AjoutZoneB.Location = new Point(847, 660);
-            AjoutZoneB.Margin = new Padding(3, 2, 3, 2);
-            AjoutZoneB.Name = "AjoutZoneB";
-            AjoutZoneB.Size = new Size(119, 30);
-            AjoutZoneB.TabIndex = 22;
-            AjoutZoneB.Text = "AjoutZone";
-            AjoutZoneB.UseVisualStyleBackColor = true;
-            AjoutZoneB.Click += AjoutZoneB_Click;
+            passwordPanel.BackColor = Color.White;
+            passwordPanel.BorderStyle = BorderStyle.FixedSingle;
+            passwordPanel.Controls.Add(lockIcon);
+            passwordPanel.Controls.Add(mdp);
+            passwordPanel.Location = new Point(70, 565);
+            passwordPanel.Name = "passwordPanel";
+            passwordPanel.Size = new Size(620, 76);
+            passwordPanel.TabIndex = 5;
             // 
-            // AjoutEmplacementB
+            // lockIcon
             // 
-            AjoutEmplacementB.Location = new Point(100, 724);
-            AjoutEmplacementB.Margin = new Padding(3, 2, 3, 2);
-            AjoutEmplacementB.Name = "AjoutEmplacementB";
-            AjoutEmplacementB.Size = new Size(130, 28);
-            AjoutEmplacementB.TabIndex = 23;
-            AjoutEmplacementB.Text = "AjoutEmplacement";
-            AjoutEmplacementB.UseVisualStyleBackColor = true;
-            AjoutEmplacementB.Click += AjoutEmplacementB_Click;
+            lockIcon.Font = new Font("Segoe UI Emoji", 22F);
+            lockIcon.ForeColor = Color.FromArgb(65, 103, 39);
+            lockIcon.Location = new Point(12, 8);
+            lockIcon.Name = "lockIcon";
+            lockIcon.Size = new Size(55, 55);
+            lockIcon.TabIndex = 0;
+            lockIcon.Text = "🔒";
+            lockIcon.TextAlign = ContentAlignment.MiddleCenter;
             // 
-            // AjoutMouvementB
+            // footer
             // 
-            AjoutMouvementB.Location = new Point(290, 724);
-            AjoutMouvementB.Margin = new Padding(3, 2, 3, 2);
-            AjoutMouvementB.Name = "AjoutMouvementB";
-            AjoutMouvementB.Size = new Size(125, 28);
-            AjoutMouvementB.TabIndex = 24;
-            AjoutMouvementB.Text = "AjoutMouvement";
-            AjoutMouvementB.UseVisualStyleBackColor = true;
-            AjoutMouvementB.Click += AjoutMouvementB_Click;
-            // 
-            // TableauFromageB
-            // 
-            TableauFromageB.Location = new Point(486, 724);
-            TableauFromageB.Margin = new Padding(3, 2, 3, 2);
-            TableauFromageB.Name = "TableauFromageB";
-            TableauFromageB.Size = new Size(125, 28);
-            TableauFromageB.TabIndex = 25;
-            TableauFromageB.Text = "TableauFromage";
-            TableauFromageB.UseVisualStyleBackColor = true;
-            TableauFromageB.Click += TableauFromageB_Click;
-            // 
-            // TableauLogsB
-            // 
-            TableauLogsB.Location = new Point(676, 724);
-            TableauLogsB.Margin = new Padding(3, 2, 3, 2);
-            TableauLogsB.Name = "TableauLogsB";
-            TableauLogsB.Size = new Size(125, 28);
-            TableauLogsB.TabIndex = 26;
-            TableauLogsB.Text = "TableauLogs";
-            TableauLogsB.UseVisualStyleBackColor = true;
-            TableauLogsB.Click += TableauLogsB_Click;
-            // 
-            // testCatalogBtn
-            // 
-            testCatalogBtn.Location = new Point(847, 729);
-            testCatalogBtn.Name = "testCatalogBtn";
-            testCatalogBtn.Size = new Size(119, 23);
-            testCatalogBtn.TabIndex = 27;
-            testCatalogBtn.Text = "TestCalogue";
-            testCatalogBtn.UseVisualStyleBackColor = true;
-            testCatalogBtn.Click += button3_Click;
-            // 
-            // button3
-            // 
-            button3.Location = new Point(847, 776);
-            button3.Name = "button3";
-            button3.Size = new Size(113, 23);
-            button3.TabIndex = 28;
-            button3.Text = "testpageDepage";
-            button3.UseVisualStyleBackColor = true;
-            button3.Click += button3_Click_1;
+            footer.Font = new Font("Segoe UI", 18F, FontStyle.Italic);
+            footer.ForeColor = Color.FromArgb(35, 69, 20);
+            footer.Location = new Point(90, 840);
+            footer.Name = "footer";
+            footer.Size = new Size(580, 35);
+            footer.TabIndex = 8;
+            footer.Text = "Eure-et-Loir Fromage";
+            footer.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // Form1
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
-            AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1178, 824);
-            Controls.Add(button3);
-            Controls.Add(testCatalogBtn);
-            Controls.Add(TableauLogsB);
-            Controls.Add(TableauFromageB);
-            Controls.Add(AjoutMouvementB);
-            Controls.Add(AjoutEmplacementB);
-            Controls.Add(AjoutZoneB);
-            Controls.Add(AjoutEntrepotB);
-            Controls.Add(AjoutPermissionDesRolesB);
-            Controls.Add(button2);
-            Controls.Add(AjoutProducteur);
-            Controls.Add(AjoutTypeFromageB);
-            Controls.Add(RoleCB);
-            Controls.Add(AjoutRoleB);
-            Controls.Add(AjoutCommandeB);
-            Controls.Add(label2);
-            Controls.Add(AjoutAchatB);
-            Controls.Add(envoiepagefromage);
-            Controls.Add(InscripMDPUser);
-            Controls.Add(InscripUserTb);
-            Controls.Add(TestMDP);
-            Controls.Add(mdp);
-            Controls.Add(NomTB);
-            Controls.Add(button1);
-            Controls.Add(label1);
-            Controls.Add(Inscription);
+            AutoScaleDimensions = new SizeF(96F, 96F);
+            AutoScaleMode = AutoScaleMode.Dpi;
+            BackColor = Color.FromArgb(248, 249, 245);
+            BackgroundImage = Properties.Resources.Designer__1_;
+            BackgroundImageLayout = ImageLayout.Stretch;
+            ClientSize = new Size(1536, 1024);
+            Controls.Add(card);
+            Font = new Font("Segoe UI", 10F);
+            MinimumSize = new Size(1050, 780);
             Name = "Form1";
-            Text = "Form1";
-            Load += Form1_Load;
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "Connexion - Eure-et-Loir Fromage";
+            Load += Form1_Load_1;
+            card.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)brandLogo).EndInit();
+            usernamePanel.ResumeLayout(false);
+            usernamePanel.PerformLayout();
+            passwordPanel.ResumeLayout(false);
+            passwordPanel.PerformLayout();
             ResumeLayout(false);
-            PerformLayout();
         }
-
-        #endregion
-
-        private Button Inscription;
-        private Label label1;
-        private Button button1;
-        private TextBox NomTB;
-        private TextBox mdp;
-        private Button TestMDP;
-        private TextBox InscripUserTb;
-        private TextBox InscripMDPUser;
-        private Button envoiepagefromage;
-        private Button AjoutAchatB;
-        private Label label2;
-        private Button AjoutCommandeB;
-        private Button AjoutRoleB;
-        private ComboBox RoleCB;
-        private Button AjoutTypeFromageB;
-        private Button AjoutProducteur;
-        private Button button2;
-        private Button AjoutPermissionDesRolesB;
-        private Button AjoutEntrepotB;
-        private Button AjoutZoneB;
-        private Button AjoutEmplacementB;
-        private Button AjoutMouvementB;
-        private Button TableauFromageB;
-        private Button TableauLogsB;
-        private Button testCatalogBtn;
-        private Button button3;
     }
 }

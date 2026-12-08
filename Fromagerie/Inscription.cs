@@ -1,4 +1,5 @@
-﻿using System;
+﻿using MySql.Data.MySqlClient;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -15,35 +16,107 @@ namespace Fromagerie
             InitializeComponent();
         }
 
-        private void Bouton(string formName)
+
+        private void TestMDP_Click(object sender, EventArgs e)
         {
-            Type formType = Type.GetType(formName);
-            if (formType == null)
+            string nom = EmailTB.Text.Trim();
+            string motDePasse = mdp.Text;
+
+            // Vérification des champs
+            if (string.IsNullOrWhiteSpace(nom) ||
+                string.IsNullOrWhiteSpace(motDePasse))
             {
-                MessageBox.Show($"Formulaire introuvable : {formName}");
+                MessageBox.Show("Veuillez remplir tous les champs !");
                 return;
             }
 
-            this.Hide();
-            using (Form f2 = (Form)Activator.CreateInstance(formType))
+            string mdpHash = BCrypt.Net.BCrypt.HashPassword(
+                motDePasse, workFactor: 12);
+
+            using (MySqlConnection conn =
+                   new MySqlConnection(Global.ConnectionString))
             {
-                f2.ShowDialog();
+                try
+                {
+                    conn.Open();
+
+                    using (MySqlCommand cmdVerif =
+                           new MySqlCommand("VerifierUtilisateur", conn))
+                    {
+                        cmdVerif.CommandType = CommandType.StoredProcedure;
+                        cmdVerif.Parameters.AddWithValue("@p_nom", nom);
+                        cmdVerif.ExecuteNonQuery();
+                    }
+
+                    string query = @"
+                INSERT INTO Utilisateur(nom, mdp, id_1)
+                VALUES (@Nom, @mdp, 1)";
+
+                    using (MySqlCommand cmd =
+                           new MySqlCommand(query, conn))
+                    {
+                        cmd.Parameters.AddWithValue("@Nom", nom);
+                        cmd.Parameters.AddWithValue("@mdp", mdpHash);
+
+                        int lignesAffectees = cmd.ExecuteNonQuery();
+
+                        if (lignesAffectees > 0)
+                        {
+                            MessageBox.Show("Inscription réussie !");
+
+                            EmailTB.Clear();
+                            mdp.Clear();
+                        }
+                    }
+                }
+                catch (MySqlException ex)
+                {
+                    if (ex.SqlState == "45000" || ex.Number == 1062)
+                    {
+                        MessageBox.Show("Ce nom d'utilisateur existe déjà !");
+                    }
+                    else
+                    {
+                        MessageBox.Show("Erreur MySQL : " + ex.Message);
+                    }
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show("Erreur : " + ex.Message);
+                }
             }
-            this.Show();
-
         }
 
-        private void button1_Click(object sender, EventArgs e)
+
+
+        private void textBox2_TextChanged(object sender, EventArgs e)
+        {
+            mdpinscription.PasswordChar = '•';
+        }
+
+        private void welcomeTitle_Click(object sender, EventArgs e)
         {
 
         }
 
-        private void signUpLink_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+        private void EmailTB_TextChanged(object sender, EventArgs e)
         {
-            Bouton("Fromagerie.Connexion");
+
         }
 
-        private void InscripUserTb_TextChanged(object sender, EventArgs e)
+        private void LienConnexion_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+
+            using (Form1 connexion = new Form1())
+            {
+                connexion.ShowDialog();
+            }
+
+            this.Close();
+        }
+
+        private void Inscription_Load(object sender, EventArgs e)
         {
 
         }

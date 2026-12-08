@@ -66,7 +66,10 @@ namespace Fromagerie
 
         private void BtnPanier_Click(object sender, EventArgs e)
         {
-            var btn = (Button)sender;
+            //var btn = (Button)sender;
+            this.Hide();
+            Panier pagePanier = new Panier("");
+            pagePanier.ShowDialog();
         }
 
         private void BtnPanier()

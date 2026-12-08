@@ -52,6 +52,5 @@ namespace Fromagerie
             page.Show();
             this.Hide();
         }
-
     }
 }

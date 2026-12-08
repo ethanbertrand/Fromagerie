@@ -16,7 +16,6 @@ namespace Fromagerie
             InitializeComponent();
         }
 
-
         private void button1_Click(object sender, EventArgs e)
         {
             Histoire page = new Histoire();
@@ -105,7 +104,7 @@ namespace Fromagerie
 
         private void button4_Click(object sender, EventArgs e)
         {
-            Catalog page = new Catalog();
+            TCatalog page = new TCatalog();
             page.Show();
             this.Hide();
         }

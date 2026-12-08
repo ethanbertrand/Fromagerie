@@ -19,7 +19,6 @@ namespace Fromagerie
         }
 
 
-
         private void inscrire_Click(object sender, EventArgs e)
         {
             string nom = Inscriptionvendeur.Text;

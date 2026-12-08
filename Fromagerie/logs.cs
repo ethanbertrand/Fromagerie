@@ -16,7 +16,6 @@ namespace Fromagerie
             this.Load += logs_Load;
         }
 
-
         // Chargement du formulaire
         private void logs_Load(object sender, EventArgs e)
         {

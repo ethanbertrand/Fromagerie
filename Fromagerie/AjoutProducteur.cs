@@ -1,10 +1,6 @@
-﻿using MySql.Data.MySqlClient;
+﻿
+using MySql.Data.MySqlClient;
 using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Text;
 using System.Windows.Forms;
 
 namespace Fromagerie
@@ -18,28 +14,83 @@ namespace Fromagerie
 
         private void EnregistrezB_Click(object sender, EventArgs e)
         {
-            string nom = NomTB.Text;
-            string Telephone = TelephoneTB.Text;
-            string adresse = AdresseTB.Text;
+            string nom = NomTB.Text.Trim();
+            string telephone = TelephoneTB.Text.Trim();
+            string adresse = AdresseTB.Text.Trim();
+            string villeSaisie = ville.Text.Trim();
+
+            if (nom == "" || telephone == "" || adresse == "" || villeSaisie == "")
+            {
+                MessageBox.Show("Veuillez remplir tous les champs.");
+                return;
+            }
+
             using (MySqlConnection conn = new MySqlConnection(Global.ConnectionString))
             {
                 try
                 {
                     conn.Open();
-                    string query = "INSERT INTO Producteur(Nom, Telephone, Adresse) VALUES (@Nom, @Telephone, @Adresse)";
-                    using (MySqlCommand cmd = new MySqlCommand(query, conn))
+
+                    using (MySqlTransaction transaction = conn.BeginTransaction())
                     {
-                        cmd.Parameters.AddWithValue("@Nom", nom);
-                        cmd.Parameters.AddWithValue("@Telephone", Telephone);
-                        cmd.Parameters.AddWithValue("@Adresse", adresse);
-
-                        int lignesAffectees = cmd.ExecuteNonQuery();
-
-                        if (lignesAffectees > 0)
+                        try
                         {
-                            MessageBox.Show("Enregistrement ajouté avec succès !");
-                        }
+                            int idVille;
 
+                            // Vérifier si la ville existe
+                            string queryVille =
+                                "SELECT id_ville FROM Ville WHERE Nom = @Ville";
+
+                            using (MySqlCommand cmdVille = new MySqlCommand(queryVille, conn, transaction))
+                            {
+                                cmdVille.Parameters.AddWithValue("@Ville", villeSaisie);
+
+                                object resultat = cmdVille.ExecuteScalar();
+
+                                if (resultat != null)
+                                {
+                                    idVille = Convert.ToInt32(resultat);
+                                }
+                                else
+                                {
+                                    // Ajouter la ville si elle n'existe pas
+                                    string ajoutVille =
+                                        "INSERT INTO Ville(Nom) VALUES (@Ville)";
+
+                                    using (MySqlCommand cmdAjout = new MySqlCommand(ajoutVille, conn, transaction))
+                                    {
+                                        cmdAjout.Parameters.AddWithValue("@Ville", villeSaisie);
+                                        cmdAjout.ExecuteNonQuery();
+
+                                        idVille = Convert.ToInt32(cmdAjout.LastInsertedId);
+                                    }
+                                }
+                            }
+
+                            // Ajouter le producteur
+                            string query =
+                                "INSERT INTO Producteur(Nom, Telephone, Adresse, id_ville) " +
+                                "VALUES (@Nom, @Telephone, @Adresse, @IdVille)";
+
+                            using (MySqlCommand cmd = new MySqlCommand(query, conn, transaction))
+                            {
+                                cmd.Parameters.AddWithValue("@Nom", nom);
+                                cmd.Parameters.AddWithValue("@Telephone", telephone);
+                                cmd.Parameters.AddWithValue("@Adresse", adresse);
+                                cmd.Parameters.AddWithValue("@IdVille", idVille);
+
+                                cmd.ExecuteNonQuery();
+                            }
+
+                            transaction.Commit();
+
+                            MessageBox.Show("Producteur ajouté avec succès !");
+                        }
+                        catch
+                        {
+                            transaction.Rollback();
+                            throw;
+                        }
                     }
                 }
                 catch (Exception ex)
@@ -47,6 +98,11 @@ namespace Fromagerie
                     MessageBox.Show("Erreur : " + ex.Message);
                 }
             }
+        }
+
+        private void AjoutProducteur_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }
