@@ -16,7 +16,6 @@ namespace Fromagerie
         private TextBox Inscriptionvendeur;
         private TextBox UnInscripMDPUser;
         private ComboBox RoleCB;
-        private Button button2;
         private Button unajoutanimal;
         private Button afficherlogs;
         private Button livrees;
@@ -50,12 +49,12 @@ namespace Fromagerie
             RoleCB = new ComboBox();
             inscrire = new Button();
             Inscription = new Button();
-            button2 = new Button();
             unajoutanimal = new Button();
             afficherlogs = new Button();
             livrees = new Button();
             livraison_ = new Button();
             sidebar = new Panel();
+            pagevendeur = new Button();
             button5 = new Button();
             button4 = new Button();
             button3 = new Button();
@@ -70,7 +69,7 @@ namespace Fromagerie
             logo = new Label();
             mainPanel = new Panel();
             yellowLine = new Panel();
-            pagevendeur = new Button();
+            label2 = new Label();
             inscriptionPanel.SuspendLayout();
             sidebar.SuspendLayout();
             mainPanel.SuspendLayout();
@@ -204,23 +203,7 @@ namespace Fromagerie
             Inscription.Text = "👤+  Inscription utilisateur";
             Inscription.TextAlign = ContentAlignment.MiddleLeft;
             Inscription.UseVisualStyleBackColor = false;
-            // 
-            // button2
-            // 
-            button2.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
-            button2.BackColor = Color.FromArgb(65, 103, 39);
-            button2.Cursor = Cursors.Hand;
-            button2.FlatAppearance.BorderColor = Color.FromArgb(166, 192, 143);
-            button2.FlatStyle = FlatStyle.Flat;
-            button2.Font = new Font("Segoe UI", 11.5F, FontStyle.Bold);
-            button2.ForeColor = Color.White;
-            button2.Location = new Point(20, 1009);
-            button2.Name = "button2";
-            button2.Size = new Size(276, 46);
-            button2.TabIndex = 13;
-            button2.Text = "⇥   Déconnexion";
-            button2.UseVisualStyleBackColor = false;
-            button2.Click += button2_Click_1;
+            Inscription.Click += Inscription_Click;
             // 
             // unajoutanimal
             // 
@@ -298,6 +281,7 @@ namespace Fromagerie
             // 
             sidebar.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             sidebar.BackColor = Color.FromArgb(65, 103, 39);
+            sidebar.Controls.Add(label2);
             sidebar.Controls.Add(pagevendeur);
             sidebar.Controls.Add(button5);
             sidebar.Controls.Add(button4);
@@ -315,11 +299,27 @@ namespace Fromagerie
             sidebar.Controls.Add(afficherlogs);
             sidebar.Controls.Add(livraison_);
             sidebar.Controls.Add(livrees);
-            sidebar.Controls.Add(button2);
             sidebar.Location = new Point(0, 0);
             sidebar.Name = "sidebar";
             sidebar.Size = new Size(316, 1082);
             sidebar.TabIndex = 2;
+            // 
+            // pagevendeur
+            // 
+            pagevendeur.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            pagevendeur.BackColor = Color.FromArgb(65, 103, 39);
+            pagevendeur.Cursor = Cursors.Hand;
+            pagevendeur.FlatAppearance.BorderColor = Color.FromArgb(166, 192, 143);
+            pagevendeur.FlatStyle = FlatStyle.Flat;
+            pagevendeur.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
+            pagevendeur.ForeColor = Color.White;
+            pagevendeur.Location = new Point(20, 942);
+            pagevendeur.Name = "pagevendeur";
+            pagevendeur.Size = new Size(276, 52);
+            pagevendeur.TabIndex = 21;
+            pagevendeur.Text = "←  Déconnexion";
+            pagevendeur.UseVisualStyleBackColor = false;
+            pagevendeur.Click += pagevendeur_Click;
             // 
             // button5
             // 
@@ -513,22 +513,16 @@ namespace Fromagerie
             yellowLine.Size = new Size(276, 1082);
             yellowLine.TabIndex = 1;
             // 
-            // pagevendeur
+            // label2
             // 
-            pagevendeur.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
-            pagevendeur.BackColor = Color.FromArgb(65, 103, 39);
-            pagevendeur.Cursor = Cursors.Hand;
-            pagevendeur.FlatAppearance.BorderColor = Color.FromArgb(166, 192, 143);
-            pagevendeur.FlatStyle = FlatStyle.Flat;
-            pagevendeur.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
-            pagevendeur.ForeColor = Color.White;
-            pagevendeur.Location = new Point(20, 942);
-            pagevendeur.Name = "pagevendeur";
-            pagevendeur.Size = new Size(276, 52);
-            pagevendeur.TabIndex = 21;
-            pagevendeur.Text = "←  Déconnexion";
-            pagevendeur.UseVisualStyleBackColor = false;
-            pagevendeur.Click += pagevendeur_Click;
+            label2.BackColor = Color.FromArgb(232, 241, 211);
+            label2.Font = new Font("Segoe UI Emoji", 30F);
+            label2.Location = new Point(12, 19);
+            label2.Name = "label2";
+            label2.Size = new Size(68, 68);
+            label2.TabIndex = 22;
+            label2.Text = "🧀";
+            label2.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // PageAdmin
             // 
@@ -575,5 +569,6 @@ namespace Fromagerie
         private Button button4;
         private Button button5;
         private Button pagevendeur;
+        private Label label2;
     }
 }

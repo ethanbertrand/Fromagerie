@@ -1,22 +1,17 @@
-﻿namespace Fromagerie
+﻿
+namespace Fromagerie
 {
     partial class AjoutAnimal
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
             {
                 components.Dispose();
             }
+
             base.Dispose(disposing);
         }
 
@@ -48,27 +43,33 @@
         private Button navLivraison;
         private Button navLivrees;
 
+        private Label label2;
+        private Button button2;
+        private Button ajoutproducteur;
+        private Button button5;
+
         #region Windows Form Designer generated code
 
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(AjoutAnimal));
+            System.ComponentModel.ComponentResourceManager resources =
+                new System.ComponentModel.ComponentResourceManager(typeof(AjoutAnimal));
+
             label1 = new Label();
             animal = new TextBox();
             button1 = new Button();
             retouradmin = new Button();
+
             sidebar = new Panel();
             button5 = new Button();
             ajoutproducteur = new Button();
             button2 = new Button();
+
             logo = new Label();
             logoTitle = new Label();
             logoSubtitle = new Label();
             separator = new Panel();
+
             comptesLabel = new Label();
             navInscription = new Button();
             gestionLabel = new Label();
@@ -78,17 +79,22 @@
             navCommandes = new Button();
             navLivraison = new Button();
             navLivrees = new Button();
+
             yellowLine = new Panel();
             mainPanel = new Panel();
+
             label2 = new Label();
             adminLabel = new Label();
+
             animalCard = new Panel();
             cardTitle = new Label();
             cardSubtitle = new Label();
+
             sidebar.SuspendLayout();
             mainPanel.SuspendLayout();
             animalCard.SuspendLayout();
             SuspendLayout();
+
             // 
             // label1
             // 
@@ -100,9 +106,11 @@
             label1.Size = new Size(560, 77);
             label1.TabIndex = 0;
             label1.Text = "Ajout Animal";
+
             // 
             // animal
             // 
+            animal.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             animal.BackColor = Color.White;
             animal.BorderStyle = BorderStyle.FixedSingle;
             animal.Font = new Font("Segoe UI", 12F);
@@ -114,9 +122,11 @@
             animal.Size = new Size(436, 29);
             animal.TabIndex = 2;
             animal.TextChanged += animal_TextChanged;
+
             // 
             // button1
             // 
+            button1.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             button1.BackColor = Color.FromArgb(92, 134, 48);
             button1.Cursor = Cursors.Hand;
             button1.FlatAppearance.BorderSize = 0;
@@ -131,6 +141,7 @@
             button1.Text = "🐄   Ajouter l'animal";
             button1.UseVisualStyleBackColor = false;
             button1.Click += button1_Click;
+
             // 
             // retouradmin
             // 
@@ -148,11 +159,13 @@
             retouradmin.Text = "←   Déconnexion";
             retouradmin.UseVisualStyleBackColor = false;
             retouradmin.Click += retouradmin_Click;
+
             // 
             // sidebar
             // 
             sidebar.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             sidebar.BackColor = Color.FromArgb(65, 103, 39);
+
             sidebar.Controls.Add(button5);
             sidebar.Controls.Add(ajoutproducteur);
             sidebar.Controls.Add(button2);
@@ -170,10 +183,12 @@
             sidebar.Controls.Add(navLivraison);
             sidebar.Controls.Add(navLivrees);
             sidebar.Controls.Add(retouradmin);
+
             sidebar.Location = new Point(0, 0);
             sidebar.Name = "sidebar";
             sidebar.Size = new Size(316, 918);
             sidebar.TabIndex = 0;
+
             // 
             // button5
             // 
@@ -193,6 +208,7 @@
             button5.TextAlign = ContentAlignment.MiddleLeft;
             button5.UseVisualStyleBackColor = false;
             button5.Click += button5_Click;
+
             // 
             // ajoutproducteur
             // 
@@ -212,6 +228,7 @@
             ajoutproducteur.TextAlign = ContentAlignment.MiddleLeft;
             ajoutproducteur.UseVisualStyleBackColor = false;
             ajoutproducteur.Click += ajoutproducteur_Click;
+
             // 
             // button2
             // 
@@ -230,6 +247,7 @@
             button2.TextAlign = ContentAlignment.MiddleLeft;
             button2.UseVisualStyleBackColor = false;
             button2.Click += button2_Click;
+
             // 
             // logo
             // 
@@ -241,6 +259,7 @@
             logo.TabIndex = 0;
             logo.Text = "🧀";
             logo.TextAlign = ContentAlignment.MiddleCenter;
+
             // 
             // logoTitle
             // 
@@ -252,6 +271,7 @@
             logoTitle.Size = new Size(195, 61);
             logoTitle.TabIndex = 1;
             logoTitle.Text = "Eure-et-Loir\nFromage";
+
             // 
             // logoSubtitle
             // 
@@ -263,6 +283,7 @@
             logoSubtitle.Size = new Size(195, 22);
             logoSubtitle.TabIndex = 2;
             logoSubtitle.Text = "Espace administrateur";
+
             // 
             // separator
             // 
@@ -271,6 +292,7 @@
             separator.Name = "separator";
             separator.Size = new Size(276, 1);
             separator.TabIndex = 3;
+
             // 
             // comptesLabel
             // 
@@ -282,6 +304,7 @@
             comptesLabel.Size = new Size(260, 20);
             comptesLabel.TabIndex = 4;
             comptesLabel.Text = "COMPTES";
+
             // 
             // navInscription
             // 
@@ -300,6 +323,7 @@
             navInscription.TextAlign = ContentAlignment.MiddleLeft;
             navInscription.UseVisualStyleBackColor = false;
             navInscription.Click += navInscription_Click;
+
             // 
             // gestionLabel
             // 
@@ -311,6 +335,7 @@
             gestionLabel.Size = new Size(260, 20);
             gestionLabel.TabIndex = 6;
             gestionLabel.Text = "GESTION";
+
             // 
             // actifAnimalBtn
             // 
@@ -329,6 +354,7 @@
             actifAnimalBtn.TextAlign = ContentAlignment.MiddleLeft;
             actifAnimalBtn.UseVisualStyleBackColor = false;
             actifAnimalBtn.Click += actifAnimalBtn_Click;
+
             // 
             // navLogs
             // 
@@ -347,6 +373,7 @@
             navLogs.TextAlign = ContentAlignment.MiddleLeft;
             navLogs.UseVisualStyleBackColor = false;
             navLogs.Click += navLogs_Click;
+
             // 
             // commandesLabel
             // 
@@ -358,6 +385,7 @@
             commandesLabel.Size = new Size(260, 20);
             commandesLabel.TabIndex = 10;
             commandesLabel.Text = "COMMANDES";
+
             // 
             // navCommandes
             // 
@@ -376,6 +404,7 @@
             navCommandes.TextAlign = ContentAlignment.MiddleLeft;
             navCommandes.UseVisualStyleBackColor = false;
             navCommandes.Click += navCommandes_Click;
+
             // 
             // navLivraison
             // 
@@ -394,6 +423,7 @@
             navLivraison.TextAlign = ContentAlignment.MiddleLeft;
             navLivraison.UseVisualStyleBackColor = false;
             navLivraison.Click += navLivraison_Click;
+
             // 
             // navLivrees
             // 
@@ -412,30 +442,45 @@
             navLivrees.TextAlign = ContentAlignment.MiddleLeft;
             navLivrees.UseVisualStyleBackColor = false;
             navLivrees.Click += navLivrees_Click;
+
             // 
             // yellowLine
             // 
-            yellowLine.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
+            yellowLine.Anchor =
+                AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
+
             yellowLine.BackColor = Color.FromArgb(241, 187, 30);
             yellowLine.Location = new Point(316, 0);
             yellowLine.Name = "yellowLine";
             yellowLine.Size = new Size(6, 918);
             yellowLine.TabIndex = 1;
+
             // 
             // mainPanel
             // 
-            mainPanel.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            mainPanel.Anchor =
+                AnchorStyles.Top | AnchorStyles.Bottom |
+                AnchorStyles.Left | AnchorStyles.Right;
+
             mainPanel.BackColor = Color.FromArgb(250, 251, 249);
-            mainPanel.BackgroundImage = (Image)resources.GetObject("mainPanel.BackgroundImage");
+
+            mainPanel.BackgroundImage =
+                (Image)resources.GetObject("mainPanel.BackgroundImage");
+
+            // Adaptation automatique de l'image à la taille du panneau.
+            mainPanel.BackgroundImageLayout = ImageLayout.Stretch;
+
             mainPanel.Controls.Add(label2);
             mainPanel.Controls.Add(label1);
             mainPanel.Controls.Add(adminLabel);
             mainPanel.Controls.Add(animalCard);
+
             mainPanel.Location = new Point(322, 0);
             mainPanel.Name = "mainPanel";
             mainPanel.Size = new Size(1213, 918);
             mainPanel.TabIndex = 2;
             mainPanel.Paint += mainPanel_Paint;
+
             // 
             // label2
             // 
@@ -447,6 +492,7 @@
             label2.Size = new Size(260, 268);
             label2.TabIndex = 4;
             label2.TextAlign = ContentAlignment.MiddleCenter;
+
             // 
             // adminLabel
             // 
@@ -461,9 +507,11 @@
             adminLabel.TabIndex = 2;
             adminLabel.Text = "👤  Administrateur";
             adminLabel.TextAlign = ContentAlignment.MiddleCenter;
+
             // 
             // animalCard
             // 
+            animalCard.Anchor = AnchorStyles.None;
             animalCard.BackColor = Color.White;
             animalCard.BorderStyle = BorderStyle.FixedSingle;
             animalCard.Controls.Add(cardTitle);
@@ -474,6 +522,7 @@
             animalCard.Name = "animalCard";
             animalCard.Size = new Size(539, 304);
             animalCard.TabIndex = 3;
+
             // 
             // cardTitle
             // 
@@ -485,6 +534,7 @@
             cardTitle.Size = new Size(360, 28);
             cardTitle.TabIndex = 0;
             cardTitle.Text = "🐄  Nouvel animal";
+
             // 
             // cardSubtitle
             // 
@@ -496,34 +546,36 @@
             cardSubtitle.Size = new Size(430, 22);
             cardSubtitle.TabIndex = 1;
             cardSubtitle.Text = "Saisissez le libellé de l'animal à ajouter.";
+
             // 
             // AjoutAnimal
             // 
             AutoScaleMode = AutoScaleMode.None;
             BackColor = Color.White;
+
             ClientSize = new Size(1535, 918);
+
             Controls.Add(mainPanel);
             Controls.Add(yellowLine);
             Controls.Add(sidebar);
+
             Font = new Font("Segoe UI", 10F);
             Margin = new Padding(3, 4, 3, 4);
             MinimumSize = new Size(1100, 750);
             Name = "AjoutAnimal";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "AjoutAnimal";
+
             Load += AjoutAnimal_Load;
+
             sidebar.ResumeLayout(false);
             mainPanel.ResumeLayout(false);
             animalCard.ResumeLayout(false);
             animalCard.PerformLayout();
+
             ResumeLayout(false);
         }
 
         #endregion
-
-        private Label label2;
-        private Button button2;
-        private Button ajoutproducteur;
-        private Button button5;
     }
 }

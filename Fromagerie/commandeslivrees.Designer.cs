@@ -1,22 +1,15 @@
-﻿namespace Fromagerie
+﻿
+namespace Fromagerie
 {
     partial class commandeslivrees
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
-            if (disposing && (components != null))
-            {
+            if (disposing && components != null)
                 components.Dispose();
-            }
+
             base.Dispose(disposing);
         }
 
@@ -44,12 +37,15 @@
         private Button navLogs;
         private Button navLivraison;
 
+        private Button preparation;
+        private Button button1;
+        private Button actifNonPrepareBtn;
+        private Button deconnexion;
+        private Button ajoutproducteur;
+        private Button unajoutentrepot;
+
         #region Windows Form Designer generated code
 
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
             DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
@@ -435,6 +431,7 @@
             mainPanel.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             mainPanel.BackColor = Color.FromArgb(250, 251, 249);
             mainPanel.BackgroundImage = (Image)resources.GetObject("mainPanel.BackgroundImage");
+            mainPanel.BackgroundImageLayout = ImageLayout.Stretch;
             mainPanel.Controls.Add(label1);
             mainPanel.Controls.Add(pageSubtitle);
             mainPanel.Controls.Add(roleBadgeLabel);
@@ -443,6 +440,7 @@
             mainPanel.Name = "mainPanel";
             mainPanel.Size = new Size(1620, 977);
             mainPanel.TabIndex = 2;
+            mainPanel.Paint += mainPanel_Paint_1;
             // 
             // pageSubtitle
             // 
@@ -516,12 +514,5 @@
         }
 
         #endregion
-
-        private Button preparation;
-        private Button button1;
-        private Button actifNonPrepareBtn;
-        private Button deconnexion;
-        private Button ajoutproducteur;
-        private Button unajoutentrepot;
     }
 }

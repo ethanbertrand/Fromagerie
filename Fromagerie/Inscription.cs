@@ -17,6 +17,7 @@ namespace Fromagerie
         }
 
 
+
         private void TestMDP_Click(object sender, EventArgs e)
         {
             string nom = EmailTB.Text.Trim();
@@ -30,6 +31,7 @@ namespace Fromagerie
                 return;
             }
 
+            // Hashage du mot de passe
             string mdpHash = BCrypt.Net.BCrypt.HashPassword(
                 motDePasse, workFactor: 12);
 
@@ -40,40 +42,29 @@ namespace Fromagerie
                 {
                     conn.Open();
 
-                    using (MySqlCommand cmdVerif =
-                           new MySqlCommand("VerifierUtilisateur", conn))
-                    {
-                        cmdVerif.CommandType = CommandType.StoredProcedure;
-                        cmdVerif.Parameters.AddWithValue("@p_nom", nom);
-                        cmdVerif.ExecuteNonQuery();
-                    }
-
-                    string query = @"
-                INSERT INTO Utilisateur(nom, mdp, id_1)
-                VALUES (@Nom, @mdp, 1)";
-
                     using (MySqlCommand cmd =
-                           new MySqlCommand(query, conn))
+                           new MySqlCommand("AjouterUtilisateur", conn))
                     {
-                        cmd.Parameters.AddWithValue("@Nom", nom);
-                        cmd.Parameters.AddWithValue("@mdp", mdpHash);
+                        cmd.CommandType = CommandType.StoredProcedure;
 
-                        int lignesAffectees = cmd.ExecuteNonQuery();
+                        cmd.Parameters.AddWithValue("@p_nom", nom);
+                        cmd.Parameters.AddWithValue("@p_mdp", mdpHash);
+                        cmd.Parameters.AddWithValue("@p_role", 1);
 
-                        if (lignesAffectees > 0)
-                        {
-                            MessageBox.Show("Inscription réussie !");
+                        cmd.ExecuteNonQuery();
 
-                            EmailTB.Clear();
-                            mdp.Clear();
-                        }
+                        MessageBox.Show("Inscription réussie !");
+
+                        EmailTB.Clear();
+                        mdp.Clear();
                     }
                 }
                 catch (MySqlException ex)
                 {
                     if (ex.SqlState == "45000" || ex.Number == 1062)
                     {
-                        MessageBox.Show("Ce nom d'utilisateur existe déjà !");
+                        MessageBox.Show(
+                            "Erreur 45400 : Ce nom d'utilisateur existe déjà !");
                     }
                     else
                     {
@@ -86,6 +77,7 @@ namespace Fromagerie
                 }
             }
         }
+
 
 
 

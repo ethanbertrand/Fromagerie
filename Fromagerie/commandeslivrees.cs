@@ -282,5 +282,15 @@ namespace Fromagerie
         {
 
         }
+
+        private void mainPanel_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void mainPanel_Paint_1(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 }

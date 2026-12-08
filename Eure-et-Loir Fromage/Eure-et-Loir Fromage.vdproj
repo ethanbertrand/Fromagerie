@@ -15,7 +15,7 @@
     {
         "Entry"
         {
-        "MsmKey" = "8:_D8D41786C7094CF09BCD18FB6AFA7F42"
+        "MsmKey" = "8:_880515640AEE43739317650692253528"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
@@ -37,6 +37,14 @@
         "PrivateKeyFile" = "8:"
         "TimeStampServer" = "8:"
         "InstallerBootstrapper" = "3:2"
+            "BootstrapperCfg:{63ACBE69-63AA-4F98-B2B6-99F9E24495F2}"
+            {
+            "Enabled" = "11:TRUE"
+            "PromptEnabled" = "11:TRUE"
+            "PrerequisitesLocation" = "2:1"
+            "Url" = "8:"
+            "ComponentsUrl" = "8:"
+            }
         }
         "Release"
         {
@@ -53,6 +61,22 @@
         "PrivateKeyFile" = "8:"
         "TimeStampServer" = "8:"
         "InstallerBootstrapper" = "3:2"
+            "BootstrapperCfg:{63ACBE69-63AA-4F98-B2B6-99F9E24495F2}"
+            {
+            "Enabled" = "11:TRUE"
+            "PromptEnabled" = "11:TRUE"
+            "PrerequisitesLocation" = "2:1"
+            "Url" = "8:"
+            "ComponentsUrl" = "8:"
+                "Items"
+                {
+                    "{EDC2488A-8267-493A-A98E-7D9C3B36CDF3}:.NETFramework,Version=v4.7.2"
+                    {
+                    "Name" = "8:Microsoft .NET Framework 4.7.2 (x86 and x64)"
+                    "ProductCode" = "8:.NETFramework,Version=v4.7.2"
+                    }
+                }
+            }
         }
     }
     "Deployable"
@@ -141,7 +165,7 @@
         "Name" = "8:Microsoft Visual Studio"
         "ProductName" = "8:Eure-et-Loir Fromage"
         "ProductCode" = "8:{03A5F35D-7A35-4343-B4B4-7C00692E4D9F}"
-        "PackageCode" = "8:{0995963C-79A9-4E7E-B8D8-ADDEDC569BD3}"
+        "PackageCode" = "8:{91ACDEA2-0F41-4E79-A99D-744F742EB954}"
         "UpgradeCode" = "8:{A24D053C-C15C-4B03-9717-039D6E7477A7}"
         "AspNetVersion" = "8:"
         "RestartWWWService" = "11:FALSE"
@@ -261,7 +285,7 @@
         }
         "Shortcut"
         {
-            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_30F74DC450914484A19D589B4F322DDE"
+            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_17D6FCE31B0A4EC8B4CF7F3B995822D0"
             {
             "Name" = "8:Eure-et-Loir Fromage"
             "Arguments" = "8:"
@@ -269,7 +293,7 @@
             "ShowCmd" = "3:1"
             "IconIndex" = "3:0"
             "Transitive" = "11:FALSE"
-            "Target" = "8:_D8D41786C7094CF09BCD18FB6AFA7F42"
+            "Target" = "8:_880515640AEE43739317650692253528"
             "Folder" = "8:_3F342879BB3A4E8BBBECF433DA49B279"
             "WorkingFolder" = "8:_44339194880348C0A182D80B1B1145CB"
             "Icon" = "8:"
@@ -674,7 +698,7 @@
         }
         "ProjectOutput"
         {
-            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_D8D41786C7094CF09BCD18FB6AFA7F42"
+            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_880515640AEE43739317650692253528"
             {
             "SourcePath" = "8:..\\Fromagerie\\obj\\Release\\net10.0-windows\\apphost.exe"
             "TargetName" = "8:"

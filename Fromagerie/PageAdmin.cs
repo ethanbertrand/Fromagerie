@@ -21,7 +21,7 @@ namespace Fromagerie
 
         private void inscrire_Click(object sender, EventArgs e)
         {
-            string nom = Inscriptionvendeur.Text;
+            string nom = Inscriptionvendeur.Text.Trim();
             string motDePasse = UnInscripMDPUser.Text;
 
             if (string.IsNullOrWhiteSpace(nom) ||
@@ -32,37 +32,35 @@ namespace Fromagerie
                 return;
             }
 
-
+            // Hashage du mot de passe avec BCrypt
             string mdp = BCrypt.Net.BCrypt.HashPassword(
                 motDePasse, workFactor: 12);
 
-
             int role = Convert.ToInt32(RoleCB.SelectedValue);
 
-            using (MySqlConnection conn = new MySqlConnection(Global.ConnectionString))
+            using (MySqlConnection conn =
+                   new MySqlConnection(Global.ConnectionString))
             {
                 try
                 {
                     conn.Open();
 
-                    string query = "INSERT INTO Utilisateur(nom, mdp, id_1) VALUES (@Nom, @mdp, @role)";
-
-                    using (MySqlCommand cmd = new MySqlCommand(query, conn))
+                    using (MySqlCommand cmd =
+                           new MySqlCommand("AjouterUtilisateur", conn))
                     {
-                        cmd.Parameters.AddWithValue("@Nom", nom);
-                        cmd.Parameters.AddWithValue("@mdp", mdp);
-                        cmd.Parameters.AddWithValue("@role", role);
+                        cmd.CommandType = CommandType.StoredProcedure;
 
-                        int lignesAffectees = cmd.ExecuteNonQuery();
+                        cmd.Parameters.AddWithValue("@p_nom", nom);
+                        cmd.Parameters.AddWithValue("@p_mdp", mdp);
+                        cmd.Parameters.AddWithValue("@p_role", role);
 
-                        if (lignesAffectees > 0)
-                        {
-                            MessageBox.Show("Vendeur ajouté avec succès !");
+                        cmd.ExecuteNonQuery();
 
+                        MessageBox.Show(
+                            nom + " a été ajouté avec succès !");
 
-                            Inscriptionvendeur.Clear();
-                            UnInscripMDPUser.Clear();
-                        }
+                        Inscriptionvendeur.Clear();
+                        UnInscripMDPUser.Clear();
                     }
                 }
                 catch (Exception ex)
@@ -221,7 +219,12 @@ namespace Fromagerie
         {
             Form1 page = new Form1();
             page.Show();
-                this.Hide();
+            this.Hide();
+        }
+
+        private void Inscription_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
