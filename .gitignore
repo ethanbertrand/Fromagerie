@@ -1,0 +1,13 @@
+
+# Fichiers de compilation .NET
+**/bin/
+**/obj/
+
+# Installateurs et exécutables générés
+*.msi
+*.exe
+
+# Visual Studio
+.vs/
+*.user
+*.suo
