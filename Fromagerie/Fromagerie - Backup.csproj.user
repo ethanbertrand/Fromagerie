@@ -1,0 +1,96 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="AjoutAchat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AjoutCommande.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AjoutEmplacement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AjoutEntrepot.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AjoutFromage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AjoutMouvement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AjoutPermission.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AjoutPermissionDesRoles.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AjoutProducteur.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AjoutRole.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AjoutTypeFromage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AjoutZone.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Catalog.cs">
+<<<<<<< Updated upstream
+=======
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="commandeslivrees.cs">
+>>>>>>> Stashed changes
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Connexion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Inscription.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PageDepart.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PAgeFromage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+<<<<<<< Updated upstream
+    <Compile Update="Panier.cs">
+=======
+    <Compile Update="PageAcheteur.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PageAdmin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PageCmdFromage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PageLivreur.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PageVendeur.cs">
+>>>>>>> Stashed changes
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Panier.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="TableauFromage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="TableauLog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="TCatalog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
