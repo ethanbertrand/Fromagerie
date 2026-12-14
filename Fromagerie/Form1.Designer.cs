@@ -1,4 +1,8 @@
 
+using System;
+using System.Drawing;
+using System.Windows.Forms;
+
 namespace Fromagerie
 {
     partial class Form1
@@ -23,12 +27,42 @@ namespace Fromagerie
         private Label userIcon;
         private Label lockIcon;
 
+        private float currentScale = 1f;
+
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
                 components.Dispose();
 
             base.Dispose(disposing);
+        }
+
+        private void Form1_Resize(object sender, EventArgs e)
+        {
+            if (card == null || ClientSize.Width <= 0 || ClientSize.Height <= 0)
+                return;
+
+            float scaleX = (ClientSize.Width - 40f) / 760f;
+            float scaleY = (ClientSize.Height - 40f) / 900f;
+            float newScale = Math.Min(1f, Math.Min(scaleX, scaleY));
+
+            newScale = Math.Max(0.55f, newScale);
+
+            float ratio = newScale / currentScale;
+
+            card.Scale(new SizeF(ratio, ratio));
+
+            currentScale = newScale;
+
+            card.Size = new Size(
+                (int)(760 * currentScale),
+                (int)(900 * currentScale)
+            );
+
+            card.Location = new Point(
+                (ClientSize.Width - card.Width) / 2,
+                (ClientSize.Height - card.Height) / 2
+            );
         }
 
         private void InitializeComponent()
@@ -51,30 +85,25 @@ namespace Fromagerie
             passwordPanel = new Panel();
             lockIcon = new Label();
             footer = new Label();
+
             card.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)brandLogo).BeginInit();
             usernamePanel.SuspendLayout();
             passwordPanel.SuspendLayout();
             SuspendLayout();
-            // 
-            // Inscription
-            // 
+
             Inscription.Location = new Point(0, 0);
             Inscription.Name = "Inscription";
             Inscription.Size = new Size(75, 23);
             Inscription.TabIndex = 0;
             Inscription.Visible = false;
-            // 
-            // label1
-            // 
+
             label1.Location = new Point(0, 0);
             label1.Name = "label1";
             label1.Size = new Size(100, 23);
             label1.TabIndex = 0;
             label1.Visible = false;
-            // 
-            // NomTB
-            // 
+
             NomTB.BorderStyle = BorderStyle.None;
             NomTB.Font = new Font("Segoe UI", 17F);
             NomTB.ForeColor = Color.FromArgb(65, 72, 60);
@@ -84,9 +113,7 @@ namespace Fromagerie
             NomTB.Size = new Size(510, 31);
             NomTB.TabIndex = 1;
             NomTB.TextChanged += Nom_TextChanged;
-            // 
-            // mdp
-            // 
+
             mdp.BorderStyle = BorderStyle.None;
             mdp.Font = new Font("Segoe UI", 17F);
             mdp.ForeColor = Color.FromArgb(65, 72, 60);
@@ -97,17 +124,13 @@ namespace Fromagerie
             mdp.Size = new Size(510, 31);
             mdp.TabIndex = 1;
             mdp.TextChanged += mdp_TextChanged;
-            // 
-            // mdpinscription
-            // 
+
             mdpinscription.Location = new Point(0, 0);
             mdpinscription.Name = "mdpinscription";
             mdpinscription.Size = new Size(100, 23);
             mdpinscription.TabIndex = 0;
             mdpinscription.Visible = false;
-            // 
-            // TestMDP
-            // 
+
             TestMDP.BackColor = Color.FromArgb(65, 103, 39);
             TestMDP.Cursor = Cursors.Hand;
             TestMDP.FlatAppearance.BorderSize = 0;
@@ -121,25 +144,19 @@ namespace Fromagerie
             TestMDP.Text = "➜   Se connecter";
             TestMDP.UseVisualStyleBackColor = false;
             TestMDP.Click += TestMDP_Click;
-            // 
-            // label2
-            // 
+
             label2.Location = new Point(0, 0);
             label2.Name = "label2";
             label2.Size = new Size(100, 23);
             label2.TabIndex = 0;
             label2.Visible = false;
-            // 
-            // logo
-            // 
+
             logo.Location = new Point(0, 0);
             logo.Name = "logo";
             logo.Size = new Size(100, 23);
             logo.TabIndex = 0;
             logo.Visible = false;
-            // 
-            // LienInscription
-            // 
+
             LienInscription.Cursor = Cursors.Hand;
             LienInscription.Font = new Font("Segoe UI", 12F, FontStyle.Underline);
             LienInscription.ForeColor = Color.FromArgb(65, 103, 39);
@@ -150,9 +167,7 @@ namespace Fromagerie
             LienInscription.Text = "Pas encore de compte ?  Créer un compte";
             LienInscription.TextAlign = ContentAlignment.MiddleCenter;
             LienInscription.Click += label3_Click;
-            // 
-            // card
-            // 
+
             card.Anchor = AnchorStyles.None;
             card.BackColor = Color.White;
             card.Controls.Add(brandLogo);
@@ -168,9 +183,7 @@ namespace Fromagerie
             card.Padding = new Padding(5);
             card.Size = new Size(760, 900);
             card.TabIndex = 0;
-            // 
-            // brandLogo
-            // 
+
             brandLogo.BackColor = Color.Transparent;
             brandLogo.Image = Properties.Resources.brandlogo;
             brandLogo.Location = new Point(233, 25);
@@ -180,9 +193,7 @@ namespace Fromagerie
             brandLogo.TabIndex = 0;
             brandLogo.TabStop = false;
             brandLogo.Click += brandLogo_Click;
-            // 
-            // welcomeTitle
-            // 
+
             welcomeTitle.Font = new Font("Segoe UI", 36F, FontStyle.Bold);
             welcomeTitle.ForeColor = Color.FromArgb(35, 69, 20);
             welcomeTitle.Location = new Point(50, 290);
@@ -191,9 +202,7 @@ namespace Fromagerie
             welcomeTitle.TabIndex = 2;
             welcomeTitle.Text = "Bienvenue";
             welcomeTitle.TextAlign = ContentAlignment.MiddleCenter;
-            // 
-            // subtitle
-            // 
+
             subtitle.Font = new Font("Segoe UI", 17F);
             subtitle.ForeColor = Color.FromArgb(65, 103, 39);
             subtitle.Location = new Point(35, 365);
@@ -202,9 +211,7 @@ namespace Fromagerie
             subtitle.TabIndex = 3;
             subtitle.Text = "Connectez-vous pour accéder à votre espace";
             subtitle.TextAlign = ContentAlignment.MiddleCenter;
-            // 
-            // usernamePanel
-            // 
+
             usernamePanel.BackColor = Color.White;
             usernamePanel.BorderStyle = BorderStyle.FixedSingle;
             usernamePanel.Controls.Add(userIcon);
@@ -213,9 +220,7 @@ namespace Fromagerie
             usernamePanel.Name = "usernamePanel";
             usernamePanel.Size = new Size(620, 76);
             usernamePanel.TabIndex = 4;
-            // 
-            // userIcon
-            // 
+
             userIcon.Font = new Font("Segoe UI Symbol", 25F);
             userIcon.ForeColor = Color.FromArgb(65, 103, 39);
             userIcon.Location = new Point(12, 8);
@@ -224,9 +229,7 @@ namespace Fromagerie
             userIcon.TabIndex = 0;
             userIcon.Text = "📧";
             userIcon.TextAlign = ContentAlignment.MiddleCenter;
-            // 
-            // passwordPanel
-            // 
+
             passwordPanel.BackColor = Color.White;
             passwordPanel.BorderStyle = BorderStyle.FixedSingle;
             passwordPanel.Controls.Add(lockIcon);
@@ -235,9 +238,7 @@ namespace Fromagerie
             passwordPanel.Name = "passwordPanel";
             passwordPanel.Size = new Size(620, 76);
             passwordPanel.TabIndex = 5;
-            // 
-            // lockIcon
-            // 
+
             lockIcon.Font = new Font("Segoe UI Emoji", 22F);
             lockIcon.ForeColor = Color.FromArgb(65, 103, 39);
             lockIcon.Location = new Point(12, 8);
@@ -246,9 +247,7 @@ namespace Fromagerie
             lockIcon.TabIndex = 0;
             lockIcon.Text = "🔒";
             lockIcon.TextAlign = ContentAlignment.MiddleCenter;
-            // 
-            // footer
-            // 
+
             footer.Font = new Font("Segoe UI", 18F, FontStyle.Italic);
             footer.ForeColor = Color.FromArgb(35, 69, 20);
             footer.Location = new Point(90, 840);
@@ -257,9 +256,7 @@ namespace Fromagerie
             footer.TabIndex = 8;
             footer.Text = "Eure-et-Loir Fromage";
             footer.TextAlign = ContentAlignment.MiddleCenter;
-            // 
-            // Form1
-            // 
+
             AutoScaleDimensions = new SizeF(96F, 96F);
             AutoScaleMode = AutoScaleMode.Dpi;
             BackColor = Color.FromArgb(248, 249, 245);
@@ -268,11 +265,14 @@ namespace Fromagerie
             ClientSize = new Size(1536, 1024);
             Controls.Add(card);
             Font = new Font("Segoe UI", 10F);
-            MinimumSize = new Size(1050, 780);
+            MinimumSize = new Size(700, 600);
             Name = "Form1";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Connexion - Eure-et-Loir Fromage";
             Load += Form1_Load_1;
+            Resize += Form1_Resize;
+            WindowState = FormWindowState.Maximized;
+
             card.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)brandLogo).EndInit();
             usernamePanel.ResumeLayout(false);

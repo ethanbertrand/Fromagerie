@@ -15,7 +15,7 @@
     {
         "Entry"
         {
-        "MsmKey" = "8:_880515640AEE43739317650692253528"
+        "MsmKey" = "8:_413F8B2CBF2E46A393E9409E189E579D"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
@@ -44,6 +44,14 @@
             "PrerequisitesLocation" = "2:1"
             "Url" = "8:"
             "ComponentsUrl" = "8:"
+                "Items"
+                {
+                    "{EDC2488A-8267-493A-A98E-7D9C3B36CDF3}:.NETFramework,Version=v4.7.2"
+                    {
+                    "Name" = "8:Microsoft .NET Framework 4.7.2 (x86 and x64)"
+                    "ProductCode" = "8:.NETFramework,Version=v4.7.2"
+                    }
+                }
             }
         }
         "Release"
@@ -165,7 +173,7 @@
         "Name" = "8:Microsoft Visual Studio"
         "ProductName" = "8:Eure-et-Loir Fromage"
         "ProductCode" = "8:{03A5F35D-7A35-4343-B4B4-7C00692E4D9F}"
-        "PackageCode" = "8:{91ACDEA2-0F41-4E79-A99D-744F742EB954}"
+        "PackageCode" = "8:{DEB847DD-9BA1-4C22-9585-287650670D44}"
         "UpgradeCode" = "8:{A24D053C-C15C-4B03-9717-039D6E7477A7}"
         "AspNetVersion" = "8:"
         "RestartWWWService" = "11:FALSE"
@@ -285,7 +293,7 @@
         }
         "Shortcut"
         {
-            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_17D6FCE31B0A4EC8B4CF7F3B995822D0"
+            "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_1D2E75543F104CFA959326850B7695E2"
             {
             "Name" = "8:Eure-et-Loir Fromage"
             "Arguments" = "8:"
@@ -293,7 +301,7 @@
             "ShowCmd" = "3:1"
             "IconIndex" = "3:0"
             "Transitive" = "11:FALSE"
-            "Target" = "8:_880515640AEE43739317650692253528"
+            "Target" = "8:_413F8B2CBF2E46A393E9409E189E579D"
             "Folder" = "8:_3F342879BB3A4E8BBBECF433DA49B279"
             "WorkingFolder" = "8:_44339194880348C0A182D80B1B1145CB"
             "Icon" = "8:"
@@ -698,7 +706,7 @@
         }
         "ProjectOutput"
         {
-            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_880515640AEE43739317650692253528"
+            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_413F8B2CBF2E46A393E9409E189E579D"
             {
             "SourcePath" = "8:..\\Fromagerie\\obj\\Release\\net10.0-windows\\apphost.exe"
             "TargetName" = "8:"

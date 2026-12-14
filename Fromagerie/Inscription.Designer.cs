@@ -19,6 +19,12 @@ namespace Fromagerie
         private Panel emailPanel;
         private Panel passwordPanel;
 
+        private Label userIcon;
+        private Label lockIcon;
+
+        private float currentScale = 1f;
+        private readonly Size designCardSize = new Size(760, 940);
+
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -61,9 +67,9 @@ namespace Fromagerie
             card.Controls.Add(TestMDP);
             card.Controls.Add(LienConnexion);
             card.Controls.Add(footer);
-            card.Location = new Point(388, 35);
+            card.Location = new Point(403, 35);
             card.Name = "card";
-            card.Size = new Size(760, 940);
+            card.Size = new Size(756, 963);
             card.TabIndex = 0;
             // 
             // brandLogo
@@ -84,7 +90,7 @@ namespace Fromagerie
             welcomeTitle.Location = new Point(0, 273);
             welcomeTitle.Name = "welcomeTitle";
             welcomeTitle.Size = new Size(760, 65);
-            welcomeTitle.TabIndex = 2;
+            welcomeTitle.TabIndex = 1;
             welcomeTitle.Text = "Créer un compte";
             welcomeTitle.TextAlign = ContentAlignment.MiddleCenter;
             welcomeTitle.Click += welcomeTitle_Click;
@@ -96,8 +102,8 @@ namespace Fromagerie
             subtitle.Location = new Point(0, 354);
             subtitle.Name = "subtitle";
             subtitle.Size = new Size(760, 40);
-            subtitle.TabIndex = 3;
-            subtitle.Text = "Rejoignez votre espace Eure-et-Loir Fromage";
+            subtitle.TabIndex = 2;
+            subtitle.Text = "Créez votre espace Eure-et-Loir Fromage";
             subtitle.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // emailPanel
@@ -109,7 +115,7 @@ namespace Fromagerie
             emailPanel.Location = new Point(70, 424);
             emailPanel.Name = "emailPanel";
             emailPanel.Size = new Size(620, 65);
-            emailPanel.TabIndex = 6;
+            emailPanel.TabIndex = 3;
             // 
             // userIcon
             // 
@@ -118,7 +124,7 @@ namespace Fromagerie
             userIcon.Location = new Point(3, 0);
             userIcon.Name = "userIcon";
             userIcon.Size = new Size(55, 55);
-            userIcon.TabIndex = 1;
+            userIcon.TabIndex = 0;
             userIcon.Text = "📧";
             userIcon.TextAlign = ContentAlignment.MiddleCenter;
             // 
@@ -131,7 +137,7 @@ namespace Fromagerie
             EmailTB.Name = "EmailTB";
             EmailTB.PlaceholderText = "Adresse e-mail";
             EmailTB.Size = new Size(551, 29);
-            EmailTB.TabIndex = 0;
+            EmailTB.TabIndex = 1;
             EmailTB.TextChanged += EmailTB_TextChanged;
             // 
             // passwordPanel
@@ -143,7 +149,7 @@ namespace Fromagerie
             passwordPanel.Location = new Point(70, 529);
             passwordPanel.Name = "passwordPanel";
             passwordPanel.Size = new Size(620, 65);
-            passwordPanel.TabIndex = 7;
+            passwordPanel.TabIndex = 4;
             // 
             // lockIcon
             // 
@@ -152,7 +158,7 @@ namespace Fromagerie
             lockIcon.Location = new Point(3, 1);
             lockIcon.Name = "lockIcon";
             lockIcon.Size = new Size(55, 55);
-            lockIcon.TabIndex = 1;
+            lockIcon.TabIndex = 0;
             lockIcon.Text = "🔒";
             lockIcon.TextAlign = ContentAlignment.MiddleCenter;
             // 
@@ -166,7 +172,7 @@ namespace Fromagerie
             mdp.PasswordChar = '•';
             mdp.PlaceholderText = "Mot de passe";
             mdp.Size = new Size(551, 29);
-            mdp.TabIndex = 0;
+            mdp.TabIndex = 1;
             // 
             // TestMDP
             // 
@@ -179,7 +185,7 @@ namespace Fromagerie
             TestMDP.Location = new Point(70, 656);
             TestMDP.Name = "TestMDP";
             TestMDP.Size = new Size(620, 75);
-            TestMDP.TabIndex = 8;
+            TestMDP.TabIndex = 5;
             TestMDP.Text = "Créer mon compte";
             TestMDP.UseVisualStyleBackColor = false;
             TestMDP.Click += TestMDP_Click;
@@ -192,7 +198,7 @@ namespace Fromagerie
             LienConnexion.Location = new Point(70, 789);
             LienConnexion.Name = "LienConnexion";
             LienConnexion.Size = new Size(620, 35);
-            LienConnexion.TabIndex = 9;
+            LienConnexion.TabIndex = 6;
             LienConnexion.Text = "Déjà un compte ?  Se connecter";
             LienConnexion.TextAlign = ContentAlignment.MiddleCenter;
             LienConnexion.Click += LienConnexion_Click;
@@ -204,7 +210,7 @@ namespace Fromagerie
             footer.Location = new Point(70, 859);
             footer.Name = "footer";
             footer.Size = new Size(620, 35);
-            footer.TabIndex = 10;
+            footer.TabIndex = 7;
             footer.Text = "Eure-et-Loir Fromage";
             footer.TextAlign = ContentAlignment.MiddleCenter;
             // 
@@ -226,11 +232,13 @@ namespace Fromagerie
             ClientSize = new Size(1536, 1024);
             Controls.Add(card);
             Font = new Font("Segoe UI", 10F);
-            MinimumSize = new Size(1050, 850);
+            MinimumSize = new Size(700, 650);
             Name = "Inscription";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Inscription - Eure-et-Loir Fromage";
+            WindowState = FormWindowState.Maximized;
             Load += Inscription_Load;
+            Resize += Inscription_Resize;
             card.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)brandLogo).EndInit();
             emailPanel.ResumeLayout(false);
@@ -240,7 +248,31 @@ namespace Fromagerie
             ResumeLayout(false);
         }
 
-        private Label userIcon;
-        private Label lockIcon;
+        private void Inscription_Resize(object sender, EventArgs e)
+        {
+            if (card == null || ClientSize.Width <= 0 || ClientSize.Height <= 0)
+                return;
+
+            float scaleX = (float)ClientSize.Width / designCardSize.Width;
+            float scaleY = (float)ClientSize.Height / designCardSize.Height;
+
+            float scale = Math.Min(scaleX, scaleY);
+
+            scale = Math.Min(scale, 1.15f);
+            scale = Math.Max(scale, 0.65f);
+
+            card.SuspendLayout();
+
+            card.Scale(new SizeF(scale / currentScale, scale / currentScale));
+
+            currentScale = scale;
+
+            card.Location = new Point(
+                (ClientSize.Width - card.Width) / 2,
+                (ClientSize.Height - card.Height) / 2
+            );
+
+            card.ResumeLayout();
+        }
     }
 }
