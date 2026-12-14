@@ -54,7 +54,7 @@ namespace Fromagerie
             catalog.ResumeLayout();
         }
 
-   
+
         private void BoutonFromage_Click(object sender, EventArgs e)
         {
             Button btnFromage = (Button)sender;
@@ -108,7 +108,20 @@ namespace Fromagerie
 
         private void button1_Click(object sender, EventArgs e)
         {
+            
+        }
 
+        private void navCatalogue_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void navAccueil_Click(object sender, EventArgs e)
+        {/*
+          //A CORRIGER pour aller sur la page d'accueil
+            this.Hide();
+            PageAcheteur PageAcheteur = new PageAcheteur(); 
+            PageAcheteur.ShowDialog();*/
         }
     }
 }

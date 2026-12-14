@@ -22,9 +22,9 @@ namespace Fromagerie
         {
             InitializeComponent();
 
-            
+
             //cmdPanier -> flowLayoutPanel
-            cmdPanier.Dock = DockStyle.Fill;
+            //cmdPanier.Dock = DockStyle.Fill;
             cmdPanier.AutoSize = false;
             cmdPanier.AutoScroll = true;
             //cmdPanier.AutoSizeMode = AutoSizeMode.GrowAndShrink;
@@ -57,7 +57,7 @@ namespace Fromagerie
                 {
                     AutoSize = true,
                     Location = new Point(10, 10),
-                    Text = article.nomDuFromage + "\n" 
+                    Text = article.nomDuFromage + "\n"
                 };
 
                 Button btnMoins = new Button { Text = "-", Width = 30, Location = new Point(250, 20) };
@@ -126,6 +126,19 @@ namespace Fromagerie
         private void flowLayoutPanel1_Paint(object sender, PaintEventArgs e)
         {
 
+        }
+
+        private void cmdPanier_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void navCatalogue_Click(object sender, EventArgs e)
+        {
+            /*this.Hide();
+            TCatalog pagePanier = new TCatalog();
+            pagePanier.ShowDialog();
+            */
         }
     }
 }

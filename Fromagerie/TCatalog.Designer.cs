@@ -146,6 +146,7 @@
             navAccueil.Text = "⌂  Accueil";
             navAccueil.TextAlign = ContentAlignment.MiddleLeft;
             navAccueil.UseVisualStyleBackColor = false;
+            navAccueil.Click += navAccueil_Click;
             // 
             // navCatalogue
             // 
@@ -163,6 +164,7 @@
             navCatalogue.Text = "🧀  Catalogue";
             navCatalogue.TextAlign = ContentAlignment.MiddleLeft;
             navCatalogue.UseVisualStyleBackColor = false;
+            navCatalogue.Click += navCatalogue_Click;
             // 
             // commandesLabel
             // 
