@@ -131,7 +131,7 @@ namespace Fromagerie
 
         private void button7_Click(object sender, EventArgs e)
         {
-            Form1 page = new Form1();
+            PageAdmin page = new PageAdmin();
             page.Show();
             this.Hide();
         }

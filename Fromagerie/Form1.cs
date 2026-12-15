@@ -2,6 +2,7 @@
 using MySql.Data.MySqlClient;
 using System.Data;
 using static System.Windows.Forms.VisualStyles.VisualStyleElement;
+
 namespace Fromagerie
 {
     public partial class Form1 : Form
@@ -9,10 +10,7 @@ namespace Fromagerie
         public Form1()
         {
             InitializeComponent();
-
         }
-
-
 
         private void Form1_Load(object sender, EventArgs e)
         {
@@ -24,7 +22,6 @@ namespace Fromagerie
 
         }
 
-       
         private void TestMDP_Click(object sender, EventArgs e)
         {
             string saisieUtilisateur = NomTB.Text.Trim();
@@ -54,15 +51,17 @@ namespace Fromagerie
                     int idUtilisateur;
                     string hashStocke;
                     string role;
+                    bool estActif;
 
                     string querySelect = @"
-                SELECT Utilisateur.id,
-                       Utilisateur.mdp,
-                       Role.libelle
-                FROM Utilisateur
-                LEFT JOIN Role
-                    ON Role.id = Utilisateur.id_1
-                WHERE Utilisateur.nom = @Nom";
+                        SELECT Utilisateur.id,
+                               Utilisateur.mdp,
+                               Utilisateur.estActif,
+                               Role.libelle
+                        FROM Utilisateur
+                        LEFT JOIN Role
+                            ON Role.id = Utilisateur.id_1
+                        WHERE Utilisateur.nom = @Nom";
 
                     using (MySqlCommand cmdSelect =
                            new MySqlCommand(querySelect, conn))
@@ -83,7 +82,21 @@ namespace Fromagerie
                             idUtilisateur = reader.GetInt32("id");
                             hashStocke = reader.GetString("mdp");
                             role = reader["libelle"].ToString();
+                            estActif = Convert.ToBoolean(reader["estActif"]);
                         }
+                    }
+
+                    // Vérification du statut du compte
+                    if (!estActif)
+                    {
+                        MessageBox.Show(
+                            "Votre compte a été désactivé. Connexion refusée.",
+                            "Compte désactivé",
+                            MessageBoxButtons.OK,
+                            MessageBoxIcon.Warning
+                        );
+
+                        return;
                     }
 
                     // Vérification du mot de passe
@@ -101,10 +114,10 @@ namespace Fromagerie
 
                     // Enregistrement de la connexion
                     string queryLog = @"
-                INSERT INTO Log_utilisateur
-                    (Date_, id_utilisateur)
-                VALUES
-                    (@DateConnexion, @IdUtilisateur)";
+                        INSERT INTO Log_utilisateur
+                            (Date_, id_utilisateur)
+                        VALUES
+                            (@DateConnexion, @IdUtilisateur)";
 
                     using (MySqlCommand cmdLog =
                            new MySqlCommand(queryLog, conn))
@@ -155,7 +168,6 @@ namespace Fromagerie
             }
         }
 
-
         private void envoiepage_Click(object sender, EventArgs e)
         {
             Bouton("Fromagerie.AjoutFromage");
@@ -176,8 +188,6 @@ namespace Fromagerie
             Bouton("Fromagerie.AjoutRole");
         }
 
-
-
         private void AjoutTypeFromageB_Click(object sender, EventArgs e)
         {
             Bouton("Fromagerie.AjoutTypeFromage");
@@ -186,6 +196,7 @@ namespace Fromagerie
         private void Bouton(string formName)
         {
             Type formType = Type.GetType(formName);
+
             if (formType == null)
             {
                 MessageBox.Show($"Formulaire introuvable : {formName}");
@@ -193,12 +204,13 @@ namespace Fromagerie
             }
 
             this.Hide();
+
             using (Form f2 = (Form)Activator.CreateInstance(formType))
             {
                 f2.ShowDialog();
             }
-            this.Show();
 
+            this.Show();
         }
 
         private void AjoutProducteur_Click(object sender, EventArgs e)
@@ -240,7 +252,6 @@ namespace Fromagerie
         {
             Bouton("Fromagerie.TableauFromage");
         }
-
 
         private void InscripUserTb_TextChanged(object sender, EventArgs e)
         {

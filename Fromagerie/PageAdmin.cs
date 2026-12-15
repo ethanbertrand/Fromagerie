@@ -1,3 +1,4 @@
+
 using MySql.Data.MySqlClient;
 using System;
 using System.Data;
@@ -11,13 +12,13 @@ namespace Fromagerie
         {
             InitializeComponent();
             RemplirVendeur();
+            ChargerUtilisateurs();
         }
 
         private void label1_Click(object sender, EventArgs e)
         {
 
         }
-
 
         private void inscrire_Click(object sender, EventArgs e)
         {
@@ -32,7 +33,6 @@ namespace Fromagerie
                 return;
             }
 
-            // Hashage du mot de passe avec BCrypt
             string mdp = BCrypt.Net.BCrypt.HashPassword(
                 motDePasse, workFactor: 12);
 
@@ -61,6 +61,8 @@ namespace Fromagerie
 
                         Inscriptionvendeur.Clear();
                         UnInscripMDPUser.Clear();
+
+                        ChargerUtilisateurs();
                     }
                 }
                 catch (Exception ex)
@@ -70,10 +72,10 @@ namespace Fromagerie
             }
         }
 
-
         private void RemplirVendeur()
         {
-            using (MySqlConnection conn = new MySqlConnection(Global.ConnectionString))
+            using (MySqlConnection conn =
+                   new MySqlConnection(Global.ConnectionString))
             {
                 try
                 {
@@ -81,8 +83,10 @@ namespace Fromagerie
 
                     string query = "SELECT id, libelle FROM Role";
 
-                    using (MySqlCommand cmd = new MySqlCommand(query, conn))
-                    using (MySqlDataAdapter adapter = new MySqlDataAdapter(cmd))
+                    using (MySqlCommand cmd =
+                           new MySqlCommand(query, conn))
+                    using (MySqlDataAdapter adapter =
+                           new MySqlDataAdapter(cmd))
                     {
                         DataTable dt = new DataTable();
 
@@ -95,7 +99,101 @@ namespace Fromagerie
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show("Erreur lors du chargement des rôles : " + ex.Message);
+                    MessageBox.Show(
+                        "Erreur lors du chargement des rôles : " + ex.Message);
+                }
+            }
+        }
+
+        // Charger les utilisateurs actifs dans comboBox1
+        private void ChargerUtilisateurs()
+        {
+            using (MySqlConnection conn =
+                   new MySqlConnection(Global.ConnectionString))
+            {
+                try
+                {
+                    conn.Open();
+
+                    string query =
+                        "SELECT nom FROM Utilisateur WHERE estActif = TRUE ORDER BY nom ASC;";
+
+                    using (MySqlCommand cmd =
+                           new MySqlCommand(query, conn))
+                    using (MySqlDataAdapter adapter =
+                           new MySqlDataAdapter(cmd))
+                    {
+                        DataTable dt = new DataTable();
+
+                        adapter.Fill(dt);
+
+                        comboBox1.DataSource = dt;
+                        comboBox1.DisplayMember = "nom";
+                        comboBox1.ValueMember = "nom";
+                    }
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show(
+                        "Erreur lors du chargement des utilisateurs : " + ex.Message);
+                }
+            }
+        }
+
+        // Désactiver l'utilisateur sélectionné
+        private void DesactiverUtilisateur()
+        {
+            if (comboBox1.SelectedValue == null)
+            {
+                MessageBox.Show("Veuillez sélectionner un utilisateur.");
+                return;
+            }
+
+            string nom = comboBox1.SelectedValue.ToString();
+
+            DialogResult result = MessageBox.Show(
+                "Voulez-vous vraiment désactiver " + nom + " ?",
+                "Confirmation",
+                MessageBoxButtons.YesNo,
+                MessageBoxIcon.Question);
+
+            if (result != DialogResult.Yes)
+                return;
+
+            using (MySqlConnection conn =
+                   new MySqlConnection(Global.ConnectionString))
+            {
+                try
+                {
+                    conn.Open();
+
+                    string query =
+                        "UPDATE Utilisateur SET estActif = FALSE WHERE nom = @nom";
+
+                    using (MySqlCommand cmd =
+                           new MySqlCommand(query, conn))
+                    {
+                        cmd.Parameters.AddWithValue("@nom", nom);
+
+                        int lignesModifiees = cmd.ExecuteNonQuery();
+
+                        if (lignesModifiees > 0)
+                        {
+                            MessageBox.Show(
+                                nom + " a été désactivé avec succès !");
+                        }
+                        else
+                        {
+                            MessageBox.Show(
+                                "Aucun utilisateur n'a été désactivé.");
+                        }
+                    }
+
+                    ChargerUtilisateurs();
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show("Erreur : " + ex.Message);
                 }
             }
         }
@@ -114,8 +212,6 @@ namespace Fromagerie
         {
 
         }
-
-
 
         private void mainPanel_Paint(object sender, PaintEventArgs e)
         {
@@ -205,7 +301,6 @@ namespace Fromagerie
             AjoutProducteur page = new AjoutProducteur();
             page.Show();
             this.Hide();
-
         }
 
         private void button5_Click(object sender, EventArgs e)
@@ -232,6 +327,21 @@ namespace Fromagerie
             Form1 page = new Form1();
             page.Show();
             this.Hide();
+        }
+
+        private void label3_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button7_Click(object sender, EventArgs e)
+        {
+            DesactiverUtilisateur();
+        }
+
+        private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }

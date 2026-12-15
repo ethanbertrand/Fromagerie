@@ -70,10 +70,15 @@ namespace Fromagerie
             commandesLabel = new Label();
             logo = new Label();
             mainPanel = new Panel();
+            panel1 = new Panel();
+            comboBox1 = new ComboBox();
+            label3 = new Label();
+            button7 = new Button();
             yellowLine = new Panel();
             inscriptionPanel.SuspendLayout();
             sidebar.SuspendLayout();
             mainPanel.SuspendLayout();
+            panel1.SuspendLayout();
             SuspendLayout();
             // 
             // label1
@@ -83,7 +88,7 @@ namespace Fromagerie
             label1.Font = new Font("Segoe UI", 24F, FontStyle.Bold);
             label1.ForeColor = Color.FromArgb(24, 28, 22);
             label1.ImageAlign = ContentAlignment.MiddleRight;
-            label1.Location = new Point(151, 42);
+            label1.Location = new Point(164, 34);
             label1.Name = "label1";
             label1.Size = new Size(436, 79);
             label1.TabIndex = 0;
@@ -113,9 +118,9 @@ namespace Fromagerie
             inscriptionPanel.Controls.Add(togglePasswordBtn);
             inscriptionPanel.Controls.Add(RoleCB);
             inscriptionPanel.Controls.Add(inscrire);
-            inscriptionPanel.Location = new Point(455, 439);
+            inscriptionPanel.Location = new Point(68, 456);
             inscriptionPanel.Name = "inscriptionPanel";
-            inscriptionPanel.Size = new Size(751, 532);
+            inscriptionPanel.Size = new Size(715, 513);
             inscriptionPanel.TabIndex = 3;
             inscriptionPanel.Paint += inscriptionPanel_Paint;
             // 
@@ -525,6 +530,7 @@ namespace Fromagerie
             mainPanel.BackColor = Color.FromArgb(250, 251, 249);
             mainPanel.BackgroundImage = (Image)resources.GetObject("mainPanel.BackgroundImage");
             mainPanel.BackgroundImageLayout = ImageLayout.Stretch;
+            mainPanel.Controls.Add(panel1);
             mainPanel.Controls.Add(logo);
             mainPanel.Controls.Add(adminLabel);
             mainPanel.Controls.Add(inscriptionPanel);
@@ -533,6 +539,62 @@ namespace Fromagerie
             mainPanel.Size = new Size(2694, 1536);
             mainPanel.TabIndex = 0;
             mainPanel.Paint += mainPanel_Paint_1;
+            // 
+            // panel1
+            // 
+            panel1.BackColor = Color.White;
+            panel1.BorderStyle = BorderStyle.FixedSingle;
+            panel1.Controls.Add(comboBox1);
+            panel1.Controls.Add(label3);
+            panel1.Controls.Add(button7);
+            panel1.Location = new Point(821, 456);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(766, 513);
+            panel1.TabIndex = 4;
+            // 
+            // comboBox1
+            // 
+            comboBox1.BackColor = Color.LightGray;
+            comboBox1.DropDownStyle = ComboBoxStyle.DropDownList;
+            comboBox1.FlatStyle = FlatStyle.Flat;
+            comboBox1.Font = new Font("Segoe UI", 11.5F);
+            comboBox1.ForeColor = Color.Black;
+            comboBox1.Location = new Point(173, 241);
+            comboBox1.Name = "comboBox1";
+            comboBox1.Size = new Size(436, 28);
+            comboBox1.TabIndex = 6;
+            comboBox1.SelectedIndexChanged += comboBox1_SelectedIndexChanged;
+            // 
+            // label3
+            // 
+            label3.Anchor = AnchorStyles.None;
+            label3.BackColor = Color.Transparent;
+            label3.Font = new Font("Segoe UI", 24F, FontStyle.Bold);
+            label3.ForeColor = Color.FromArgb(24, 28, 22);
+            label3.ImageAlign = ContentAlignment.MiddleRight;
+            label3.Location = new Point(-13, 44);
+            label3.Name = "label3";
+            label3.Size = new Size(798, 117);
+            label3.TabIndex = 0;
+            label3.Text = "Désactivation utilisateur";
+            label3.TextAlign = ContentAlignment.TopCenter;
+            label3.Click += label3_Click;
+            // 
+            // button7
+            // 
+            button7.BackColor = Color.FromArgb(92, 134, 48);
+            button7.Cursor = Cursors.Hand;
+            button7.FlatAppearance.BorderSize = 0;
+            button7.FlatStyle = FlatStyle.Flat;
+            button7.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            button7.ForeColor = Color.White;
+            button7.Location = new Point(173, 343);
+            button7.Name = "button7";
+            button7.Size = new Size(436, 52);
+            button7.TabIndex = 5;
+            button7.Text = "👤- Désactiver utilisateur";
+            button7.UseVisualStyleBackColor = false;
+            button7.Click += button7_Click;
             // 
             // yellowLine
             // 
@@ -561,6 +623,7 @@ namespace Fromagerie
             inscriptionPanel.PerformLayout();
             sidebar.ResumeLayout(false);
             mainPanel.ResumeLayout(false);
+            panel1.ResumeLayout(false);
             ResumeLayout(false);
         }
 
@@ -591,5 +654,9 @@ namespace Fromagerie
         private Button pagevendeur;
         private Label label2;
         private Button button2;
+        private Panel panel1;
+        private Label label3;
+        private Button button7;
+        private ComboBox comboBox1;
     }
 }
