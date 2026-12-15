@@ -52,24 +52,20 @@ namespace Fromagerie
 
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources =
-                new System.ComponentModel.ComponentResourceManager(typeof(AjoutAnimal));
-
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(AjoutAnimal));
             label1 = new Label();
             animal = new TextBox();
             button1 = new Button();
             retouradmin = new Button();
-
             sidebar = new Panel();
+            button3 = new Button();
             button5 = new Button();
             ajoutproducteur = new Button();
             button2 = new Button();
-
             logo = new Label();
             logoTitle = new Label();
             logoSubtitle = new Label();
             separator = new Panel();
-
             comptesLabel = new Label();
             navInscription = new Button();
             gestionLabel = new Label();
@@ -79,34 +75,31 @@ namespace Fromagerie
             navCommandes = new Button();
             navLivraison = new Button();
             navLivrees = new Button();
-
             yellowLine = new Panel();
             mainPanel = new Panel();
-
             label2 = new Label();
             adminLabel = new Label();
-
             animalCard = new Panel();
             cardTitle = new Label();
             cardSubtitle = new Label();
-
+            button4 = new Button();
             sidebar.SuspendLayout();
             mainPanel.SuspendLayout();
             animalCard.SuspendLayout();
             SuspendLayout();
-
             // 
             // label1
             // 
             label1.BackColor = Color.Transparent;
             label1.Font = new Font("Segoe UI", 24F, FontStyle.Bold);
             label1.ForeColor = Color.White;
-            label1.Location = new Point(349, 349);
+            label1.ImageAlign = ContentAlignment.MiddleRight;
+            label1.Location = new Point(525, 439);
             label1.Name = "label1";
-            label1.Size = new Size(560, 77);
+            label1.Size = new Size(218, 60);
             label1.TabIndex = 0;
             label1.Text = "Ajout Animal";
-
+            label1.Click += label1_Click;
             // 
             // animal
             // 
@@ -119,10 +112,9 @@ namespace Fromagerie
             animal.Margin = new Padding(3, 4, 3, 4);
             animal.Name = "animal";
             animal.PlaceholderText = "🐄   Libellé de l'animal (ex. Vache, Chèvre...)";
-            animal.Size = new Size(436, 29);
+            animal.Size = new Size(435, 29);
             animal.TabIndex = 2;
             animal.TextChanged += animal_TextChanged;
-
             // 
             // button1
             // 
@@ -136,12 +128,11 @@ namespace Fromagerie
             button1.Location = new Point(32, 174);
             button1.Margin = new Padding(3, 4, 3, 4);
             button1.Name = "button1";
-            button1.Size = new Size(436, 52);
+            button1.Size = new Size(435, 52);
             button1.TabIndex = 3;
             button1.Text = "🐄   Ajouter l'animal";
             button1.UseVisualStyleBackColor = false;
             button1.Click += button1_Click;
-
             // 
             // retouradmin
             // 
@@ -152,20 +143,20 @@ namespace Fromagerie
             retouradmin.FlatStyle = FlatStyle.Flat;
             retouradmin.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
             retouradmin.ForeColor = Color.White;
-            retouradmin.Location = new Point(20, 845);
+            retouradmin.Location = new Point(20, 1208);
             retouradmin.Name = "retouradmin";
             retouradmin.Size = new Size(276, 46);
             retouradmin.TabIndex = 14;
             retouradmin.Text = "←   Déconnexion";
             retouradmin.UseVisualStyleBackColor = false;
             retouradmin.Click += retouradmin_Click;
-
             // 
             // sidebar
             // 
             sidebar.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             sidebar.BackColor = Color.FromArgb(65, 103, 39);
-
+            sidebar.Controls.Add(button4);
+            sidebar.Controls.Add(button3);
             sidebar.Controls.Add(button5);
             sidebar.Controls.Add(ajoutproducteur);
             sidebar.Controls.Add(button2);
@@ -183,12 +174,29 @@ namespace Fromagerie
             sidebar.Controls.Add(navLivraison);
             sidebar.Controls.Add(navLivrees);
             sidebar.Controls.Add(retouradmin);
-
             sidebar.Location = new Point(0, 0);
             sidebar.Name = "sidebar";
-            sidebar.Size = new Size(316, 918);
+            sidebar.Size = new Size(316, 1281);
             sidebar.TabIndex = 0;
-
+            // 
+            // button3
+            // 
+            button3.BackColor = Color.FromArgb(65, 103, 39);
+            button3.Cursor = Cursors.Hand;
+            button3.FlatAppearance.BorderSize = 0;
+            button3.FlatStyle = FlatStyle.Flat;
+            button3.Font = new Font("Segoe UI", 11.5F);
+            button3.ForeColor = Color.White;
+            button3.Location = new Point(20, 357);
+            button3.Name = "button3";
+            button3.Padding = new Padding(14, 0, 0, 0);
+            button3.RightToLeft = RightToLeft.No;
+            button3.Size = new Size(276, 44);
+            button3.TabIndex = 22;
+            button3.Text = "🧀 Ajouter Fromage";
+            button3.TextAlign = ContentAlignment.MiddleLeft;
+            button3.UseVisualStyleBackColor = false;
+            button3.Click += button3_Click;
             // 
             // button5
             // 
@@ -198,7 +206,7 @@ namespace Fromagerie
             button5.FlatStyle = FlatStyle.Flat;
             button5.Font = new Font("Segoe UI", 11.5F);
             button5.ForeColor = Color.White;
-            button5.Location = new Point(20, 399);
+            button5.Location = new Point(20, 455);
             button5.Name = "button5";
             button5.Padding = new Padding(14, 0, 0, 0);
             button5.RightToLeft = RightToLeft.No;
@@ -208,7 +216,6 @@ namespace Fromagerie
             button5.TextAlign = ContentAlignment.MiddleLeft;
             button5.UseVisualStyleBackColor = false;
             button5.Click += button5_Click;
-
             // 
             // ajoutproducteur
             // 
@@ -218,7 +225,7 @@ namespace Fromagerie
             ajoutproducteur.FlatStyle = FlatStyle.Flat;
             ajoutproducteur.Font = new Font("Segoe UI", 11.5F);
             ajoutproducteur.ForeColor = Color.White;
-            ajoutproducteur.Location = new Point(20, 349);
+            ajoutproducteur.Location = new Point(20, 399);
             ajoutproducteur.Name = "ajoutproducteur";
             ajoutproducteur.Padding = new Padding(14, 0, 0, 0);
             ajoutproducteur.RightToLeft = RightToLeft.No;
@@ -228,7 +235,6 @@ namespace Fromagerie
             ajoutproducteur.TextAlign = ContentAlignment.MiddleLeft;
             ajoutproducteur.UseVisualStyleBackColor = false;
             ajoutproducteur.Click += ajoutproducteur_Click;
-
             // 
             // button2
             // 
@@ -238,7 +244,7 @@ namespace Fromagerie
             button2.FlatStyle = FlatStyle.Flat;
             button2.Font = new Font("Segoe UI", 11.5F);
             button2.ForeColor = Color.White;
-            button2.Location = new Point(20, 519);
+            button2.Location = new Point(20, 540);
             button2.Name = "button2";
             button2.Padding = new Padding(14, 0, 0, 0);
             button2.Size = new Size(276, 44);
@@ -247,7 +253,6 @@ namespace Fromagerie
             button2.TextAlign = ContentAlignment.MiddleLeft;
             button2.UseVisualStyleBackColor = false;
             button2.Click += button2_Click;
-
             // 
             // logo
             // 
@@ -259,7 +264,6 @@ namespace Fromagerie
             logo.TabIndex = 0;
             logo.Text = "🧀";
             logo.TextAlign = ContentAlignment.MiddleCenter;
-
             // 
             // logoTitle
             // 
@@ -271,7 +275,6 @@ namespace Fromagerie
             logoTitle.Size = new Size(195, 61);
             logoTitle.TabIndex = 1;
             logoTitle.Text = "Eure-et-Loir\nFromage";
-
             // 
             // logoSubtitle
             // 
@@ -283,7 +286,6 @@ namespace Fromagerie
             logoSubtitle.Size = new Size(195, 22);
             logoSubtitle.TabIndex = 2;
             logoSubtitle.Text = "Espace administrateur";
-
             // 
             // separator
             // 
@@ -292,7 +294,6 @@ namespace Fromagerie
             separator.Name = "separator";
             separator.Size = new Size(276, 1);
             separator.TabIndex = 3;
-
             // 
             // comptesLabel
             // 
@@ -304,7 +305,6 @@ namespace Fromagerie
             comptesLabel.Size = new Size(260, 20);
             comptesLabel.TabIndex = 4;
             comptesLabel.Text = "COMPTES";
-
             // 
             // navInscription
             // 
@@ -323,7 +323,6 @@ namespace Fromagerie
             navInscription.TextAlign = ContentAlignment.MiddleLeft;
             navInscription.UseVisualStyleBackColor = false;
             navInscription.Click += navInscription_Click;
-
             // 
             // gestionLabel
             // 
@@ -335,7 +334,6 @@ namespace Fromagerie
             gestionLabel.Size = new Size(260, 20);
             gestionLabel.TabIndex = 6;
             gestionLabel.Text = "GESTION";
-
             // 
             // actifAnimalBtn
             // 
@@ -354,7 +352,6 @@ namespace Fromagerie
             actifAnimalBtn.TextAlign = ContentAlignment.MiddleLeft;
             actifAnimalBtn.UseVisualStyleBackColor = false;
             actifAnimalBtn.Click += actifAnimalBtn_Click;
-
             // 
             // navLogs
             // 
@@ -373,19 +370,17 @@ namespace Fromagerie
             navLogs.TextAlign = ContentAlignment.MiddleLeft;
             navLogs.UseVisualStyleBackColor = false;
             navLogs.Click += navLogs_Click;
-
             // 
             // commandesLabel
             // 
             commandesLabel.BackColor = Color.Transparent;
             commandesLabel.Font = new Font("Segoe UI", 8.5F, FontStyle.Bold);
             commandesLabel.ForeColor = Color.FromArgb(182, 206, 162);
-            commandesLabel.Location = new Point(22, 496);
+            commandesLabel.Location = new Point(22, 517);
             commandesLabel.Name = "commandesLabel";
             commandesLabel.Size = new Size(260, 20);
             commandesLabel.TabIndex = 10;
             commandesLabel.Text = "COMMANDES";
-
             // 
             // navCommandes
             // 
@@ -395,7 +390,7 @@ namespace Fromagerie
             navCommandes.FlatStyle = FlatStyle.Flat;
             navCommandes.Font = new Font("Segoe UI", 11.5F);
             navCommandes.ForeColor = Color.White;
-            navCommandes.Location = new Point(20, 569);
+            navCommandes.Location = new Point(20, 594);
             navCommandes.Name = "navCommandes";
             navCommandes.Padding = new Padding(14, 0, 0, 0);
             navCommandes.Size = new Size(276, 44);
@@ -404,7 +399,6 @@ namespace Fromagerie
             navCommandes.TextAlign = ContentAlignment.MiddleLeft;
             navCommandes.UseVisualStyleBackColor = false;
             navCommandes.Click += navCommandes_Click;
-
             // 
             // navLivraison
             // 
@@ -414,7 +408,7 @@ namespace Fromagerie
             navLivraison.FlatStyle = FlatStyle.Flat;
             navLivraison.Font = new Font("Segoe UI", 11.5F);
             navLivraison.ForeColor = Color.White;
-            navLivraison.Location = new Point(20, 619);
+            navLivraison.Location = new Point(20, 644);
             navLivraison.Name = "navLivraison";
             navLivraison.Padding = new Padding(14, 0, 0, 0);
             navLivraison.Size = new Size(276, 44);
@@ -423,7 +417,6 @@ namespace Fromagerie
             navLivraison.TextAlign = ContentAlignment.MiddleLeft;
             navLivraison.UseVisualStyleBackColor = false;
             navLivraison.Click += navLivraison_Click;
-
             // 
             // navLivrees
             // 
@@ -433,7 +426,7 @@ namespace Fromagerie
             navLivrees.FlatStyle = FlatStyle.Flat;
             navLivrees.Font = new Font("Segoe UI", 11.5F);
             navLivrees.ForeColor = Color.White;
-            navLivrees.Location = new Point(20, 662);
+            navLivrees.Location = new Point(20, 694);
             navLivrees.Name = "navLivrees";
             navLivrees.Padding = new Padding(14, 0, 0, 0);
             navLivrees.Size = new Size(276, 44);
@@ -442,57 +435,42 @@ namespace Fromagerie
             navLivrees.TextAlign = ContentAlignment.MiddleLeft;
             navLivrees.UseVisualStyleBackColor = false;
             navLivrees.Click += navLivrees_Click;
-
             // 
             // yellowLine
             // 
-            yellowLine.Anchor =
-                AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
-
+            yellowLine.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             yellowLine.BackColor = Color.FromArgb(241, 187, 30);
             yellowLine.Location = new Point(316, 0);
             yellowLine.Name = "yellowLine";
-            yellowLine.Size = new Size(6, 918);
+            yellowLine.Size = new Size(6, 1281);
             yellowLine.TabIndex = 1;
-
             // 
             // mainPanel
             // 
-            mainPanel.Anchor =
-                AnchorStyles.Top | AnchorStyles.Bottom |
-                AnchorStyles.Left | AnchorStyles.Right;
-
+            mainPanel.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             mainPanel.BackColor = Color.FromArgb(250, 251, 249);
-
-            mainPanel.BackgroundImage =
-                (Image)resources.GetObject("mainPanel.BackgroundImage");
-
-            // Adaptation automatique de l'image à la taille du panneau.
+            mainPanel.BackgroundImage = (Image)resources.GetObject("mainPanel.BackgroundImage");
             mainPanel.BackgroundImageLayout = ImageLayout.Stretch;
-
             mainPanel.Controls.Add(label2);
             mainPanel.Controls.Add(label1);
             mainPanel.Controls.Add(adminLabel);
             mainPanel.Controls.Add(animalCard);
-
             mainPanel.Location = new Point(322, 0);
             mainPanel.Name = "mainPanel";
-            mainPanel.Size = new Size(1213, 918);
+            mainPanel.Size = new Size(1942, 1281);
             mainPanel.TabIndex = 2;
             mainPanel.Paint += mainPanel_Paint;
-
             // 
             // label2
             // 
             label2.BackColor = Color.FromArgb(232, 241, 211);
             label2.Font = new Font("Segoe UI Emoji", 30F);
             label2.Image = Properties.Resources.brandlogo;
-            label2.Location = new Point(349, 32);
+            label2.Location = new Point(444, 13);
             label2.Name = "label2";
-            label2.Size = new Size(260, 268);
+            label2.Size = new Size(384, 380);
             label2.TabIndex = 4;
             label2.TextAlign = ContentAlignment.MiddleCenter;
-
             // 
             // adminLabel
             // 
@@ -501,13 +479,12 @@ namespace Fromagerie
             adminLabel.BorderStyle = BorderStyle.FixedSingle;
             adminLabel.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
             adminLabel.ForeColor = Color.FromArgb(35, 42, 32);
-            adminLabel.Location = new Point(1017, 32);
+            adminLabel.Location = new Point(1746, 32);
             adminLabel.Name = "adminLabel";
             adminLabel.Size = new Size(148, 38);
             adminLabel.TabIndex = 2;
             adminLabel.Text = "👤  Administrateur";
             adminLabel.TextAlign = ContentAlignment.MiddleCenter;
-
             // 
             // animalCard
             // 
@@ -518,11 +495,10 @@ namespace Fromagerie
             animalCard.Controls.Add(cardSubtitle);
             animalCard.Controls.Add(animal);
             animalCard.Controls.Add(button1);
-            animalCard.Location = new Point(218, 439);
+            animalCard.Location = new Point(374, 519);
             animalCard.Name = "animalCard";
-            animalCard.Size = new Size(539, 304);
+            animalCard.Size = new Size(538, 287);
             animalCard.TabIndex = 3;
-
             // 
             // cardTitle
             // 
@@ -534,7 +510,6 @@ namespace Fromagerie
             cardTitle.Size = new Size(360, 28);
             cardTitle.TabIndex = 0;
             cardTitle.Text = "🐄  Nouvel animal";
-
             // 
             // cardSubtitle
             // 
@@ -546,36 +521,51 @@ namespace Fromagerie
             cardSubtitle.Size = new Size(430, 22);
             cardSubtitle.TabIndex = 1;
             cardSubtitle.Text = "Saisissez le libellé de l'animal à ajouter.";
-
+            // 
+            // button4
+            // 
+            button4.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            button4.BackColor = Color.FromArgb(65, 103, 39);
+            button4.Cursor = Cursors.Hand;
+            button4.FlatAppearance.BorderColor = Color.FromArgb(166, 192, 143);
+            button4.FlatStyle = FlatStyle.Flat;
+            button4.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            button4.ForeColor = Color.White;
+            button4.Location = new Point(20, 990);
+            button4.Name = "button4";
+            button4.Size = new Size(276, 46);
+            button4.TabIndex = 23;
+            button4.Text = "←   Déconnexion";
+            button4.UseVisualStyleBackColor = false;
+            button4.Click += button4_Click;
             // 
             // AjoutAnimal
             // 
-            AutoScaleMode = AutoScaleMode.None;
+            AutoScaleDimensions = new SizeF(96F, 96F);
+            AutoScaleMode = AutoScaleMode.Dpi;
             BackColor = Color.White;
-
-            ClientSize = new Size(1535, 918);
-
+            ClientSize = new Size(1813, 1074);
             Controls.Add(mainPanel);
             Controls.Add(yellowLine);
             Controls.Add(sidebar);
-
             Font = new Font("Segoe UI", 10F);
             Margin = new Padding(3, 4, 3, 4);
             MinimumSize = new Size(1100, 750);
             Name = "AjoutAnimal";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "AjoutAnimal";
-
+            WindowState = FormWindowState.Maximized;
             Load += AjoutAnimal_Load;
-
             sidebar.ResumeLayout(false);
             mainPanel.ResumeLayout(false);
             animalCard.ResumeLayout(false);
             animalCard.PerformLayout();
-
             ResumeLayout(false);
         }
 
         #endregion
+
+        private Button button3;
+        private Button button4;
     }
 }

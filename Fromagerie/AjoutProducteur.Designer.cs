@@ -49,6 +49,7 @@ namespace Fromagerie
             button2 = new Button();
             imagedefond = new Panel();
             panel1 = new Panel();
+            button9 = new Button();
             button1 = new Button();
             navLivraison = new Button();
             navCommandes = new Button();
@@ -80,7 +81,7 @@ namespace Fromagerie
             ville = new TextBox();
             EnregistrezB = new Button();
             yellowLine = new Panel();
-            button9 = new Button();
+            button10 = new Button();
             sidebar.SuspendLayout();
             imagedefond.SuspendLayout();
             panel1.SuspendLayout();
@@ -299,6 +300,7 @@ namespace Fromagerie
             // panel1
             // 
             panel1.BackColor = Color.FromArgb(65, 103, 39);
+            panel1.Controls.Add(button10);
             panel1.Controls.Add(button9);
             panel1.Controls.Add(button1);
             panel1.Controls.Add(navLivraison);
@@ -322,6 +324,23 @@ namespace Fromagerie
             panel1.Name = "panel1";
             panel1.Size = new Size(316, 1023);
             panel1.TabIndex = 3;
+            // 
+            // button9
+            // 
+            button9.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            button9.BackColor = Color.FromArgb(65, 103, 39);
+            button9.Cursor = Cursors.Hand;
+            button9.FlatAppearance.BorderColor = Color.FromArgb(166, 192, 143);
+            button9.FlatStyle = FlatStyle.Flat;
+            button9.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            button9.ForeColor = Color.White;
+            button9.Location = new Point(20, 954);
+            button9.Name = "button9";
+            button9.Size = new Size(276, 46);
+            button9.TabIndex = 27;
+            button9.Text = "←   Déconnexion";
+            button9.UseVisualStyleBackColor = false;
+            button9.Click += button9_Click;
             // 
             // button1
             // 
@@ -422,7 +441,7 @@ namespace Fromagerie
             button5.FlatStyle = FlatStyle.Flat;
             button5.Font = new Font("Segoe UI", 11.5F);
             button5.ForeColor = Color.White;
-            button5.Location = new Point(23, 443);
+            button5.Location = new Point(20, 478);
             button5.Name = "button5";
             button5.Padding = new Padding(14, 0, 0, 0);
             button5.RightToLeft = RightToLeft.No;
@@ -459,7 +478,7 @@ namespace Fromagerie
             actifAnimalBtn.FlatStyle = FlatStyle.Flat;
             actifAnimalBtn.Font = new Font("Segoe UI", 11.5F, FontStyle.Bold);
             actifAnimalBtn.ForeColor = Color.FromArgb(49, 83, 29);
-            actifAnimalBtn.Location = new Point(22, 369);
+            actifAnimalBtn.Location = new Point(20, 419);
             actifAnimalBtn.Name = "actifAnimalBtn";
             actifAnimalBtn.Padding = new Padding(14, 0, 0, 0);
             actifAnimalBtn.Size = new Size(276, 46);
@@ -739,22 +758,24 @@ namespace Fromagerie
             yellowLine.Size = new Size(6, 1023);
             yellowLine.TabIndex = 1;
             // 
-            // button9
+            // button10
             // 
-            button9.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
-            button9.BackColor = Color.FromArgb(65, 103, 39);
-            button9.Cursor = Cursors.Hand;
-            button9.FlatAppearance.BorderColor = Color.FromArgb(166, 192, 143);
-            button9.FlatStyle = FlatStyle.Flat;
-            button9.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
-            button9.ForeColor = Color.White;
-            button9.Location = new Point(20, 954);
-            button9.Name = "button9";
-            button9.Size = new Size(276, 46);
-            button9.TabIndex = 27;
-            button9.Text = "←   Déconnexion";
-            button9.UseVisualStyleBackColor = false;
-            button9.Click += button9_Click;
+            button10.BackColor = Color.FromArgb(65, 103, 39);
+            button10.Cursor = Cursors.Hand;
+            button10.FlatAppearance.BorderSize = 0;
+            button10.FlatStyle = FlatStyle.Flat;
+            button10.Font = new Font("Segoe UI", 11.5F);
+            button10.ForeColor = Color.White;
+            button10.Location = new Point(20, 357);
+            button10.Name = "button10";
+            button10.Padding = new Padding(14, 0, 0, 0);
+            button10.RightToLeft = RightToLeft.No;
+            button10.Size = new Size(276, 44);
+            button10.TabIndex = 28;
+            button10.Text = "🧀 Ajouter Fromage";
+            button10.TextAlign = ContentAlignment.MiddleLeft;
+            button10.UseVisualStyleBackColor = false;
+            button10.Click += button10_Click;
             // 
             // AjoutProducteur
             // 
@@ -836,5 +857,6 @@ namespace Fromagerie
         private Label label9;
         private Label label10;
         private Button button9;
+        private Button button10;
     }
 }

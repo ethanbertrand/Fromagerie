@@ -16,7 +16,6 @@ namespace Fromagerie
         private TextBox Inscriptionvendeur;
         private TextBox UnInscripMDPUser;
         private ComboBox RoleCB;
-        private Button unajoutanimal;
         private Button afficherlogs;
         private Button livrees;
         private Button livraison_;
@@ -49,7 +48,6 @@ namespace Fromagerie
             RoleCB = new ComboBox();
             inscrire = new Button();
             Inscription = new Button();
-            unajoutanimal = new Button();
             afficherlogs = new Button();
             livrees = new Button();
             livraison_ = new Button();
@@ -68,6 +66,7 @@ namespace Fromagerie
             comptesLabel = new Label();
             gestionLabel = new Label();
             commandesLabel = new Label();
+            unajoutanimal = new Button();
             logo = new Label();
             mainPanel = new Panel();
             panel1 = new Panel();
@@ -211,24 +210,6 @@ namespace Fromagerie
             Inscription.UseVisualStyleBackColor = false;
             Inscription.Click += Inscription_Click;
             // 
-            // unajoutanimal
-            // 
-            unajoutanimal.BackColor = Color.FromArgb(65, 103, 39);
-            unajoutanimal.Cursor = Cursors.Hand;
-            unajoutanimal.FlatAppearance.BorderSize = 0;
-            unajoutanimal.FlatStyle = FlatStyle.Flat;
-            unajoutanimal.Font = new Font("Segoe UI", 11.5F);
-            unajoutanimal.ForeColor = Color.White;
-            unajoutanimal.Location = new Point(20, 302);
-            unajoutanimal.Name = "unajoutanimal";
-            unajoutanimal.Padding = new Padding(14, 0, 0, 0);
-            unajoutanimal.Size = new Size(276, 44);
-            unajoutanimal.TabIndex = 9;
-            unajoutanimal.Text = "🐄  Ajouter Animal";
-            unajoutanimal.TextAlign = ContentAlignment.MiddleLeft;
-            unajoutanimal.UseVisualStyleBackColor = false;
-            unajoutanimal.Click += unajoutanimal_Click;
-            // 
             // afficherlogs
             // 
             afficherlogs.BackColor = Color.FromArgb(65, 103, 39);
@@ -364,7 +345,7 @@ namespace Fromagerie
             button5.FlatStyle = FlatStyle.Flat;
             button5.Font = new Font("Segoe UI", 11.5F);
             button5.ForeColor = Color.White;
-            button5.Location = new Point(20, 456);
+            button5.Location = new Point(22, 470);
             button5.Name = "button5";
             button5.Padding = new Padding(14, 0, 0, 0);
             button5.RightToLeft = RightToLeft.No;
@@ -383,7 +364,7 @@ namespace Fromagerie
             button4.FlatStyle = FlatStyle.Flat;
             button4.Font = new Font("Segoe UI", 11.5F);
             button4.ForeColor = Color.White;
-            button4.Location = new Point(22, 420);
+            button4.Location = new Point(20, 431);
             button4.Name = "button4";
             button4.Padding = new Padding(14, 0, 0, 0);
             button4.RightToLeft = RightToLeft.No;
@@ -512,6 +493,24 @@ namespace Fromagerie
             commandesLabel.TabIndex = 6;
             commandesLabel.Text = "COMMANDES";
             commandesLabel.Click += commandesLabel_Click;
+            // 
+            // unajoutanimal
+            // 
+            unajoutanimal.BackColor = Color.FromArgb(65, 103, 39);
+            unajoutanimal.Cursor = Cursors.Hand;
+            unajoutanimal.FlatAppearance.BorderSize = 0;
+            unajoutanimal.FlatStyle = FlatStyle.Flat;
+            unajoutanimal.Font = new Font("Segoe UI", 11.5F);
+            unajoutanimal.ForeColor = Color.White;
+            unajoutanimal.Location = new Point(20, 302);
+            unajoutanimal.Name = "unajoutanimal";
+            unajoutanimal.Padding = new Padding(14, 0, 0, 0);
+            unajoutanimal.Size = new Size(276, 44);
+            unajoutanimal.TabIndex = 9;
+            unajoutanimal.Text = "🐄  Ajouter Animal";
+            unajoutanimal.TextAlign = ContentAlignment.MiddleLeft;
+            unajoutanimal.UseVisualStyleBackColor = false;
+            unajoutanimal.Click += unajoutanimal_Click;
             // 
             // logo
             // 
@@ -658,5 +657,6 @@ namespace Fromagerie
         private Label label3;
         private Button button7;
         private ComboBox comboBox1;
+        private Button unajoutanimal;
     }
 }

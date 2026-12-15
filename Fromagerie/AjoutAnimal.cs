@@ -1,4 +1,5 @@
-﻿using MySql.Data.MySqlClient;
+﻿
+using MySql.Data.MySqlClient;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -14,11 +15,48 @@ namespace Fromagerie
         public AjoutAnimal()
         {
             InitializeComponent();
+
+            this.Shown += (s, e) => CentrerElements();
+            mainPanel.Resize += (s, e) => CentrerElements();
         }
+
+
+
+
+        private void CentrerElements()
+        {
+            if (mainPanel == null || animalCard == null)
+                return;
+
+            // Décalage proportionnel vers la gauche
+            int decalageGauche =
+                (int)(mainPanel.ClientSize.Width * 0.11);
+
+            // Centrer la carte avec un léger décalage
+            animalCard.Left =
+                (mainPanel.ClientSize.Width - animalCard.Width) / 2
+                - decalageGauche;
+
+            animalCard.Top =
+                (mainPanel.ClientSize.Height - animalCard.Height) / 2;
+
+            // Centrer le logo
+            label2.Left =
+                (mainPanel.ClientSize.Width - label2.Width) / 2
+                - decalageGauche;
+
+            // Centrer le titre
+            label1.Left =
+                (mainPanel.ClientSize.Width - label1.Width) / 2
+                - decalageGauche;
+        }
+
 
         private void animal_TextChanged(object sender, EventArgs e)
         {
         }
+
+
 
         private void button1_Click(object sender, EventArgs e)
         {
@@ -30,13 +68,18 @@ namespace Fromagerie
                 return;
             }
 
-            using (MySqlConnection conn = new MySqlConnection(Global.ConnectionString))
+            using (MySqlConnection conn =
+                new MySqlConnection(Global.ConnectionString))
             {
                 try
                 {
                     conn.Open();
-                    string query = "INSERT INTO Animal(libelle) VALUES (@Libelle)";
-                    using (MySqlCommand cmd = new MySqlCommand(query, conn))
+
+                    string query =
+                        "INSERT INTO Animal(libelle) VALUES (@Libelle)";
+
+                    using (MySqlCommand cmd =
+                        new MySqlCommand(query, conn))
                     {
                         cmd.Parameters.AddWithValue("@Libelle", libelle);
 
@@ -44,7 +87,9 @@ namespace Fromagerie
 
                         if (lignesAffectees > 0)
                         {
-                            MessageBox.Show("Enregistrement ajouté avec succès !");
+                            MessageBox.Show(
+                                "Enregistrement ajouté avec succès !");
+
                             animal.Clear();
                         }
                     }
@@ -56,6 +101,8 @@ namespace Fromagerie
             }
         }
 
+
+
         private void retouradmin_Click(object sender, EventArgs e)
         {
             Form1 page = new Form1();
@@ -65,7 +112,10 @@ namespace Fromagerie
 
         private void AjoutAnimal_Load(object sender, EventArgs e)
         {
+            CentrerElements();
         }
+
+
 
         private void actifAnimalBtn_Click(object sender, EventArgs e)
         {
@@ -134,9 +184,27 @@ namespace Fromagerie
             this.Hide();
         }
 
+
         private void mainPanel_Paint(object sender, PaintEventArgs e)
         {
+        }
 
+        private void label1_Click(object sender, EventArgs e)
+        {
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            AjoutFromage page = new AjoutFromage();
+            page.Show();
+            this.Hide();
+        }
+
+        private void button4_Click(object sender, EventArgs e)
+        {
+            Form1 page = new Form1();
+            page.Show();
+            this.Hide();
         }
     }
 }

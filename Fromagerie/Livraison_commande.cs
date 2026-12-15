@@ -11,6 +11,8 @@ namespace Fromagerie
         {
             InitializeComponent();
             RemplirCBid();
+            this.WindowState = FormWindowState.Maximized;
+            this.StartPosition = FormStartPosition.CenterScreen;
 
 
             this.Load += Livraison_commande_Load;
@@ -257,6 +259,7 @@ namespace Fromagerie
                 gestionLabel.Visible = false;
                 ajoutproducteur.Visible = false;
                 unajoutdentrepot.Visible = false;
+                button10.Visible = false;
 
             }
         }
@@ -273,6 +276,18 @@ namespace Fromagerie
             AjoutProducteur page = new AjoutProducteur();
             this.Hide();
             page.Show();
+        }
+
+        private void button10_Click(object sender, EventArgs e)
+        {
+            AjoutFromage page = new AjoutFromage();
+            this.Hide();
+            page.Show();
+        }
+
+        private void mainPanel_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }

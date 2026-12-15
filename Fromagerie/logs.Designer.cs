@@ -2,15 +2,8 @@
 {
     partial class logs
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -21,7 +14,6 @@
         }
 
         private DataGridView dataGridView1;
-        private Button button1;
 
         private Panel sidebar;
         private Panel yellowLine;
@@ -45,12 +37,13 @@
         private Button navLivraison;
         private Button navLivrees;
 
+        private Button button2;
+        private Button navCommandes;
+        private Button ajoutproducteur;
+        private Button button5;
+
         #region Windows Form Designer generated code
 
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
             DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
@@ -58,8 +51,10 @@
             DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(logs));
             dataGridView1 = new DataGridView();
-            button1 = new Button();
             sidebar = new Panel();
+            button1 = new Button();
+            button3 = new Button();
+            button5 = new Button();
             ajoutproducteur = new Button();
             navCommandes = new Button();
             button2 = new Button();
@@ -81,7 +76,6 @@
             pageSubtitle = new Label();
             adminLabel = new Label();
             tableCard = new Panel();
-            button5 = new Button();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             sidebar.SuspendLayout();
             mainPanel.SuspendLayout();
@@ -92,7 +86,6 @@
             // 
             dataGridViewCellStyle1.BackColor = Color.FromArgb(248, 250, 246);
             dataGridView1.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
-            dataGridView1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             dataGridView1.BackgroundColor = Color.White;
             dataGridView1.BorderStyle = BorderStyle.None;
             dataGridView1.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
@@ -115,37 +108,23 @@
             dataGridViewCellStyle3.SelectionForeColor = Color.FromArgb(49, 83, 29);
             dataGridViewCellStyle3.WrapMode = DataGridViewTriState.False;
             dataGridView1.DefaultCellStyle = dataGridViewCellStyle3;
+            dataGridView1.Dock = DockStyle.Fill;
             dataGridView1.EnableHeadersVisualStyles = false;
             dataGridView1.GridColor = Color.FromArgb(234, 238, 231);
-            dataGridView1.Location = new Point(28, 88);
+            dataGridView1.Location = new Point(20, 75);
             dataGridView1.Name = "dataGridView1";
             dataGridView1.RowHeadersWidth = 51;
             dataGridView1.RowTemplate.Height = 38;
-            dataGridView1.Size = new Size(1061, 571);
+            dataGridView1.Size = new Size(1071, 676);
             dataGridView1.TabIndex = 2;
             dataGridView1.CellContentClick += dataGridView1_CellContentClick;
-            // 
-            // button1
-            // 
-            button1.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
-            button1.BackColor = Color.FromArgb(65, 103, 39);
-            button1.Cursor = Cursors.Hand;
-            button1.FlatAppearance.BorderColor = Color.FromArgb(166, 192, 143);
-            button1.FlatStyle = FlatStyle.Flat;
-            button1.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
-            button1.ForeColor = Color.White;
-            button1.Location = new Point(20, 845);
-            button1.Name = "button1";
-            button1.Size = new Size(276, 46);
-            button1.TabIndex = 13;
-            button1.Text = "←   Déconnexion";
-            button1.UseVisualStyleBackColor = false;
-            button1.Click += button1_Click;
             // 
             // sidebar
             // 
             sidebar.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             sidebar.BackColor = Color.FromArgb(65, 103, 39);
+            sidebar.Controls.Add(button1);
+            sidebar.Controls.Add(button3);
             sidebar.Controls.Add(button5);
             sidebar.Controls.Add(ajoutproducteur);
             sidebar.Controls.Add(navCommandes);
@@ -162,11 +141,65 @@
             sidebar.Controls.Add(commandesLabel);
             sidebar.Controls.Add(navLivraison);
             sidebar.Controls.Add(navLivrees);
-            sidebar.Controls.Add(button1);
             sidebar.Location = new Point(0, 0);
             sidebar.Name = "sidebar";
-            sidebar.Size = new Size(316, 918);
+            sidebar.Size = new Size(316, 1006);
             sidebar.TabIndex = 0;
+            // 
+            // button1
+            // 
+            button1.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            button1.BackColor = Color.FromArgb(65, 103, 39);
+            button1.Cursor = Cursors.Hand;
+            button1.FlatAppearance.BorderColor = Color.FromArgb(166, 192, 143);
+            button1.FlatStyle = FlatStyle.Flat;
+            button1.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            button1.ForeColor = Color.White;
+            button1.Location = new Point(20, 948);
+            button1.Name = "button1";
+            button1.Size = new Size(276, 46);
+            button1.TabIndex = 27;
+            button1.Text = "←   Déconnexion";
+            button1.UseVisualStyleBackColor = false;
+            button1.Click += button1_Click_1;
+            // 
+            // button3
+            // 
+            button3.BackColor = Color.FromArgb(65, 103, 39);
+            button3.Cursor = Cursors.Hand;
+            button3.FlatAppearance.BorderSize = 0;
+            button3.FlatStyle = FlatStyle.Flat;
+            button3.Font = new Font("Segoe UI", 11.5F);
+            button3.ForeColor = Color.White;
+            button3.Location = new Point(20, 371);
+            button3.Name = "button3";
+            button3.Padding = new Padding(14, 0, 0, 0);
+            button3.RightToLeft = RightToLeft.No;
+            button3.Size = new Size(276, 44);
+            button3.TabIndex = 23;
+            button3.Text = "🧀 Ajouter Fromage";
+            button3.TextAlign = ContentAlignment.MiddleLeft;
+            button3.UseVisualStyleBackColor = false;
+            button3.Click += button3_Click;
+            // 
+            // button5
+            // 
+            button5.BackColor = Color.FromArgb(65, 103, 39);
+            button5.Cursor = Cursors.Hand;
+            button5.FlatAppearance.BorderSize = 0;
+            button5.FlatStyle = FlatStyle.Flat;
+            button5.Font = new Font("Segoe UI", 11.5F);
+            button5.ForeColor = Color.White;
+            button5.Location = new Point(20, 484);
+            button5.Name = "button5";
+            button5.Padding = new Padding(14, 0, 0, 0);
+            button5.RightToLeft = RightToLeft.No;
+            button5.Size = new Size(276, 44);
+            button5.TabIndex = 22;
+            button5.Text = "🏢 Ajout entrepot";
+            button5.TextAlign = ContentAlignment.MiddleLeft;
+            button5.UseVisualStyleBackColor = false;
+            button5.Click += button5_Click;
             // 
             // ajoutproducteur
             // 
@@ -176,7 +209,7 @@
             ajoutproducteur.FlatStyle = FlatStyle.Flat;
             ajoutproducteur.Font = new Font("Segoe UI", 11.5F);
             ajoutproducteur.ForeColor = Color.White;
-            ajoutproducteur.Location = new Point(20, 395);
+            ajoutproducteur.Location = new Point(22, 434);
             ajoutproducteur.Name = "ajoutproducteur";
             ajoutproducteur.Padding = new Padding(14, 0, 0, 0);
             ajoutproducteur.RightToLeft = RightToLeft.No;
@@ -195,7 +228,7 @@
             navCommandes.FlatStyle = FlatStyle.Flat;
             navCommandes.Font = new Font("Segoe UI", 11.5F);
             navCommandes.ForeColor = Color.White;
-            navCommandes.Location = new Point(22, 602);
+            navCommandes.Location = new Point(22, 622);
             navCommandes.Name = "navCommandes";
             navCommandes.Padding = new Padding(14, 0, 0, 0);
             navCommandes.Size = new Size(274, 44);
@@ -213,7 +246,7 @@
             button2.FlatStyle = FlatStyle.Flat;
             button2.Font = new Font("Segoe UI", 11.5F);
             button2.ForeColor = Color.White;
-            button2.Location = new Point(20, 552);
+            button2.Location = new Point(20, 572);
             button2.Name = "button2";
             button2.Padding = new Padding(14, 0, 0, 0);
             button2.Size = new Size(278, 44);
@@ -313,7 +346,7 @@
             navAnimal.FlatStyle = FlatStyle.Flat;
             navAnimal.Font = new Font("Segoe UI", 11.5F);
             navAnimal.ForeColor = Color.White;
-            navAnimal.Location = new Point(20, 283);
+            navAnimal.Location = new Point(20, 259);
             navAnimal.Name = "navAnimal";
             navAnimal.Padding = new Padding(14, 0, 0, 0);
             navAnimal.Size = new Size(276, 44);
@@ -331,7 +364,7 @@
             navLogs.FlatStyle = FlatStyle.Flat;
             navLogs.Font = new Font("Segoe UI", 11.5F, FontStyle.Bold);
             navLogs.ForeColor = Color.FromArgb(49, 83, 29);
-            navLogs.Location = new Point(20, 333);
+            navLogs.Location = new Point(20, 309);
             navLogs.Name = "navLogs";
             navLogs.Padding = new Padding(14, 0, 0, 0);
             navLogs.Size = new Size(276, 46);
@@ -345,7 +378,7 @@
             commandesLabel.BackColor = Color.Transparent;
             commandesLabel.Font = new Font("Segoe UI", 8.5F, FontStyle.Bold);
             commandesLabel.ForeColor = Color.FromArgb(182, 206, 162);
-            commandesLabel.Location = new Point(22, 509);
+            commandesLabel.Location = new Point(20, 549);
             commandesLabel.Name = "commandesLabel";
             commandesLabel.Size = new Size(260, 20);
             commandesLabel.TabIndex = 10;
@@ -360,7 +393,7 @@
             navLivraison.FlatStyle = FlatStyle.Flat;
             navLivraison.Font = new Font("Segoe UI", 11.5F);
             navLivraison.ForeColor = Color.White;
-            navLivraison.Location = new Point(20, 652);
+            navLivraison.Location = new Point(20, 672);
             navLivraison.Name = "navLivraison";
             navLivraison.Padding = new Padding(14, 0, 0, 0);
             navLivraison.Size = new Size(276, 44);
@@ -378,7 +411,7 @@
             navLivrees.FlatStyle = FlatStyle.Flat;
             navLivrees.Font = new Font("Segoe UI", 11.5F);
             navLivrees.ForeColor = Color.White;
-            navLivrees.Location = new Point(20, 702);
+            navLivrees.Location = new Point(20, 722);
             navLivrees.Name = "navLivrees";
             navLivrees.Padding = new Padding(14, 0, 0, 0);
             navLivrees.Size = new Size(276, 44);
@@ -394,7 +427,7 @@
             yellowLine.BackColor = Color.FromArgb(241, 187, 30);
             yellowLine.Location = new Point(316, 0);
             yellowLine.Name = "yellowLine";
-            yellowLine.Size = new Size(6, 918);
+            yellowLine.Size = new Size(6, 1006);
             yellowLine.TabIndex = 1;
             // 
             // mainPanel
@@ -402,13 +435,14 @@
             mainPanel.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             mainPanel.BackColor = Color.FromArgb(250, 251, 249);
             mainPanel.BackgroundImage = (Image)resources.GetObject("mainPanel.BackgroundImage");
+            mainPanel.BackgroundImageLayout = ImageLayout.Stretch;
             mainPanel.Controls.Add(pageTitle);
             mainPanel.Controls.Add(pageSubtitle);
             mainPanel.Controls.Add(adminLabel);
             mainPanel.Controls.Add(tableCard);
             mainPanel.Location = new Point(322, 0);
             mainPanel.Name = "mainPanel";
-            mainPanel.Size = new Size(1213, 918);
+            mainPanel.Size = new Size(1213, 1006);
             mainPanel.TabIndex = 2;
             // 
             // pageTitle
@@ -456,33 +490,15 @@
             tableCard.Controls.Add(dataGridView1);
             tableCard.Location = new Point(48, 160);
             tableCard.Name = "tableCard";
-            tableCard.Size = new Size(1117, 687);
+            tableCard.Padding = new Padding(20, 75, 24, 22);
+            tableCard.Size = new Size(1117, 775);
             tableCard.TabIndex = 3;
-            // 
-            // button5
-            // 
-            button5.BackColor = Color.FromArgb(65, 103, 39);
-            button5.Cursor = Cursors.Hand;
-            button5.FlatAppearance.BorderSize = 0;
-            button5.FlatStyle = FlatStyle.Flat;
-            button5.Font = new Font("Segoe UI", 11.5F);
-            button5.ForeColor = Color.White;
-            button5.Location = new Point(20, 445);
-            button5.Name = "button5";
-            button5.Padding = new Padding(14, 0, 0, 0);
-            button5.RightToLeft = RightToLeft.No;
-            button5.Size = new Size(276, 44);
-            button5.TabIndex = 22;
-            button5.Text = "🏢 Ajout entrepot";
-            button5.TextAlign = ContentAlignment.MiddleLeft;
-            button5.UseVisualStyleBackColor = false;
-            button5.Click += button5_Click;
             // 
             // logs
             // 
             AutoScaleMode = AutoScaleMode.None;
             BackColor = Color.White;
-            ClientSize = new Size(1535, 918);
+            ClientSize = new Size(1535, 1006);
             Controls.Add(mainPanel);
             Controls.Add(yellowLine);
             Controls.Add(sidebar);
@@ -491,6 +507,7 @@
             Name = "logs";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Historique des connexions - Eure-et-Loir Fromage";
+            WindowState = FormWindowState.Maximized;
             ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
             sidebar.ResumeLayout(false);
             mainPanel.ResumeLayout(false);
@@ -500,9 +517,7 @@
 
         #endregion
 
-        private Button button2;
-        private Button navCommandes;
-        private Button ajoutproducteur;
-        private Button button5;
+        private Button button3;
+        private Button button1;
     }
 }

@@ -72,6 +72,7 @@ namespace Fromagerie
             livrerlescommandes = new Button();
             NomLivreur = new ComboBox();
             sidebar = new Panel();
+            button10 = new Button();
             ajouterentrepot = new Button();
             ajoutproducteur = new Button();
             button2 = new Button();
@@ -100,11 +101,13 @@ namespace Fromagerie
             actionSubtitle = new Label();
             selectOrderLabel = new Label();
             selectLivreurLabel = new Label();
+            pictureBox1 = new PictureBox();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             sidebar.SuspendLayout();
             mainPanel.SuspendLayout();
             tableCard.SuspendLayout();
             actionCard.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
             // dataGridView1
@@ -140,7 +143,7 @@ namespace Fromagerie
             dataGridView1.Name = "dataGridView1";
             dataGridView1.RowHeadersWidth = 51;
             dataGridView1.RowTemplate.Height = 36;
-            dataGridView1.Size = new Size(874, 386);
+            dataGridView1.Size = new Size(874, 325);
             dataGridView1.TabIndex = 2;
             dataGridView1.CellContentClick += dataGridView1_CellContentClick;
             // 
@@ -208,6 +211,7 @@ namespace Fromagerie
             // 
             sidebar.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             sidebar.BackColor = Color.FromArgb(65, 103, 39);
+            sidebar.Controls.Add(button10);
             sidebar.Controls.Add(ajouterentrepot);
             sidebar.Controls.Add(ajoutproducteur);
             sidebar.Controls.Add(button2);
@@ -231,6 +235,25 @@ namespace Fromagerie
             sidebar.TabIndex = 0;
             sidebar.Paint += sidebar_Paint;
             // 
+            // button10
+            // 
+            button10.BackColor = Color.FromArgb(65, 103, 39);
+            button10.Cursor = Cursors.Hand;
+            button10.FlatAppearance.BorderSize = 0;
+            button10.FlatStyle = FlatStyle.Flat;
+            button10.Font = new Font("Segoe UI", 11.5F);
+            button10.ForeColor = Color.White;
+            button10.Location = new Point(20, 338);
+            button10.Name = "button10";
+            button10.Padding = new Padding(14, 0, 0, 0);
+            button10.RightToLeft = RightToLeft.No;
+            button10.Size = new Size(276, 44);
+            button10.TabIndex = 30;
+            button10.Text = "🧀 Ajouter Fromage";
+            button10.TextAlign = ContentAlignment.MiddleLeft;
+            button10.UseVisualStyleBackColor = false;
+            button10.Click += button10_Click;
+            // 
             // ajouterentrepot
             // 
             ajouterentrepot.BackColor = Color.FromArgb(65, 103, 39);
@@ -239,7 +262,7 @@ namespace Fromagerie
             ajouterentrepot.FlatStyle = FlatStyle.Flat;
             ajouterentrepot.Font = new Font("Segoe UI", 11.5F);
             ajouterentrepot.ForeColor = Color.White;
-            ajouterentrepot.Location = new Point(20, 369);
+            ajouterentrepot.Location = new Point(20, 420);
             ajouterentrepot.Name = "ajouterentrepot";
             ajouterentrepot.Padding = new Padding(14, 0, 0, 0);
             ajouterentrepot.RightToLeft = RightToLeft.No;
@@ -258,7 +281,7 @@ namespace Fromagerie
             ajoutproducteur.FlatStyle = FlatStyle.Flat;
             ajoutproducteur.Font = new Font("Segoe UI", 11.5F);
             ajoutproducteur.ForeColor = Color.White;
-            ajoutproducteur.Location = new Point(22, 329);
+            ajoutproducteur.Location = new Point(23, 376);
             ajoutproducteur.Name = "ajoutproducteur";
             ajoutproducteur.Padding = new Padding(14, 0, 0, 0);
             ajoutproducteur.RightToLeft = RightToLeft.No;
@@ -277,7 +300,7 @@ namespace Fromagerie
             button2.FlatStyle = FlatStyle.Flat;
             button2.Font = new Font("Segoe UI", 11.5F);
             button2.ForeColor = Color.White;
-            button2.Location = new Point(20, 471);
+            button2.Location = new Point(20, 511);
             button2.Name = "button2";
             button2.Padding = new Padding(14, 0, 0, 0);
             button2.Size = new Size(278, 44);
@@ -409,7 +432,7 @@ namespace Fromagerie
             commandesLabel.BackColor = Color.Transparent;
             commandesLabel.Font = new Font("Segoe UI", 8.5F, FontStyle.Bold);
             commandesLabel.ForeColor = Color.FromArgb(182, 206, 162);
-            commandesLabel.Location = new Point(20, 438);
+            commandesLabel.Location = new Point(20, 477);
             commandesLabel.Name = "commandesLabel";
             commandesLabel.Size = new Size(260, 20);
             commandesLabel.TabIndex = 10;
@@ -423,10 +446,10 @@ namespace Fromagerie
             actifPrepareesBtn.FlatStyle = FlatStyle.Flat;
             actifPrepareesBtn.Font = new Font("Segoe UI", 11.5F, FontStyle.Bold);
             actifPrepareesBtn.ForeColor = Color.FromArgb(49, 83, 29);
-            actifPrepareesBtn.Location = new Point(20, 531);
+            actifPrepareesBtn.Location = new Point(20, 561);
             actifPrepareesBtn.Name = "actifPrepareesBtn";
             actifPrepareesBtn.Padding = new Padding(14, 0, 0, 0);
-            actifPrepareesBtn.Size = new Size(290, 46);
+            actifPrepareesBtn.Size = new Size(276, 46);
             actifPrepareesBtn.TabIndex = 11;
             actifPrepareesBtn.Text = "📦  Commandes préparées";
             actifPrepareesBtn.TextAlign = ContentAlignment.MiddleLeft;
@@ -441,7 +464,7 @@ namespace Fromagerie
             navLivraison.FlatStyle = FlatStyle.Flat;
             navLivraison.Font = new Font("Segoe UI", 11.5F);
             navLivraison.ForeColor = Color.White;
-            navLivraison.Location = new Point(20, 583);
+            navLivraison.Location = new Point(20, 613);
             navLivraison.Name = "navLivraison";
             navLivraison.Padding = new Padding(14, 0, 0, 0);
             navLivraison.Size = new Size(276, 44);
@@ -459,7 +482,7 @@ namespace Fromagerie
             navLivrees.FlatStyle = FlatStyle.Flat;
             navLivrees.Font = new Font("Segoe UI", 11.5F);
             navLivrees.ForeColor = Color.White;
-            navLivrees.Location = new Point(20, 633);
+            navLivrees.Location = new Point(20, 663);
             navLivrees.Name = "navLivrees";
             navLivrees.Padding = new Padding(14, 0, 0, 0);
             navLivrees.Size = new Size(276, 44);
@@ -482,6 +505,8 @@ namespace Fromagerie
             // 
             mainPanel.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             mainPanel.BackColor = Color.FromArgb(250, 251, 249);
+            mainPanel.BackgroundImage = Properties.Resources.fromage;
+            mainPanel.Controls.Add(pictureBox1);
             mainPanel.Controls.Add(pageTitle);
             mainPanel.Controls.Add(pageSubtitle);
             mainPanel.Controls.Add(roleBadgeLabel);
@@ -497,7 +522,7 @@ namespace Fromagerie
             // 
             pageTitle.BackColor = Color.Transparent;
             pageTitle.Font = new Font("Segoe UI", 24F, FontStyle.Bold);
-            pageTitle.ForeColor = Color.FromArgb(24, 28, 22);
+            pageTitle.ForeColor = Color.White;
             pageTitle.Location = new Point(44, 13);
             pageTitle.Name = "pageTitle";
             pageTitle.Size = new Size(620, 63);
@@ -508,7 +533,7 @@ namespace Fromagerie
             // 
             pageSubtitle.BackColor = Color.Transparent;
             pageSubtitle.Font = new Font("Segoe UI", 11F);
-            pageSubtitle.ForeColor = Color.FromArgb(100, 110, 98);
+            pageSubtitle.ForeColor = Color.White;
             pageSubtitle.Location = new Point(44, 78);
             pageSubtitle.Name = "pageSubtitle";
             pageSubtitle.Size = new Size(640, 24);
@@ -536,9 +561,9 @@ namespace Fromagerie
             tableCard.BorderStyle = BorderStyle.FixedSingle;
             tableCard.Controls.Add(cardTitle);
             tableCard.Controls.Add(dataGridView1);
-            tableCard.Location = new Point(44, 124);
+            tableCard.Location = new Point(44, 185);
             tableCard.Name = "tableCard";
-            tableCard.Size = new Size(922, 488);
+            tableCard.Size = new Size(922, 427);
             tableCard.TabIndex = 3;
             // 
             // cardTitle
@@ -613,6 +638,17 @@ namespace Fromagerie
             selectLivreurLabel.TabIndex = 4;
             selectLivreurLabel.Text = "Livreur";
             // 
+            // pictureBox1
+            // 
+            pictureBox1.BackColor = Color.White;
+            pictureBox1.Image = Properties.Resources.brandlogo;
+            pictureBox1.Location = new Point(568, 3);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(155, 161);
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox1.TabIndex = 5;
+            pictureBox1.TabStop = false;
+            // 
             // VueCommande
             // 
             AutoScaleDimensions = new SizeF(7F, 17F);
@@ -633,6 +669,7 @@ namespace Fromagerie
             mainPanel.ResumeLayout(false);
             tableCard.ResumeLayout(false);
             actionCard.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
         }
 
@@ -641,5 +678,7 @@ namespace Fromagerie
         private Button button2;
         private Button ajoutproducteur;
         private Button ajouterentrepot;
+        private Button button10;
+        private PictureBox pictureBox1;
     }
 }

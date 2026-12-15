@@ -191,8 +191,22 @@ namespace Fromagerie
 
         private void button5_Click(object sender, EventArgs e)
         {
-            AjoutEntrepot paeg = new AjoutEntrepot();
-            pageSubtitle.Show();
+            AjoutEntrepot page = new AjoutEntrepot();
+            page.Show();
+            this.Hide();
+        }
+
+        private void button1_Click_1(object sender, EventArgs e)
+        {
+            Form1 page = new Form1();
+            page.Show();
+            this.Hide();
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            AjoutFromage page = new AjoutFromage();
+            page.Show();
             this.Hide();
         }
     }

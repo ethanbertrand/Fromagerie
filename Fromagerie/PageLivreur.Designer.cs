@@ -35,6 +35,8 @@ namespace Fromagerie
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(PageLivreur));
             mainPanel = new Panel();
+            button3 = new Button();
+            brandLogo = new PictureBox();
             headerCard = new Panel();
             label1 = new Label();
             pageSubtitle = new Label();
@@ -49,19 +51,19 @@ namespace Fromagerie
             livTitle = new Label();
             livDesc = new Label();
             button2 = new Button();
-            brandLogo = new PictureBox();
-            button3 = new Button();
             mainPanel.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)brandLogo).BeginInit();
             headerCard.SuspendLayout();
             cardPreparees.SuspendLayout();
             cardLivraison.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)brandLogo).BeginInit();
+            mainPanel.Resize += mainPanel_Resize;
             SuspendLayout();
             // 
             // mainPanel
             // 
             mainPanel.BackColor = Color.FromArgb(250, 251, 249);
             mainPanel.BackgroundImage = (Image)resources.GetObject("mainPanel.BackgroundImage");
+            mainPanel.BackgroundImageLayout = ImageLayout.Stretch;
             mainPanel.Controls.Add(button3);
             mainPanel.Controls.Add(brandLogo);
             mainPanel.Controls.Add(headerCard);
@@ -72,6 +74,34 @@ namespace Fromagerie
             mainPanel.Name = "mainPanel";
             mainPanel.Size = new Size(1337, 809);
             mainPanel.TabIndex = 0;
+            mainPanel.Paint += mainPanel_Paint;
+            // 
+            // button3
+            // 
+            button3.BackColor = Color.FromArgb(65, 103, 39);
+            button3.Cursor = Cursors.Hand;
+            button3.FlatAppearance.BorderColor = Color.FromArgb(166, 192, 143);
+            button3.FlatStyle = FlatStyle.Flat;
+            button3.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
+            button3.ForeColor = Color.White;
+            button3.Location = new Point(38, 711);
+            button3.Name = "button3";
+            button3.Size = new Size(190, 48);
+            button3.TabIndex = 5;
+            button3.Text = "←  Déconnexion";
+            button3.UseVisualStyleBackColor = false;
+            button3.Click += button3_Click;
+            // 
+            // brandLogo
+            // 
+            brandLogo.BackColor = Color.Transparent;
+            brandLogo.Image = Properties.Resources.brandlogo;
+            brandLogo.Location = new Point(168, 262);
+            brandLogo.Name = "brandLogo";
+            brandLogo.Size = new Size(380, 369);
+            brandLogo.SizeMode = PictureBoxSizeMode.Zoom;
+            brandLogo.TabIndex = 4;
+            brandLogo.TabStop = false;
             // 
             // headerCard
             // 
@@ -236,33 +266,6 @@ namespace Fromagerie
             button2.UseVisualStyleBackColor = false;
             button2.Click += button2_Click;
             // 
-            // brandLogo
-            // 
-            brandLogo.BackColor = Color.Transparent;
-            brandLogo.Image = Properties.Resources.brandlogo;
-            brandLogo.Location = new Point(168, 262);
-            brandLogo.Name = "brandLogo";
-            brandLogo.Size = new Size(380, 369);
-            brandLogo.SizeMode = PictureBoxSizeMode.Zoom;
-            brandLogo.TabIndex = 4;
-            brandLogo.TabStop = false;
-            // 
-            // button3
-            // 
-            button3.BackColor = Color.FromArgb(65, 103, 39);
-            button3.Cursor = Cursors.Hand;
-            button3.FlatAppearance.BorderColor = Color.FromArgb(166, 192, 143);
-            button3.FlatStyle = FlatStyle.Flat;
-            button3.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
-            button3.ForeColor = Color.White;
-            button3.Location = new Point(38, 711);
-            button3.Name = "button3";
-            button3.Size = new Size(190, 48);
-            button3.TabIndex = 5;
-            button3.Text = "←  Déconnexion";
-            button3.UseVisualStyleBackColor = false;
-            button3.Click += button3_Click;
-            // 
             // PageLivreur
             // 
             AutoScaleMode = AutoScaleMode.None;
@@ -276,10 +279,10 @@ namespace Fromagerie
             Text = "Page livreur";
             Load += PageLivreur_Load;
             mainPanel.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)brandLogo).EndInit();
             headerCard.ResumeLayout(false);
             cardPreparees.ResumeLayout(false);
             cardLivraison.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)brandLogo).EndInit();
             ResumeLayout(false);
         }
 

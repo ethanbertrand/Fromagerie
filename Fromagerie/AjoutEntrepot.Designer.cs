@@ -1,4 +1,9 @@
 ﻿
+
+using System;
+using System.Drawing;
+using System.Windows.Forms;
+
 namespace Fromagerie
 {
     partial class AjoutEntrepot
@@ -39,13 +44,25 @@ namespace Fromagerie
         private Label cardTitle;
         private Label cardSubtitle;
         private Label labelLogo;
+
         private Button button1;
+        private Button button10;
+        private Button navInscription;
+        private Button actifAnimalBtn;
+        private Button navLogs;
+        private Button button2;
+        private Button ajoutproducteur;
+        private Button button3;
+        private Button navCommandes;
+        private Button navLivraison;
+        private Button navLivrees;
 
         #region Windows Form Designer generated code
 
         private void InitializeComponent()
         {
             sidebar = new Panel();
+            button10 = new Button();
             navLivrees = new Button();
             navLivraison = new Button();
             navCommandes = new Button();
@@ -87,6 +104,7 @@ namespace Fromagerie
             // sidebar
             // 
             sidebar.BackColor = Color.FromArgb(65, 103, 39);
+            sidebar.Controls.Add(button10);
             sidebar.Controls.Add(navLivrees);
             sidebar.Controls.Add(navLivraison);
             sidebar.Controls.Add(navCommandes);
@@ -109,6 +127,24 @@ namespace Fromagerie
             sidebar.Name = "sidebar";
             sidebar.Size = new Size(316, 1063);
             sidebar.TabIndex = 2;
+            // 
+            // button10
+            // 
+            button10.BackColor = Color.FromArgb(65, 103, 39);
+            button10.Cursor = Cursors.Hand;
+            button10.FlatAppearance.BorderSize = 0;
+            button10.FlatStyle = FlatStyle.Flat;
+            button10.Font = new Font("Segoe UI", 11.5F);
+            button10.ForeColor = Color.White;
+            button10.Location = new Point(20, 357);
+            button10.Name = "button10";
+            button10.Padding = new Padding(14, 0, 0, 0);
+            button10.Size = new Size(276, 44);
+            button10.TabIndex = 30;
+            button10.Text = "🧀 Ajouter Fromage";
+            button10.TextAlign = ContentAlignment.MiddleLeft;
+            button10.UseVisualStyleBackColor = false;
+            button10.Click += button10_Click_1;
             // 
             // navLivrees
             // 
@@ -193,7 +229,6 @@ namespace Fromagerie
             button2.Location = new Point(22, 257);
             button2.Name = "button2";
             button2.Padding = new Padding(14, 0, 0, 0);
-            button2.RightToLeft = RightToLeft.No;
             button2.Size = new Size(276, 44);
             button2.TabIndex = 22;
             button2.Text = "🐄  Ajouter Animal";
@@ -209,10 +244,9 @@ namespace Fromagerie
             ajoutproducteur.FlatStyle = FlatStyle.Flat;
             ajoutproducteur.Font = new Font("Segoe UI", 11.5F);
             ajoutproducteur.ForeColor = Color.White;
-            ajoutproducteur.Location = new Point(20, 357);
+            ajoutproducteur.Location = new Point(20, 407);
             ajoutproducteur.Name = "ajoutproducteur";
             ajoutproducteur.Padding = new Padding(14, 0, 0, 0);
-            ajoutproducteur.RightToLeft = RightToLeft.No;
             ajoutproducteur.Size = new Size(276, 44);
             ajoutproducteur.TabIndex = 21;
             ajoutproducteur.Text = "℗ Ajouter Producteur";
@@ -246,7 +280,7 @@ namespace Fromagerie
             actifAnimalBtn.FlatStyle = FlatStyle.Flat;
             actifAnimalBtn.Font = new Font("Segoe UI", 11.5F, FontStyle.Bold);
             actifAnimalBtn.ForeColor = Color.FromArgb(49, 83, 29);
-            actifAnimalBtn.Location = new Point(20, 427);
+            actifAnimalBtn.Location = new Point(20, 469);
             actifAnimalBtn.Name = "actifAnimalBtn";
             actifAnimalBtn.Padding = new Padding(14, 0, 0, 0);
             actifAnimalBtn.Size = new Size(276, 46);
@@ -388,14 +422,16 @@ namespace Fromagerie
             // 
             // labelLogo
             // 
-            labelLogo.BackColor = Color.FromArgb(232, 241, 211);
+            labelLogo.BackColor = Color.Transparent;
+            labelLogo.BackgroundImageLayout = ImageLayout.Zoom;
             labelLogo.Font = new Font("Segoe UI Emoji", 30F);
             labelLogo.Image = Properties.Resources.brandlogo;
-            labelLogo.Location = new Point(494, 43);
+            labelLogo.Location = new Point(498, 43);
             labelLogo.Name = "labelLogo";
-            labelLogo.Size = new Size(368, 356);
+            labelLogo.Size = new Size(379, 358);
             labelLogo.TabIndex = 0;
             labelLogo.TextAlign = ContentAlignment.TopCenter;
+            labelLogo.Click += labelLogo_Click;
             // 
             // adminLabel
             // 
@@ -427,9 +463,9 @@ namespace Fromagerie
             entrepotCard.Controls.Add(label4);
             entrepotCard.Controls.Add(villeentrepot);
             entrepotCard.Controls.Add(EnregistrerB);
-            entrepotCard.Location = new Point(256, 427);
+            entrepotCard.Location = new Point(257, 469);
             entrepotCard.Name = "entrepotCard";
-            entrepotCard.Size = new Size(850, 420);
+            entrepotCard.Size = new Size(850, 500);
             entrepotCard.TabIndex = 2;
             // 
             // cardTitle
@@ -570,7 +606,10 @@ namespace Fromagerie
             Name = "AjoutEntrepot";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Ajout entrepôt";
+            WindowState = FormWindowState.Maximized;
             Load += AjoutEntrepot_Load;
+            Shown += AjoutEntrepot_Shown;
+            Resize += AjoutEntrepot_Resize;
             sidebar.ResumeLayout(false);
             imagefond.ResumeLayout(false);
             entrepotCard.ResumeLayout(false);
@@ -578,31 +617,253 @@ namespace Fromagerie
             ResumeLayout(false);
         }
 
-        private void StyleMenuButton(Button btn, int y, int width = 276)
-        {
-            btn.BackColor = Color.FromArgb(65, 103, 39);
-            btn.Cursor = Cursors.Hand;
-            btn.FlatAppearance.BorderSize = 0;
-            btn.FlatStyle = FlatStyle.Flat;
-            btn.Font = new Font("Segoe UI", 11.5F);
-            btn.ForeColor = Color.White;
-            btn.Location = new Point(20, y);
-            btn.Padding = new Padding(14, 0, 0, 0);
-            btn.Size = new Size(width, 44);
-            btn.TextAlign = ContentAlignment.MiddleLeft;
-            btn.UseVisualStyleBackColor = false;
-        }
-
         #endregion
 
-        private Button navInscription;
-        private Button actifAnimalBtn;
-        private Button navLogs;
-        private Button button2;
-        private Button ajoutproducteur;
-        private Button button3;
-        private Button navCommandes;
-        private Button navLivraison;
-        private Button navLivrees;
+        // ADAPTATION AUTOMATIQUE DE L'INTERFACE
+        private void AdapterInterface()
+        {
+            if (imagefond == null || sidebar == null ||
+                entrepotCard == null || labelLogo == null)
+                return;
+
+            int largeur = imagefond.ClientSize.Width;
+            int hauteur = imagefond.ClientSize.Height;
+
+            if (largeur <= 0 || hauteur <= 0)
+                return;
+
+            // BARRE LATERALE
+            int largeurSidebar = Math.Max(
+                210,
+                Math.Min(316, (int)(ClientSize.Width * 0.19))
+            );
+
+            sidebar.Width = largeurSidebar;
+            yellowLine.Width = 6;
+
+            int largeurBouton = largeurSidebar - 40;
+
+            Button[] boutons =
+            {
+                navInscription,
+                button2,
+                navLogs,
+                button10,
+                ajoutproducteur,
+                actifAnimalBtn,
+                button3,
+                navCommandes,
+                navLivraison,
+                navLivrees
+            };
+
+            foreach (Button bouton in boutons)
+            {
+                bouton.Width = largeurBouton;
+                bouton.Left = 20;
+            }
+
+            button1.Width = largeurBouton;
+            button1.Left = 20;
+            button1.Top = sidebar.ClientSize.Height - button1.Height - 20;
+
+            logoTitle.Left = 104;
+            logoSubtitle.Left = 104;
+            separator.Width = largeurSidebar - 40;
+
+            comptesLabel.Width = largeurSidebar - 40;
+            gestionLabel.Width = largeurSidebar - 40;
+            commandesLabel.Width = largeurSidebar - 40;
+
+            // POSITIONS VERTICALES DE LA BARRE LATERALE
+            float facteurHauteur = Math.Min(
+                1f,
+                (float)sidebar.ClientSize.Height / 1063f
+            );
+
+            navInscription.Top = (int)(168 * facteurHauteur);
+            button2.Top = (int)(257 * facteurHauteur);
+            navLogs.Top = (int)(307 * facteurHauteur);
+            button10.Top = (int)(357 * facteurHauteur);
+            ajoutproducteur.Top = (int)(407 * facteurHauteur);
+            actifAnimalBtn.Top = (int)(469 * facteurHauteur);
+
+            button3.Top = (int)(621 * facteurHauteur);
+            navCommandes.Top = (int)(671 * facteurHauteur);
+            navLivraison.Top = (int)(721 * facteurHauteur);
+            navLivrees.Top = (int)(773 * facteurHauteur);
+
+            // ZONE PRINCIPALE
+            largeur = imagefond.ClientSize.Width;
+            hauteur = imagefond.ClientSize.Height;
+
+            if (largeur <= 0 || hauteur <= 0)
+                return;
+
+            // DIMENSIONS DE LA CARTE
+            int carteLargeur = Math.Min(850, largeur - 40);
+            carteLargeur = Math.Max(360, carteLargeur);
+
+            bool deuxColonnes = carteLargeur >= 650;
+            int carteHauteur = deuxColonnes ? 420 : 470;
+
+            // LOGO
+            int margeHaut = 20;
+            int espaceLogoCarte = 45;
+            int margeBas = 25;
+
+            int logoMaxLargeur = Math.Min(
+                450,
+                (int)(largeur * 0.40)
+            );
+
+            int logoMaxHauteur = Math.Min(
+                300,
+                (int)(hauteur * 0.35)
+            );
+
+            int imageLargeur = Properties.Resources.brandlogo.Width;
+            int imageHauteur = Properties.Resources.brandlogo.Height;
+
+            float ratio = (float)imageLargeur / imageHauteur;
+
+            int logoLargeur = logoMaxLargeur;
+            int logoHauteur = (int)(logoLargeur / ratio);
+
+            if (logoHauteur > logoMaxHauteur)
+            {
+                logoHauteur = logoMaxHauteur;
+                logoLargeur = (int)(logoHauteur * ratio);
+            }
+
+            // HAUTEUR DISPONIBLE POUR LE LOGO
+            int hauteurDisponibleLogo =
+                hauteur - margeHaut - espaceLogoCarte
+                - carteHauteur - margeBas;
+
+            if (hauteurDisponibleLogo < 50)
+                hauteurDisponibleLogo = 50;
+
+            if (logoHauteur > hauteurDisponibleLogo)
+            {
+                logoHauteur = hauteurDisponibleLogo;
+                logoLargeur = (int)(logoHauteur * ratio);
+            }
+
+            labelLogo.Size = new Size(
+                logoLargeur,
+                logoHauteur
+            );
+
+            labelLogo.Location = new Point(
+                (largeur - logoLargeur) / 2,
+                margeHaut
+            );
+
+            // ADMINISTRATEUR
+            adminLabel.Location = new Point(
+                largeur - adminLabel.Width - 20,
+                20
+            );
+
+            // CARTE
+            entrepotCard.Size = new Size(
+                carteLargeur,
+                carteHauteur
+            );
+
+            entrepotCard.Location = new Point(
+                (largeur - carteLargeur) / 2,
+                labelLogo.Bottom + espaceLogoCarte
+            );
+
+            // CHAMPS
+            int marge = 32;
+            int largeurChamp = carteLargeur - marge * 2;
+
+            if (deuxColonnes)
+            {
+                int espace = 35;
+                int largeurColonne =
+                    (largeurChamp - espace) / 2;
+
+                int colonne2 = marge + largeurColonne + espace;
+
+                // COLONNE GAUCHE
+                label1.Location = new Point(marge, 105);
+                label1.Width = largeurColonne;
+
+                NomTB.Location = new Point(marge, 132);
+                NomTB.Size = new Size(largeurColonne, 32);
+
+                label3.Location = new Point(marge, 195);
+                label3.Width = largeurColonne;
+
+                adresseentrepot.Location = new Point(marge, 222);
+                adresseentrepot.Size = new Size(largeurColonne, 32);
+
+                // COLONNE DROITE
+                label2.Location = new Point(colonne2, 105);
+                label2.Width = largeurColonne;
+
+                NbZoneTB.Location = new Point(colonne2, 132);
+                NbZoneTB.Size = new Size(largeurColonne, 32);
+
+                label4.Location = new Point(colonne2, 195);
+                label4.Width = largeurColonne;
+
+                villeentrepot.Location = new Point(colonne2, 222);
+                villeentrepot.Size = new Size(largeurColonne, 32);
+
+                // BOUTON ENREGISTRER
+                EnregistrerB.Location = new Point(marge, 310);
+                EnregistrerB.Size = new Size(largeurChamp, 52);
+            }
+            else
+            {
+                // UNE SEULE COLONNE
+                label1.Location = new Point(marge, 85);
+                label1.Width = largeurChamp;
+
+                NomTB.Location = new Point(marge, 112);
+                NomTB.Size = new Size(largeurChamp, 32);
+
+                label2.Location = new Point(marge, 165);
+                label2.Width = largeurChamp;
+
+                NbZoneTB.Location = new Point(marge, 192);
+                NbZoneTB.Size = new Size(largeurChamp, 32);
+
+                label3.Location = new Point(marge, 245);
+                label3.Width = largeurChamp;
+
+                adresseentrepot.Location = new Point(marge, 272);
+                adresseentrepot.Size = new Size(largeurChamp, 32);
+
+                label4.Location = new Point(marge, 325);
+                label4.Width = largeurChamp;
+
+                villeentrepot.Location = new Point(marge, 352);
+                villeentrepot.Size = new Size(largeurChamp, 32);
+
+                EnregistrerB.Location = new Point(marge, 405);
+                EnregistrerB.Size = new Size(largeurChamp, 45);
+            }
+
+            cardTitle.Width = carteLargeur - 64;
+            cardSubtitle.Width = carteLargeur - 64;
+        }
+
+        // REDIMENSIONNEMENT
+        private void AjoutEntrepot_Resize(object sender, EventArgs e)
+        {
+            AdapterInterface();
+        }
+
+        // OUVERTURE DE LA FENETRE
+        private void AjoutEntrepot_Shown(object sender, EventArgs e)
+        {
+            AdapterInterface();
+        }
     }
 }

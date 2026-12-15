@@ -43,6 +43,8 @@ namespace Fromagerie
             AjoutCommande = new Button();
             button1 = new Button();
             dataGridView1 = new DataGridView();
+            mainPanel.BackgroundImageLayout = ImageLayout.Stretch;
+            mainPanel.Resize += mainPanel_Resize;
             mainPanel.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)brandLogo).BeginInit();
             headerCard.SuspendLayout();
@@ -54,6 +56,8 @@ namespace Fromagerie
             // 
             mainPanel.BackColor = Color.FromArgb(250, 251, 249);
             mainPanel.BackgroundImage = (Image)resources.GetObject("mainPanel.BackgroundImage");
+            mainPanel.BackgroundImageLayout = ImageLayout.Stretch;
+            mainPanel.Resize += mainPanel_Resize;
             mainPanel.Controls.Add(dataGridView1);
             mainPanel.Controls.Add(brandLogo);
             mainPanel.Controls.Add(headerCard);

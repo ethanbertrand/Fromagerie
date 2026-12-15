@@ -192,7 +192,14 @@ namespace Fromagerie
 
         private void button9_Click(object sender, EventArgs e)
         {
-            Form1 page = new Form1(); 
+            Form1 page = new Form1();
+            page.Show();
+            this.Hide();
+        }
+
+        private void button10_Click(object sender, EventArgs e)
+        {
+            AjoutFromage page = new AjoutFromage();
             page.Show();
             this.Hide();
         }

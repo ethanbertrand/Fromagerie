@@ -59,27 +59,22 @@ namespace Fromagerie
             DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
             DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
             DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
-
-            System.ComponentModel.ComponentResourceManager resources =
-                new System.ComponentModel.ComponentResourceManager(typeof(Livraison_commande));
-
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Livraison_commande));
             label1 = new Label();
             dataGridView1 = new DataGridView();
             commandes_livreur = new Button();
             commande = new ComboBox();
             commande_livree = new Button();
-
             sidebar = new Panel();
+            button10 = new Button();
             unajoutdentrepot = new Button();
             ajoutproducteur = new Button();
             button2 = new Button();
             navPreparees = new Button();
-
             logo = new Label();
             logoTitle = new Label();
             logoSubtitle = new Label();
             separator = new Panel();
-
             comptesLabel = new Label();
             navInscription = new Button();
             gestionLabel = new Label();
@@ -88,70 +83,54 @@ namespace Fromagerie
             commandesLabel = new Label();
             actifLivraisonBtn = new Button();
             navLivrees = new Button();
-
             yellowLine = new Panel();
             mainPanel = new Panel();
-
             pageSubtitle = new Label();
             roleBadgeLabel = new Label();
-
             tableCard = new Panel();
             cardTitle = new Label();
-
             actionCard = new Panel();
             actionTitle = new Label();
             actionSubtitle = new Label();
             selectOrderLabel = new Label();
-
+            pictureBox1 = new PictureBox();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
-
             sidebar.SuspendLayout();
             mainPanel.SuspendLayout();
             tableCard.SuspendLayout();
             actionCard.SuspendLayout();
-
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
-
             // 
             // label1
             // 
             label1.BackColor = Color.Transparent;
             label1.Font = new Font("Segoe UI", 24F, FontStyle.Bold);
-            label1.ForeColor = Color.FromArgb(24, 28, 22);
-            label1.Location = new Point(48, 32);
+            label1.ForeColor = Color.White;
+            label1.Location = new Point(48, 69);
             label1.Name = "label1";
             label1.Size = new Size(669, 44);
             label1.TabIndex = 0;
             label1.Text = "Commandes en cours de livraison";
-
             // 
             // dataGridView1
             // 
             dataGridViewCellStyle1.BackColor = Color.FromArgb(248, 250, 246);
-
             dataGridView1.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
-
-            dataGridView1.Anchor =
-                AnchorStyles.Top | AnchorStyles.Bottom |
-                AnchorStyles.Left | AnchorStyles.Right;
-
+            dataGridView1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             dataGridView1.BackgroundColor = Color.White;
             dataGridView1.BorderStyle = BorderStyle.None;
             dataGridView1.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
             dataGridView1.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
-
             dataGridViewCellStyle2.BackColor = Color.FromArgb(65, 103, 39);
             dataGridViewCellStyle2.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
             dataGridViewCellStyle2.ForeColor = Color.White;
             dataGridViewCellStyle2.Padding = new Padding(10, 0, 10, 0);
             dataGridViewCellStyle2.SelectionBackColor = Color.FromArgb(65, 103, 39);
             dataGridViewCellStyle2.SelectionForeColor = Color.White;
-
             dataGridView1.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
             dataGridView1.ColumnHeadersHeight = 42;
-            dataGridView1.ColumnHeadersHeightSizeMode =
-                DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
-
+            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
             dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle3.BackColor = Color.White;
             dataGridViewCellStyle3.Font = new Font("Segoe UI", 10F);
@@ -160,19 +139,16 @@ namespace Fromagerie
             dataGridViewCellStyle3.SelectionBackColor = Color.FromArgb(232, 241, 211);
             dataGridViewCellStyle3.SelectionForeColor = Color.FromArgb(49, 83, 29);
             dataGridViewCellStyle3.WrapMode = DataGridViewTriState.False;
-
             dataGridView1.DefaultCellStyle = dataGridViewCellStyle3;
             dataGridView1.EnableHeadersVisualStyles = false;
             dataGridView1.GridColor = Color.FromArgb(234, 238, 231);
-
             dataGridView1.Location = new Point(24, 63);
             dataGridView1.Name = "dataGridView1";
             dataGridView1.RowHeadersWidth = 51;
             dataGridView1.RowTemplate.Height = 36;
-            dataGridView1.Size = new Size(1134, 472);
+            dataGridView1.Size = new Size(1134, 413);
             dataGridView1.TabIndex = 2;
             dataGridView1.CellContentClick += dataGridView1_CellContentClick;
-
             // 
             // commandes_livreur
             // 
@@ -190,7 +166,6 @@ namespace Fromagerie
             commandes_livreur.Text = "←  Déconnexion";
             commandes_livreur.UseVisualStyleBackColor = false;
             commandes_livreur.Click += button1_Click;
-
             // 
             // commande
             // 
@@ -205,7 +180,6 @@ namespace Fromagerie
             commande.Size = new Size(220, 28);
             commande.TabIndex = 4;
             commande.SelectedIndexChanged += comboBox1_SelectedIndexChanged;
-
             // 
             // commande_livree
             // 
@@ -222,13 +196,12 @@ namespace Fromagerie
             commande_livree.Text = "✔  Commande Livrée";
             commande_livree.UseVisualStyleBackColor = false;
             commande_livree.Click += commande_livree_Click;
-
             // 
             // sidebar
             // 
             sidebar.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             sidebar.BackColor = Color.FromArgb(65, 103, 39);
-
+            sidebar.Controls.Add(button10);
             sidebar.Controls.Add(unajoutdentrepot);
             sidebar.Controls.Add(ajoutproducteur);
             sidebar.Controls.Add(button2);
@@ -246,13 +219,30 @@ namespace Fromagerie
             sidebar.Controls.Add(actifLivraisonBtn);
             sidebar.Controls.Add(navLivrees);
             sidebar.Controls.Add(commandes_livreur);
-
             sidebar.Location = new Point(0, 0);
             sidebar.Name = "sidebar";
             sidebar.Size = new Size(316, 977);
             sidebar.TabIndex = 0;
             sidebar.Paint += sidebar_Paint;
-
+            // 
+            // button10
+            // 
+            button10.BackColor = Color.FromArgb(65, 103, 39);
+            button10.Cursor = Cursors.Hand;
+            button10.FlatAppearance.BorderSize = 0;
+            button10.FlatStyle = FlatStyle.Flat;
+            button10.Font = new Font("Segoe UI", 11.5F);
+            button10.ForeColor = Color.White;
+            button10.Location = new Point(20, 376);
+            button10.Name = "button10";
+            button10.Padding = new Padding(14, 0, 0, 0);
+            button10.RightToLeft = RightToLeft.No;
+            button10.Size = new Size(276, 44);
+            button10.TabIndex = 30;
+            button10.Text = "🧀 Ajouter Fromage";
+            button10.TextAlign = ContentAlignment.MiddleLeft;
+            button10.UseVisualStyleBackColor = false;
+            button10.Click += button10_Click;
             // 
             // unajoutdentrepot
             // 
@@ -262,7 +252,7 @@ namespace Fromagerie
             unajoutdentrepot.FlatStyle = FlatStyle.Flat;
             unajoutdentrepot.Font = new Font("Segoe UI", 11.5F);
             unajoutdentrepot.ForeColor = Color.White;
-            unajoutdentrepot.Location = new Point(20, 426);
+            unajoutdentrepot.Location = new Point(20, 470);
             unajoutdentrepot.Name = "unajoutdentrepot";
             unajoutdentrepot.Padding = new Padding(14, 0, 0, 0);
             unajoutdentrepot.RightToLeft = RightToLeft.No;
@@ -272,7 +262,6 @@ namespace Fromagerie
             unajoutdentrepot.TextAlign = ContentAlignment.MiddleLeft;
             unajoutdentrepot.UseVisualStyleBackColor = false;
             unajoutdentrepot.Click += unajoutdentrepot_Click;
-
             // 
             // ajoutproducteur
             // 
@@ -282,7 +271,7 @@ namespace Fromagerie
             ajoutproducteur.FlatStyle = FlatStyle.Flat;
             ajoutproducteur.Font = new Font("Segoe UI", 11.5F);
             ajoutproducteur.ForeColor = Color.White;
-            ajoutproducteur.Location = new Point(20, 376);
+            ajoutproducteur.Location = new Point(20, 420);
             ajoutproducteur.Name = "ajoutproducteur";
             ajoutproducteur.Padding = new Padding(14, 0, 0, 0);
             ajoutproducteur.RightToLeft = RightToLeft.No;
@@ -292,7 +281,6 @@ namespace Fromagerie
             ajoutproducteur.TextAlign = ContentAlignment.MiddleLeft;
             ajoutproducteur.UseVisualStyleBackColor = false;
             ajoutproducteur.Click += ajoutproducteur_Click;
-
             // 
             // button2
             // 
@@ -302,7 +290,7 @@ namespace Fromagerie
             button2.FlatStyle = FlatStyle.Flat;
             button2.Font = new Font("Segoe UI", 11.5F);
             button2.ForeColor = Color.White;
-            button2.Location = new Point(20, 519);
+            button2.Location = new Point(20, 560);
             button2.Name = "button2";
             button2.Padding = new Padding(14, 0, 0, 0);
             button2.Size = new Size(276, 44);
@@ -311,7 +299,6 @@ namespace Fromagerie
             button2.TextAlign = ContentAlignment.MiddleLeft;
             button2.UseVisualStyleBackColor = false;
             button2.Click += button2_Click;
-
             // 
             // navPreparees
             // 
@@ -321,7 +308,7 @@ namespace Fromagerie
             navPreparees.FlatStyle = FlatStyle.Flat;
             navPreparees.Font = new Font("Segoe UI", 11.5F);
             navPreparees.ForeColor = Color.White;
-            navPreparees.Location = new Point(20, 569);
+            navPreparees.Location = new Point(20, 610);
             navPreparees.Name = "navPreparees";
             navPreparees.Padding = new Padding(14, 0, 0, 0);
             navPreparees.Size = new Size(276, 44);
@@ -330,7 +317,6 @@ namespace Fromagerie
             navPreparees.TextAlign = ContentAlignment.MiddleLeft;
             navPreparees.UseVisualStyleBackColor = false;
             navPreparees.Click += navPreparees_Click;
-
             // 
             // logo
             // 
@@ -342,7 +328,6 @@ namespace Fromagerie
             logo.TabIndex = 0;
             logo.Text = "🧀";
             logo.TextAlign = ContentAlignment.MiddleCenter;
-
             // 
             // logoTitle
             // 
@@ -354,7 +339,6 @@ namespace Fromagerie
             logoTitle.Size = new Size(195, 67);
             logoTitle.TabIndex = 1;
             logoTitle.Text = "Eure-et-Loir\nFromage";
-
             // 
             // logoSubtitle
             // 
@@ -366,7 +350,6 @@ namespace Fromagerie
             logoSubtitle.Size = new Size(195, 22);
             logoSubtitle.TabIndex = 2;
             logoSubtitle.Text = "Suivi des livraisons";
-
             // 
             // separator
             // 
@@ -375,7 +358,6 @@ namespace Fromagerie
             separator.Name = "separator";
             separator.Size = new Size(276, 1);
             separator.TabIndex = 3;
-
             // 
             // comptesLabel
             // 
@@ -387,7 +369,6 @@ namespace Fromagerie
             comptesLabel.Size = new Size(260, 20);
             comptesLabel.TabIndex = 4;
             comptesLabel.Text = "COMPTES";
-
             // 
             // navInscription
             // 
@@ -406,7 +387,6 @@ namespace Fromagerie
             navInscription.TextAlign = ContentAlignment.MiddleLeft;
             navInscription.UseVisualStyleBackColor = false;
             navInscription.Click += navInscription_Click;
-
             // 
             // gestionLabel
             // 
@@ -418,7 +398,6 @@ namespace Fromagerie
             gestionLabel.Size = new Size(260, 20);
             gestionLabel.TabIndex = 6;
             gestionLabel.Text = "GESTION";
-
             // 
             // navAnimal
             // 
@@ -437,7 +416,6 @@ namespace Fromagerie
             navAnimal.TextAlign = ContentAlignment.MiddleLeft;
             navAnimal.UseVisualStyleBackColor = false;
             navAnimal.Click += navAnimal_Click;
-
             // 
             // navLogs
             // 
@@ -456,19 +434,17 @@ namespace Fromagerie
             navLogs.TextAlign = ContentAlignment.MiddleLeft;
             navLogs.UseVisualStyleBackColor = false;
             navLogs.Click += navLogs_Click;
-
             // 
             // commandesLabel
             // 
             commandesLabel.BackColor = Color.Transparent;
             commandesLabel.Font = new Font("Segoe UI", 8.5F, FontStyle.Bold);
             commandesLabel.ForeColor = Color.FromArgb(182, 206, 162);
-            commandesLabel.Location = new Point(22, 496);
+            commandesLabel.Location = new Point(22, 537);
             commandesLabel.Name = "commandesLabel";
             commandesLabel.Size = new Size(260, 20);
             commandesLabel.TabIndex = 10;
             commandesLabel.Text = "COMMANDES";
-
             // 
             // actifLivraisonBtn
             // 
@@ -478,7 +454,7 @@ namespace Fromagerie
             actifLivraisonBtn.FlatStyle = FlatStyle.Flat;
             actifLivraisonBtn.Font = new Font("Segoe UI", 11.5F, FontStyle.Bold);
             actifLivraisonBtn.ForeColor = Color.FromArgb(49, 83, 29);
-            actifLivraisonBtn.Location = new Point(20, 632);
+            actifLivraisonBtn.Location = new Point(20, 673);
             actifLivraisonBtn.Name = "actifLivraisonBtn";
             actifLivraisonBtn.Padding = new Padding(14, 0, 0, 0);
             actifLivraisonBtn.Size = new Size(276, 46);
@@ -486,7 +462,6 @@ namespace Fromagerie
             actifLivraisonBtn.Text = "🚚  En cours de livraison";
             actifLivraisonBtn.TextAlign = ContentAlignment.MiddleLeft;
             actifLivraisonBtn.UseVisualStyleBackColor = false;
-
             // 
             // navLivrees
             // 
@@ -496,7 +471,7 @@ namespace Fromagerie
             navLivrees.FlatStyle = FlatStyle.Flat;
             navLivrees.Font = new Font("Segoe UI", 11.5F);
             navLivrees.ForeColor = Color.White;
-            navLivrees.Location = new Point(20, 684);
+            navLivrees.Location = new Point(20, 725);
             navLivrees.Name = "navLivrees";
             navLivrees.Padding = new Padding(14, 0, 0, 0);
             navLivrees.Size = new Size(276, 44);
@@ -505,57 +480,44 @@ namespace Fromagerie
             navLivrees.TextAlign = ContentAlignment.MiddleLeft;
             navLivrees.UseVisualStyleBackColor = false;
             navLivrees.Click += navLivrees_Click;
-
             // 
             // yellowLine
             // 
-            yellowLine.Anchor =
-                AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
-
+            yellowLine.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             yellowLine.BackColor = Color.FromArgb(241, 187, 30);
             yellowLine.Location = new Point(316, 0);
             yellowLine.Name = "yellowLine";
             yellowLine.Size = new Size(6, 977);
             yellowLine.TabIndex = 1;
-
             // 
             // mainPanel
             // 
-            mainPanel.Anchor =
-                AnchorStyles.Top | AnchorStyles.Bottom |
-                AnchorStyles.Left | AnchorStyles.Right;
-
+            mainPanel.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             mainPanel.BackColor = Color.FromArgb(250, 251, 249);
-
-            mainPanel.BackgroundImage =
-                (Image)resources.GetObject("mainPanel.BackgroundImage");
-
-            // Adaptation automatique de l'image à la taille du panneau.
+            mainPanel.BackgroundImage = (Image)resources.GetObject("mainPanel.BackgroundImage");
             mainPanel.BackgroundImageLayout = ImageLayout.Stretch;
-
+            mainPanel.Controls.Add(pictureBox1);
             mainPanel.Controls.Add(label1);
             mainPanel.Controls.Add(pageSubtitle);
             mainPanel.Controls.Add(roleBadgeLabel);
             mainPanel.Controls.Add(tableCard);
             mainPanel.Controls.Add(actionCard);
-
             mainPanel.Location = new Point(322, 0);
             mainPanel.Name = "mainPanel";
             mainPanel.Size = new Size(1256, 977);
             mainPanel.TabIndex = 2;
-
+            mainPanel.Paint += mainPanel_Paint;
             // 
             // pageSubtitle
             // 
             pageSubtitle.BackColor = Color.Transparent;
             pageSubtitle.Font = new Font("Segoe UI", 11.5F);
-            pageSubtitle.ForeColor = Color.FromArgb(100, 110, 98);
-            pageSubtitle.Location = new Point(48, 82);
+            pageSubtitle.ForeColor = Color.White;
+            pageSubtitle.Location = new Point(48, 132);
             pageSubtitle.Name = "pageSubtitle";
             pageSubtitle.Size = new Size(650, 24);
             pageSubtitle.TabIndex = 1;
             pageSubtitle.Text = "Suivez les livraisons actives et marquez une commande comme livrée";
-
             // 
             // roleBadgeLabel
             // 
@@ -570,23 +532,18 @@ namespace Fromagerie
             roleBadgeLabel.TabIndex = 2;
             roleBadgeLabel.Text = "🚚  Livraison";
             roleBadgeLabel.TextAlign = ContentAlignment.MiddleCenter;
-
             // 
             // tableCard
             // 
-            tableCard.Anchor =
-                AnchorStyles.Top | AnchorStyles.Bottom |
-                AnchorStyles.Left | AnchorStyles.Right;
-
+            tableCard.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             tableCard.BackColor = Color.White;
             tableCard.BorderStyle = BorderStyle.FixedSingle;
             tableCard.Controls.Add(cardTitle);
             tableCard.Controls.Add(dataGridView1);
-            tableCard.Location = new Point(48, 132);
+            tableCard.Location = new Point(48, 220);
             tableCard.Name = "tableCard";
-            tableCard.Size = new Size(1182, 558);
+            tableCard.Size = new Size(1182, 499);
             tableCard.TabIndex = 3;
-
             // 
             // cardTitle
             // 
@@ -598,13 +555,10 @@ namespace Fromagerie
             cardTitle.Size = new Size(460, 33);
             cardTitle.TabIndex = 0;
             cardTitle.Text = "📋  Commandes à livrer";
-
             // 
             // actionCard
             // 
-            actionCard.Anchor =
-                AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-
+            actionCard.Anchor = AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             actionCard.BackColor = Color.White;
             actionCard.BorderStyle = BorderStyle.FixedSingle;
             actionCard.Controls.Add(actionTitle);
@@ -612,12 +566,10 @@ namespace Fromagerie
             actionCard.Controls.Add(selectOrderLabel);
             actionCard.Controls.Add(commande);
             actionCard.Controls.Add(commande_livree);
-
-            actionCard.Location = new Point(48, 706);
+            actionCard.Location = new Point(48, 779);
             actionCard.Name = "actionCard";
             actionCard.Size = new Size(1182, 168);
             actionCard.TabIndex = 4;
-
             // 
             // actionTitle
             // 
@@ -629,7 +581,6 @@ namespace Fromagerie
             actionTitle.Size = new Size(420, 26);
             actionTitle.TabIndex = 0;
             actionTitle.Text = "✔  Valider une livraison";
-
             // 
             // actionSubtitle
             // 
@@ -641,7 +592,6 @@ namespace Fromagerie
             actionSubtitle.Size = new Size(560, 20);
             actionSubtitle.TabIndex = 1;
             actionSubtitle.Text = "Sélectionnez l'identifiant de la commande puis confirmez sa livraison.";
-
             // 
             // selectOrderLabel
             // 
@@ -653,36 +603,44 @@ namespace Fromagerie
             selectOrderLabel.Size = new Size(180, 22);
             selectOrderLabel.TabIndex = 2;
             selectOrderLabel.Text = "N° de commande";
-
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.BackColor = Color.White;
+            pictureBox1.Image = Properties.Resources.brandlogo;
+            pictureBox1.Location = new Point(704, 22);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(198, 192);
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox1.TabIndex = 6;
+            pictureBox1.TabStop = false;
             // 
             // Livraison_commande
             // 
             AutoScaleDimensions = new SizeF(7F, 17F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
-
             ClientSize = new Size(1578, 977);
-
             Controls.Add(mainPanel);
             Controls.Add(yellowLine);
             Controls.Add(sidebar);
-
             Font = new Font("Segoe UI", 10F);
             MinimumSize = new Size(1100, 750);
             Name = "Livraison_commande";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Livraison_commande";
-
             ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
-
             sidebar.ResumeLayout(false);
             mainPanel.ResumeLayout(false);
             tableCard.ResumeLayout(false);
             actionCard.ResumeLayout(false);
-
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
         }
 
         #endregion
+
+        private Button button10;
+        private PictureBox pictureBox1;
     }
 }

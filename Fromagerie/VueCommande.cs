@@ -4,6 +4,7 @@ using System;
 using System.Data;
 using System.Drawing;
 using System.Windows.Forms;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 namespace Fromagerie
 {
@@ -12,6 +13,8 @@ namespace Fromagerie
         public VueCommande()
         {
             InitializeComponent();
+            this.WindowState = FormWindowState.Maximized;
+            this.StartPosition = FormStartPosition.CenterScreen;
 
             RemplirCBCommande();
             RemplirCBLivreur();
@@ -368,6 +371,7 @@ namespace Fromagerie
                 actionCard.Visible = false;
                 ajouterentrepot.Visible = false;
                 ajoutproducteur.Visible = false;
+                button10.Visible = false;
 
 
 
@@ -396,6 +400,14 @@ namespace Fromagerie
             AjoutEntrepot page = new AjoutEntrepot();
             page.Show();
             this.Hide();
+        }
+
+        private void button10_Click(object sender, EventArgs e)
+        {
+            AjoutFromage page = new AjoutFromage();
+            page.Show();
+            this.Hide();
+
         }
     }
 }
