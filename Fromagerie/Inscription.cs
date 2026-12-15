@@ -18,6 +18,7 @@ namespace Fromagerie
 
 
 
+
         private void TestMDP_Click(object sender, EventArgs e)
         {
             string nom = EmailTB.Text.Trim();
@@ -28,6 +29,46 @@ namespace Fromagerie
                 string.IsNullOrWhiteSpace(motDePasse))
             {
                 MessageBox.Show("Veuillez remplir tous les champs !");
+                return;
+            }
+
+            // Vérification du format de l'adresse e-mail
+            if (!System.Text.RegularExpressions.Regex.IsMatch(
+                nom,
+                @"^[^@\s]+@[^@\s]+\.[^@\s]+$"))
+            {
+                MessageBox.Show("Veuillez entrer une adresse e-mail valide !");
+                return;
+            }
+
+            // Vérification du mot de passe
+            if (motDePasse.Length < 8)
+            {
+                MessageBox.Show("Le mot de passe doit contenir au moins 8 caractères !");
+                return;
+            }
+
+            if (!motDePasse.Any(char.IsUpper))
+            {
+                MessageBox.Show("Le mot de passe doit contenir au moins une majuscule !");
+                return;
+            }
+
+            if (!motDePasse.Any(char.IsLower))
+            {
+                MessageBox.Show("Le mot de passe doit contenir au moins une minuscule !");
+                return;
+            }
+
+            if (!motDePasse.Any(char.IsDigit))
+            {
+                MessageBox.Show("Le mot de passe doit contenir au moins un chiffre !");
+                return;
+            }
+
+            if (!motDePasse.Any(c => !char.IsLetterOrDigit(c)))
+            {
+                MessageBox.Show("Le mot de passe doit contenir au moins un caractère spécial (!, @, #, etc.) !");
                 return;
             }
 
@@ -64,7 +105,7 @@ namespace Fromagerie
                     if (ex.SqlState == "45000" || ex.Number == 1062)
                     {
                         MessageBox.Show(
-                            "Erreur 45400 : Ce nom d'utilisateur existe déjà !");
+                            "Erreur : Ce nom d'utilisateur existe déjà !");
                     }
                     else
                     {

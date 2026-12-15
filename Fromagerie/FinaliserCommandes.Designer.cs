@@ -49,9 +49,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle4 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle5 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle6 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
             pagevendeur = new Button();
             sidebar = new Panel();
             button10 = new Button();
@@ -73,15 +73,15 @@
             navLivrees = new Button();
             yellowLine = new Panel();
             actionCard = new Panel();
-            button1 = new Button();
-            NumeroCommande = new ComboBox();
-            label3 = new Label();
-            RoleVendeur = new ComboBox();
-            label2 = new Label();
             actionTitle = new Label();
+            label2 = new Label();
+            RoleVendeur = new ComboBox();
+            label3 = new Label();
+            NumeroCommande = new ComboBox();
+            button1 = new Button();
             tableCard = new Panel();
-            dataGridView1 = new DataGridView();
             cardTitle = new Label();
+            dataGridView1 = new DataGridView();
             roleBadgeLabel = new Label();
             pageSubtitle = new Label();
             label1 = new Label();
@@ -421,6 +421,67 @@
             actionCard.Size = new Size(1098, 165);
             actionCard.TabIndex = 4;
             // 
+            // actionTitle
+            // 
+            actionTitle.BackColor = Color.Transparent;
+            actionTitle.Font = new Font("Segoe UI", 13F, FontStyle.Bold);
+            actionTitle.ForeColor = Color.FromArgb(24, 28, 22);
+            actionTitle.Location = new Point(24, 16);
+            actionTitle.Name = "actionTitle";
+            actionTitle.Size = new Size(460, 24);
+            actionTitle.TabIndex = 0;
+            actionTitle.Text = "Finaliser une commande";
+            // 
+            // label2
+            // 
+            label2.BackColor = Color.Transparent;
+            label2.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            label2.ForeColor = Color.FromArgb(35, 42, 32);
+            label2.Location = new Point(24, 72);
+            label2.Name = "label2";
+            label2.Size = new Size(220, 22);
+            label2.TabIndex = 2;
+            label2.Text = "Vendeur";
+            // 
+            // RoleVendeur
+            // 
+            RoleVendeur.BackColor = Color.LightGray;
+            RoleVendeur.DropDownStyle = ComboBoxStyle.DropDownList;
+            RoleVendeur.FlatStyle = FlatStyle.Flat;
+            RoleVendeur.Font = new Font("Segoe UI", 10.5F);
+            RoleVendeur.ForeColor = Color.FromArgb(35, 42, 32);
+            RoleVendeur.FormattingEnabled = true;
+            RoleVendeur.Location = new Point(24, 98);
+            RoleVendeur.Name = "RoleVendeur";
+            RoleVendeur.Size = new Size(250, 27);
+            RoleVendeur.TabIndex = 3;
+            RoleVendeur.SelectedIndexChanged += RoleVendeur_SelectedIndexChanged;
+            // 
+            // label3
+            // 
+            label3.BackColor = Color.Transparent;
+            label3.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            label3.ForeColor = Color.FromArgb(35, 42, 32);
+            label3.Location = new Point(304, 72);
+            label3.Name = "label3";
+            label3.Size = new Size(230, 22);
+            label3.TabIndex = 4;
+            label3.Text = "Numéro de la Commande";
+            // 
+            // NumeroCommande
+            // 
+            NumeroCommande.BackColor = Color.LightGray;
+            NumeroCommande.DropDownStyle = ComboBoxStyle.DropDownList;
+            NumeroCommande.FlatStyle = FlatStyle.Flat;
+            NumeroCommande.Font = new Font("Segoe UI", 10.5F);
+            NumeroCommande.ForeColor = Color.FromArgb(35, 42, 32);
+            NumeroCommande.FormattingEnabled = true;
+            NumeroCommande.Location = new Point(304, 98);
+            NumeroCommande.Name = "NumeroCommande";
+            NumeroCommande.Size = new Size(210, 27);
+            NumeroCommande.TabIndex = 5;
+            NumeroCommande.SelectedIndexChanged += NumeroCommande_SelectedIndexChanged;
+            // 
             // button1
             // 
             button1.Anchor = AnchorStyles.Top | AnchorStyles.Right;
@@ -438,67 +499,6 @@
             button1.UseVisualStyleBackColor = false;
             button1.Click += button1_Click;
             // 
-            // NumeroCommande
-            // 
-            NumeroCommande.BackColor = Color.LightGray;
-            NumeroCommande.DropDownStyle = ComboBoxStyle.DropDownList;
-            NumeroCommande.FlatStyle = FlatStyle.Flat;
-            NumeroCommande.Font = new Font("Segoe UI", 10.5F);
-            NumeroCommande.ForeColor = Color.FromArgb(35, 42, 32);
-            NumeroCommande.FormattingEnabled = true;
-            NumeroCommande.Location = new Point(304, 98);
-            NumeroCommande.Name = "NumeroCommande";
-            NumeroCommande.Size = new Size(210, 27);
-            NumeroCommande.TabIndex = 5;
-            NumeroCommande.SelectedIndexChanged += NumeroCommande_SelectedIndexChanged;
-            // 
-            // label3
-            // 
-            label3.BackColor = Color.Transparent;
-            label3.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
-            label3.ForeColor = Color.FromArgb(35, 42, 32);
-            label3.Location = new Point(304, 72);
-            label3.Name = "label3";
-            label3.Size = new Size(230, 22);
-            label3.TabIndex = 4;
-            label3.Text = "Numéro de la Commande";
-            // 
-            // RoleVendeur
-            // 
-            RoleVendeur.BackColor = Color.LightGray;
-            RoleVendeur.DropDownStyle = ComboBoxStyle.DropDownList;
-            RoleVendeur.FlatStyle = FlatStyle.Flat;
-            RoleVendeur.Font = new Font("Segoe UI", 10.5F);
-            RoleVendeur.ForeColor = Color.FromArgb(35, 42, 32);
-            RoleVendeur.FormattingEnabled = true;
-            RoleVendeur.Location = new Point(24, 98);
-            RoleVendeur.Name = "RoleVendeur";
-            RoleVendeur.Size = new Size(250, 27);
-            RoleVendeur.TabIndex = 3;
-            RoleVendeur.SelectedIndexChanged += RoleVendeur_SelectedIndexChanged;
-            // 
-            // label2
-            // 
-            label2.BackColor = Color.Transparent;
-            label2.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
-            label2.ForeColor = Color.FromArgb(35, 42, 32);
-            label2.Location = new Point(24, 72);
-            label2.Name = "label2";
-            label2.Size = new Size(220, 22);
-            label2.TabIndex = 2;
-            label2.Text = "Vendeur";
-            // 
-            // actionTitle
-            // 
-            actionTitle.BackColor = Color.Transparent;
-            actionTitle.Font = new Font("Segoe UI", 13F, FontStyle.Bold);
-            actionTitle.ForeColor = Color.FromArgb(24, 28, 22);
-            actionTitle.Location = new Point(24, 16);
-            actionTitle.Name = "actionTitle";
-            actionTitle.Size = new Size(460, 24);
-            actionTitle.TabIndex = 0;
-            actionTitle.Text = "Finaliser une commande";
-            // 
             // tableCard
             // 
             tableCard.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
@@ -511,34 +511,45 @@
             tableCard.Size = new Size(1098, 496);
             tableCard.TabIndex = 3;
             // 
+            // cardTitle
+            // 
+            cardTitle.BackColor = Color.Transparent;
+            cardTitle.Font = new Font("Segoe UI", 13.5F, FontStyle.Bold);
+            cardTitle.ForeColor = Color.FromArgb(24, 28, 22);
+            cardTitle.Location = new Point(24, 18);
+            cardTitle.Name = "cardTitle";
+            cardTitle.Size = new Size(490, 36);
+            cardTitle.TabIndex = 0;
+            cardTitle.Text = "⏳  Tableau des commandes non préparées";
+            // 
             // dataGridView1
             // 
-            dataGridViewCellStyle4.BackColor = Color.FromArgb(250, 251, 249);
-            dataGridView1.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle4;
+            dataGridViewCellStyle1.BackColor = Color.FromArgb(250, 251, 249);
+            dataGridView1.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
             dataGridView1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             dataGridView1.BackgroundColor = Color.White;
             dataGridView1.BorderStyle = BorderStyle.None;
             dataGridView1.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
             dataGridView1.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle5.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle5.BackColor = Color.FromArgb(241, 245, 238);
-            dataGridViewCellStyle5.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
-            dataGridViewCellStyle5.ForeColor = Color.FromArgb(49, 83, 29);
-            dataGridViewCellStyle5.Padding = new Padding(10, 0, 10, 0);
-            dataGridViewCellStyle5.SelectionBackColor = Color.FromArgb(241, 245, 238);
-            dataGridViewCellStyle5.SelectionForeColor = Color.FromArgb(49, 83, 29);
-            dataGridView1.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle5;
+            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = Color.FromArgb(241, 245, 238);
+            dataGridViewCellStyle2.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            dataGridViewCellStyle2.ForeColor = Color.FromArgb(49, 83, 29);
+            dataGridViewCellStyle2.Padding = new Padding(10, 0, 10, 0);
+            dataGridViewCellStyle2.SelectionBackColor = Color.FromArgb(241, 245, 238);
+            dataGridViewCellStyle2.SelectionForeColor = Color.FromArgb(49, 83, 29);
+            dataGridView1.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
             dataGridView1.ColumnHeadersHeight = 42;
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
-            dataGridViewCellStyle6.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle6.BackColor = Color.White;
-            dataGridViewCellStyle6.Font = new Font("Segoe UI", 10F);
-            dataGridViewCellStyle6.ForeColor = Color.FromArgb(35, 42, 32);
-            dataGridViewCellStyle6.Padding = new Padding(10, 0, 10, 0);
-            dataGridViewCellStyle6.SelectionBackColor = Color.FromArgb(232, 241, 211);
-            dataGridViewCellStyle6.SelectionForeColor = Color.FromArgb(24, 28, 22);
-            dataGridViewCellStyle6.WrapMode = DataGridViewTriState.False;
-            dataGridView1.DefaultCellStyle = dataGridViewCellStyle6;
+            dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = Color.White;
+            dataGridViewCellStyle3.Font = new Font("Segoe UI", 10F);
+            dataGridViewCellStyle3.ForeColor = Color.FromArgb(35, 42, 32);
+            dataGridViewCellStyle3.Padding = new Padding(10, 0, 10, 0);
+            dataGridViewCellStyle3.SelectionBackColor = Color.FromArgb(232, 241, 211);
+            dataGridViewCellStyle3.SelectionForeColor = Color.FromArgb(24, 28, 22);
+            dataGridViewCellStyle3.WrapMode = DataGridViewTriState.False;
+            dataGridView1.DefaultCellStyle = dataGridViewCellStyle3;
             dataGridView1.EnableHeadersVisualStyles = false;
             dataGridView1.GridColor = Color.FromArgb(234, 238, 231);
             dataGridView1.Location = new Point(24, 76);
@@ -550,17 +561,6 @@
             dataGridView1.Size = new Size(1050, 396);
             dataGridView1.TabIndex = 2;
             dataGridView1.CellContentClick += dataGridView1_CellContentClick;
-            // 
-            // cardTitle
-            // 
-            cardTitle.BackColor = Color.Transparent;
-            cardTitle.Font = new Font("Segoe UI", 13.5F, FontStyle.Bold);
-            cardTitle.ForeColor = Color.FromArgb(24, 28, 22);
-            cardTitle.Location = new Point(24, 18);
-            cardTitle.Name = "cardTitle";
-            cardTitle.Size = new Size(490, 36);
-            cardTitle.TabIndex = 0;
-            cardTitle.Text = "⏳  Tableau des commandes non préparées";
             // 
             // roleBadgeLabel
             // 
@@ -580,7 +580,7 @@
             // 
             pageSubtitle.BackColor = Color.Transparent;
             pageSubtitle.Font = new Font("Segoe UI", 11F);
-            pageSubtitle.ForeColor = Color.FromArgb(100, 110, 98);
+            pageSubtitle.ForeColor = Color.White;
             pageSubtitle.Location = new Point(44, 76);
             pageSubtitle.Name = "pageSubtitle";
             pageSubtitle.Size = new Size(680, 24);
