@@ -6,6 +6,7 @@ using System.Data;
 using System.Drawing;
 using System.Text;
 using System.Windows.Forms;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 namespace Fromagerie
 {
@@ -185,6 +186,83 @@ namespace Fromagerie
         private void navLivrees_Click(object sender, EventArgs e)
         {
             commandeslivrees page = new commandeslivrees();
+            page.Show();
+            this.Hide();
+        }
+
+        private void mainPanel_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void imagefond_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void imagefond_Paint_1(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void navLivrees_Click_1(object sender, EventArgs e)
+        {
+            commandeslivrees page = new commandeslivrees();
+            page.Show();
+            this.Hide();
+        }
+
+        private void navLivraison_Click_1(object sender, EventArgs e)
+        {
+            Livraison_commande page = new Livraison_commande();
+            page.Show();
+            this.Hide();
+        }
+
+        private void navCommandes_Click_1(object sender, EventArgs e)
+        {
+            VueCommande page = new VueCommande();
+            page.Show();
+            this.Hide();
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            FinaliserCommandes page = new FinaliserCommandes();
+            page.Show();
+            this.Hide();
+        }
+
+        private void actifAnimalBtn_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void ajoutproducteur_Click_1(object sender, EventArgs e)
+        {
+            AjoutProducteur page = new AjoutProducteur();
+            page.Show();
+            this.Hide();
+
+        }
+
+        private void navLogs_Click_1(object sender, EventArgs e)
+        {
+            logs page = new logs();
+            page.Show();
+            this.Hide();
+        }
+
+        private void button2_Click_1(object sender, EventArgs e)
+        {
+            AjoutAnimal page = new AjoutAnimal();
+            page.Show();
+            this.Hide();
+        }
+
+        private void navInscription_Click(object sender, EventArgs e)
+        {
+            PageAdmin page = new PageAdmin();
             page.Show();
             this.Hide();
         }

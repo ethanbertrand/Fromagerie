@@ -12,7 +12,18 @@ namespace Fromagerie
         {
             InitializeComponent();
         }
+        private void imagedefond_Resize(object sender, EventArgs e)
+        {
+            // Centrer le formulaire
+            CentrerFormulaire();
 
+            // Centrer le logo horizontalement
+            logo.Left = (imagedefond.ClientSize.Width - logo.Width) / 2;
+
+            // Garder le badge administrateur à droite
+            roleBadgeLabel.Left =
+                imagedefond.ClientSize.Width - roleBadgeLabel.Width - 40;
+        }
         private void EnregistrezB_Click(object sender, EventArgs e)
         {
             string nom = NomTB.Text.Trim();
@@ -106,65 +117,82 @@ namespace Fromagerie
 
         }
 
-        private void button1_Click(object sender, EventArgs e)
+
+
+        private void mainPanel_Paint(object sender, PaintEventArgs e)
         {
-            FinaliserCommandes page = new FinaliserCommandes();
+
+        }
+
+        private void imagefond_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void button7_Click(object sender, EventArgs e)
+        {
+            Form1 page = new Form1();
             page.Show();
             this.Hide();
         }
 
-        private void navInscription_Click(object sender, EventArgs e)
-        {
-            PageAdmin page = new PageAdmin();
-            page.Show();
-            this.Hide();
-        }
-
-        private void navAnimal_Click(object sender, EventArgs e)
+        private void button4_Click(object sender, EventArgs e)
         {
             AjoutAnimal page = new AjoutAnimal();
             page.Show();
             this.Hide();
         }
 
-        private void navLogs_Click(object sender, EventArgs e)
+        private void button6_Click(object sender, EventArgs e)
         {
             logs page = new logs();
             page.Show();
             this.Hide();
         }
 
-        private void unajoutdentrepot_Click(object sender, EventArgs e)
+        private void button5_Click(object sender, EventArgs e)
         {
             AjoutEntrepot page = new AjoutEntrepot();
             page.Show();
             this.Hide();
         }
 
-        private void navPreparees_Click(object sender, EventArgs e)
+        private void actifAnimalBtn_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            FinaliserCommandes page = new FinaliserCommandes();
+            page.Show();
+            this.Hide();
+        }
+
+        private void navCommandes_Click(object sender, EventArgs e)
         {
             VueCommande page = new VueCommande();
             page.Show();
             this.Hide();
         }
 
-        private void livraison__Click(object sender, EventArgs e)
+        private void navLivraison_Click(object sender, EventArgs e)
         {
             Livraison_commande page = new Livraison_commande();
             page.Show();
             this.Hide();
         }
 
-        private void navLivrees_Click(object sender, EventArgs e)
+        private void button1_Click(object sender, EventArgs e)
         {
             commandeslivrees page = new commandeslivrees();
             page.Show();
             this.Hide();
         }
 
-        private void deconnexion_Click(object sender, EventArgs e)
+        private void button9_Click(object sender, EventArgs e)
         {
-            Form1 page = new Form1();
+            Form1 page = new Form1(); 
             page.Show();
             this.Hide();
         }

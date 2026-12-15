@@ -54,6 +54,8 @@ namespace Fromagerie
             livrees = new Button();
             livraison_ = new Button();
             sidebar = new Panel();
+            button2 = new Button();
+            label2 = new Label();
             pagevendeur = new Button();
             button5 = new Button();
             button4 = new Button();
@@ -69,7 +71,6 @@ namespace Fromagerie
             logo = new Label();
             mainPanel = new Panel();
             yellowLine = new Panel();
-            label2 = new Label();
             inscriptionPanel.SuspendLayout();
             sidebar.SuspendLayout();
             mainPanel.SuspendLayout();
@@ -95,7 +96,7 @@ namespace Fromagerie
             adminLabel.BorderStyle = BorderStyle.FixedSingle;
             adminLabel.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
             adminLabel.ForeColor = Color.FromArgb(35, 42, 32);
-            adminLabel.Location = new Point(1540, 32);
+            adminLabel.Location = new Point(2476, 32);
             adminLabel.Name = "adminLabel";
             adminLabel.Size = new Size(148, 38);
             adminLabel.TabIndex = 2;
@@ -112,7 +113,7 @@ namespace Fromagerie
             inscriptionPanel.Controls.Add(togglePasswordBtn);
             inscriptionPanel.Controls.Add(RoleCB);
             inscriptionPanel.Controls.Add(inscrire);
-            inscriptionPanel.Location = new Point(454, 405);
+            inscriptionPanel.Location = new Point(455, 439);
             inscriptionPanel.Name = "inscriptionPanel";
             inscriptionPanel.Size = new Size(751, 532);
             inscriptionPanel.TabIndex = 3;
@@ -281,6 +282,7 @@ namespace Fromagerie
             // 
             sidebar.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             sidebar.BackColor = Color.FromArgb(65, 103, 39);
+            sidebar.Controls.Add(button2);
             sidebar.Controls.Add(label2);
             sidebar.Controls.Add(pagevendeur);
             sidebar.Controls.Add(button5);
@@ -301,8 +303,36 @@ namespace Fromagerie
             sidebar.Controls.Add(livrees);
             sidebar.Location = new Point(0, 0);
             sidebar.Name = "sidebar";
-            sidebar.Size = new Size(316, 1082);
+            sidebar.Size = new Size(316, 1536);
             sidebar.TabIndex = 2;
+            // 
+            // button2
+            // 
+            button2.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            button2.BackColor = Color.FromArgb(65, 103, 39);
+            button2.Cursor = Cursors.Hand;
+            button2.FlatAppearance.BorderColor = Color.FromArgb(166, 192, 143);
+            button2.FlatStyle = FlatStyle.Flat;
+            button2.Font = new Font("Segoe UI", 11F, FontStyle.Bold);
+            button2.ForeColor = Color.White;
+            button2.Location = new Point(12, 1073);
+            button2.Name = "button2";
+            button2.Size = new Size(276, 46);
+            button2.TabIndex = 23;
+            button2.Text = "←   Déconnexion";
+            button2.UseVisualStyleBackColor = false;
+            button2.Click += button2_Click;
+            // 
+            // label2
+            // 
+            label2.BackColor = Color.FromArgb(232, 241, 211);
+            label2.Font = new Font("Segoe UI Emoji", 30F);
+            label2.Location = new Point(12, 19);
+            label2.Name = "label2";
+            label2.Size = new Size(68, 68);
+            label2.TabIndex = 22;
+            label2.Text = "🧀";
+            label2.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // pagevendeur
             // 
@@ -313,7 +343,7 @@ namespace Fromagerie
             pagevendeur.FlatStyle = FlatStyle.Flat;
             pagevendeur.Font = new Font("Segoe UI", 10.5F, FontStyle.Bold);
             pagevendeur.ForeColor = Color.White;
-            pagevendeur.Location = new Point(20, 942);
+            pagevendeur.Location = new Point(20, 1396);
             pagevendeur.Name = "pagevendeur";
             pagevendeur.Size = new Size(276, 52);
             pagevendeur.TabIndex = 21;
@@ -483,9 +513,9 @@ namespace Fromagerie
             logo.BackColor = Color.FromArgb(232, 241, 211);
             logo.Font = new Font("Segoe UI Emoji", 30F);
             logo.Image = Properties.Resources.brandlogo;
-            logo.Location = new Point(705, 64);
+            logo.Location = new Point(643, 9);
             logo.Name = "logo";
-            logo.Size = new Size(260, 268);
+            logo.Size = new Size(380, 384);
             logo.TabIndex = 0;
             logo.TextAlign = ContentAlignment.MiddleCenter;
             // 
@@ -500,7 +530,7 @@ namespace Fromagerie
             mainPanel.Controls.Add(inscriptionPanel);
             mainPanel.Location = new Point(322, 0);
             mainPanel.Name = "mainPanel";
-            mainPanel.Size = new Size(1758, 1082);
+            mainPanel.Size = new Size(2694, 1536);
             mainPanel.TabIndex = 0;
             mainPanel.Paint += mainPanel_Paint_1;
             // 
@@ -510,25 +540,14 @@ namespace Fromagerie
             yellowLine.BackColor = Color.FromArgb(241, 187, 30);
             yellowLine.Location = new Point(312, 0);
             yellowLine.Name = "yellowLine";
-            yellowLine.Size = new Size(276, 1082);
+            yellowLine.Size = new Size(276, 1536);
             yellowLine.TabIndex = 1;
-            // 
-            // label2
-            // 
-            label2.BackColor = Color.FromArgb(232, 241, 211);
-            label2.Font = new Font("Segoe UI Emoji", 30F);
-            label2.Location = new Point(12, 19);
-            label2.Name = "label2";
-            label2.Size = new Size(68, 68);
-            label2.TabIndex = 22;
-            label2.Text = "🧀";
-            label2.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // PageAdmin
             // 
             AutoScaleMode = AutoScaleMode.None;
             BackColor = Color.White;
-            ClientSize = new Size(2072, 1082);
+            ClientSize = new Size(2020, 1165);
             Controls.Add(mainPanel);
             Controls.Add(yellowLine);
             Controls.Add(sidebar);
@@ -537,6 +556,7 @@ namespace Fromagerie
             Name = "PageAdmin";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Administration - Eure-et-Loir Fromage";
+            WindowState = FormWindowState.Maximized;
             inscriptionPanel.ResumeLayout(false);
             inscriptionPanel.PerformLayout();
             sidebar.ResumeLayout(false);
@@ -570,5 +590,6 @@ namespace Fromagerie
         private Button button5;
         private Button pagevendeur;
         private Label label2;
+        private Button button2;
     }
 }
