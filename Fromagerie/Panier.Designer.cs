@@ -33,13 +33,13 @@
             commandesLabel = new Label();
             yellowLine = new Panel();
             mainPanel = new Panel();
+            btnPanier = new Button();
             pageTitle = new Label();
             pageSubtitle = new Label();
             roleBadgeLabel = new Label();
             cartCard = new Panel();
             cardTitle = new Label();
             cmdPanier = new FlowLayoutPanel();
-            btnPanier = new Button();
             sidebar.SuspendLayout();
             mainPanel.SuspendLayout();
             cartCard.SuspendLayout();
@@ -201,6 +201,23 @@
             mainPanel.TabIndex = 0;
             mainPanel.Paint += mainPanel_Paint;
             // 
+            // btnPanier
+            // 
+            btnPanier.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            btnPanier.BackColor = Color.FromArgb(65, 103, 39);
+            btnPanier.Cursor = Cursors.Hand;
+            btnPanier.FlatAppearance.BorderSize = 0;
+            btnPanier.FlatStyle = FlatStyle.Flat;
+            btnPanier.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            btnPanier.ForeColor = Color.White;
+            btnPanier.Location = new Point(441, 777);
+            btnPanier.Name = "btnPanier";
+            btnPanier.Size = new Size(183, 44);
+            btnPanier.TabIndex = 4;
+            btnPanier.Text = "✅ Valider Commande";
+            btnPanier.UseVisualStyleBackColor = false;
+            btnPanier.Click += btnPanier_Click;
+            // 
             // pageTitle
             // 
             pageTitle.Font = new Font("Segoe UI", 24F, FontStyle.Bold);
@@ -220,6 +237,7 @@
             pageSubtitle.Size = new Size(680, 28);
             pageSubtitle.TabIndex = 1;
             pageSubtitle.Text = "Modifiez les quantités et consultez le montant de votre commande";
+            pageSubtitle.Click += pageSubtitle_Click;
             // 
             // roleBadgeLabel
             // 
@@ -271,26 +289,9 @@
             cmdPanier.WrapContents = false;
             cmdPanier.Paint += cmdPanier_Paint;
             // 
-            // btnPanier
-            // 
-            btnPanier.Anchor = AnchorStyles.Top | AnchorStyles.Right;
-            btnPanier.BackColor = Color.FromArgb(65, 103, 39);
-            btnPanier.Cursor = Cursors.Hand;
-            btnPanier.FlatAppearance.BorderSize = 0;
-            btnPanier.FlatStyle = FlatStyle.Flat;
-            btnPanier.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
-            btnPanier.ForeColor = Color.White;
-            btnPanier.Location = new Point(441, 781);
-            btnPanier.Name = "btnPanier";
-            btnPanier.Size = new Size(183, 40);
-            btnPanier.TabIndex = 4;
-            btnPanier.Text = "✅ Valider Commande";
-            btnPanier.UseVisualStyleBackColor = false;
-            btnPanier.Click += btnPanier_Click;
-            // 
             // Panier
             // 
-            AutoScaleDimensions = new SizeF(7F, 17F);
+            AutoScaleDimensions = new SizeF(9F, 23F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
             ClientSize = new Size(1336, 850);

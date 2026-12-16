@@ -284,7 +284,7 @@
             lblQuantite.ForeColor = Color.FromArgb(35, 42, 32);
             lblQuantite.Location = new Point(30, 245);
             lblQuantite.Name = "lblQuantite";
-            lblQuantite.Size = new Size(173, 19);
+            lblQuantite.Size = new Size(225, 25);
             lblQuantite.TabIndex = 0;
             lblQuantite.Text = "Quantité souhaitée (kg) :";
             // 
@@ -293,11 +293,11 @@
             quantite.DecimalPlaces = 3;
             quantite.Font = new Font("Segoe UI", 11F);
             quantite.Increment = new decimal(new int[] { 250, 0, 0, 196608 });
-            quantite.Location = new Point(220, 240);
+            quantite.Location = new Point(274, 245);
             quantite.Maximum = new decimal(new int[] { 20, 0, 0, 0 });
             quantite.Minimum = new decimal(new int[] { 250, 0, 0, 196608 });
             quantite.Name = "quantite";
-            quantite.Size = new Size(130, 27);
+            quantite.Size = new Size(130, 32);
             quantite.TabIndex = 1;
             quantite.Value = new decimal(new int[] { 500, 0, 0, 196608 });
             // 
@@ -319,7 +319,7 @@
             // 
             // PAgeFromage
             // 
-            AutoScaleDimensions = new SizeF(7F, 17F);
+            AutoScaleDimensions = new SizeF(9F, 23F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
             ClientSize = new Size(1336, 850);

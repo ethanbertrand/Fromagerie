@@ -47,19 +47,7 @@ namespace Fromagerie
 
         }
 
-        private void livraison_Click(object sender, EventArgs e)
-        {
-            Livraison_commande page = new Livraison_commande();
-            page.Show();
-            this.Hide();
-        }
-
-        private void livrer_Click(object sender, EventArgs e)
-        {
-            commandeslivrees page = new commandeslivrees();
-            page.Show();
-            this.Hide();
-        }
+        
 
         private void histTitle_Click(object sender, EventArgs e)
         {
@@ -113,6 +101,11 @@ namespace Fromagerie
             TCatalog page = new TCatalog();
             page.Show();
             this.Hide();
+        }
+
+        private void cardsLayout_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }
