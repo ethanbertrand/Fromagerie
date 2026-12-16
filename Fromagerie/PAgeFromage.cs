@@ -18,7 +18,7 @@ namespace Fromagerie
     //Afficher les info du fromage sélectionné dans le catalogue
     {
 
-       private List<FromagesPanierSauvegarde> panierEnCours = new List<FromagesPanierSauvegarde>();
+        private List<FromagesPanierSauvegarde> panierEnCours = new List<FromagesPanierSauvegarde>();
         private string nomFromage;
         private decimal prix_kg;
 
@@ -33,7 +33,7 @@ namespace Fromagerie
             {
                 ChargerFromages(nomFromage);
                 InfoFromage();
-                
+
             }
         }
 
@@ -116,20 +116,27 @@ namespace Fromagerie
 
         private void BtnAjtPanier_Click()
         {
-            SessionPanier.AjouterOuAugmenter(new FromagesPanierSauvegarde
+
+            if (Session.EstConnecte)
             {
-                IdFromage = IdFromage,
-                nomDuFromage = nomFromage,
-                Poids = Poids,
-                prix_kg = prix_kg,
-                Quantite = quantite.Value
-            });
+                SessionPanier.AjouterOuAugmenter(new FromagesPanierSauvegarde
+                {
+                    IdFromage = IdFromage,
+                    nomDuFromage = nomFromage,
+                    Poids = Poids,
+                    prix_kg = prix_kg,
+                    Quantite = quantite.Value
+                });
 
-            using (Panier paniers = new Panier(nomFromage))
-                paniers.ShowDialog();
+                using (Panier paniers = new Panier(nomFromage))
+                    paniers.ShowDialog();
+            }
+            else
+            {
+                MessageBox.Show("Vous devez être connecté pour ajouter des articles au panier.");
+            }
+
         }
-
-        
 
         private void flowLayoutPanel1_Paint(object sender, PaintEventArgs e)
         {
@@ -139,6 +146,13 @@ namespace Fromagerie
         private void fromages_Paint(object sender, PaintEventArgs e)
         {
 
+        }
+
+        private void navCatalogue_Click(object sender, EventArgs e)
+        {
+            TCatalog page = new TCatalog();
+            page.Show();
+            this.Hide();
         }
     }
 }

@@ -104,7 +104,6 @@ namespace Fromagerie
 
         private void button4_Click(object sender, EventArgs e)
         {
-            
             TCatalog page = new TCatalog();
             page.Show();
             this.Hide();

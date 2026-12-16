@@ -173,9 +173,9 @@ namespace Fromagerie
             // 
             brandLogo.BackColor = Color.Transparent;
             brandLogo.Image = Properties.Resources.brandlogo;
-            brandLogo.Location = new Point(233, 25);
+            brandLogo.Location = new Point(257, 25);
             brandLogo.Name = "brandLogo";
-            brandLogo.Size = new Size(293, 262);
+            brandLogo.Size = new Size(269, 262);
             brandLogo.SizeMode = PictureBoxSizeMode.Zoom;
             brandLogo.TabIndex = 0;
             brandLogo.TabStop = false;

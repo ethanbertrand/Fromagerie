@@ -44,6 +44,8 @@ namespace Fromagerie
             decimal prixTotalPanier = 0;
             decimal poidsTotalPanier = 0;
 
+            
+
             foreach (var article in SessionPanier.Articles.ToList())
             {
                 Panel ligne = new Panel
@@ -84,14 +86,15 @@ namespace Fromagerie
                     if (article.Quantite > PAS)
                         article.Quantite -= PAS;
                     else
-                        SessionPanier.Articles.Remove(article);
-
+                    SessionPanier.Articles.Remove(article);
+                    SessionPanier.Sauvegarder();
                     AfficherPanier();
                 };
 
                 btnPlus.Click += (s, e) =>
                 {
                     article.Quantite += PAS;
+                    SessionPanier.Sauvegarder();
                     AfficherPanier();
                 };
 
@@ -135,10 +138,21 @@ namespace Fromagerie
 
         private void navCatalogue_Click(object sender, EventArgs e)
         {
-            /*this.Hide();
-            TCatalog pagePanier = new TCatalog();
-            pagePanier.ShowDialog();
-            */
+            TCatalog page = new TCatalog();
+            page.Show();
+            this.Hide();
+        }
+
+        private void mainPanel_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void navAccueil_Click(object sender, EventArgs e)
+        {
+            catalogue page = new catalogue();
+            page.Show();
+            this.Hide();
         }
     }
 }

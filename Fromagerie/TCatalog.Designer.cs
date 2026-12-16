@@ -304,6 +304,7 @@
             catalog.Padding = new Padding(8);
             catalog.Size = new Size(896, 566);
             catalog.TabIndex = 2;
+            catalog.Paint += catalog_Paint_2;
             // 
             // TCatalog
             // 

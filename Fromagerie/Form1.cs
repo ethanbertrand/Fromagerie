@@ -1,6 +1,7 @@
 
 using MySql.Data.MySqlClient;
 using System.Data;
+using System.Linq;
 using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 namespace Fromagerie
 {
@@ -98,6 +99,8 @@ namespace Fromagerie
                     Session.IdUtilisateur = idUtilisateur;
                     Session.NomUtilisateur = saisieUtilisateur;
                     Session.Role = role;
+
+                    FromagesPanierSauvegarde.SessionPanier.Charger();   // <- à ajouter
 
                     // Enregistrement de la connexion
                     string queryLog = @"

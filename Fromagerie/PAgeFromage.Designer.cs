@@ -27,6 +27,8 @@
         private void InitializeComponent()
         {
             sidebar = new Panel();
+            navAccueil = new Button();
+            navCatalogue = new Button();
             logo = new Label();
             logoTitle = new Label();
             logoSubtitle = new Label();
@@ -44,8 +46,7 @@
             lblQuantite = new Label();
             quantite = new NumericUpDown();
             btnAjouterPanier = new Button();
-            navAccueil = new Button();
-            navCatalogue = new Button();
+            navPanier = new Button();
             sidebar.SuspendLayout();
             mainPanel.SuspendLayout();
             detailCard.SuspendLayout();
@@ -57,6 +58,7 @@
             // 
             sidebar.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             sidebar.BackColor = Color.FromArgb(65, 103, 39);
+            sidebar.Controls.Add(navPanier);
             sidebar.Controls.Add(navAccueil);
             sidebar.Controls.Add(navCatalogue);
             sidebar.Controls.Add(logo);
@@ -69,6 +71,41 @@
             sidebar.Name = "sidebar";
             sidebar.Size = new Size(280, 850);
             sidebar.TabIndex = 2;
+            // 
+            // navAccueil
+            // 
+            navAccueil.BackColor = Color.FromArgb(65, 103, 39);
+            navAccueil.Cursor = Cursors.Hand;
+            navAccueil.FlatAppearance.BorderSize = 0;
+            navAccueil.FlatStyle = FlatStyle.Flat;
+            navAccueil.Font = new Font("Segoe UI", 11.5F);
+            navAccueil.ForeColor = Color.White;
+            navAccueil.Location = new Point(12, 169);
+            navAccueil.Name = "navAccueil";
+            navAccueil.Padding = new Padding(14, 0, 0, 0);
+            navAccueil.Size = new Size(248, 44);
+            navAccueil.TabIndex = 8;
+            navAccueil.Text = "⌂  Accueil";
+            navAccueil.TextAlign = ContentAlignment.MiddleLeft;
+            navAccueil.UseVisualStyleBackColor = false;
+            // 
+            // navCatalogue
+            // 
+            navCatalogue.BackColor = Color.White;
+            navCatalogue.Cursor = Cursors.Hand;
+            navCatalogue.FlatAppearance.BorderSize = 0;
+            navCatalogue.FlatStyle = FlatStyle.Flat;
+            navCatalogue.Font = new Font("Segoe UI", 11.5F, FontStyle.Bold);
+            navCatalogue.ForeColor = Color.FromArgb(49, 83, 29);
+            navCatalogue.Location = new Point(12, 219);
+            navCatalogue.Name = "navCatalogue";
+            navCatalogue.Padding = new Padding(14, 0, 0, 0);
+            navCatalogue.Size = new Size(248, 44);
+            navCatalogue.TabIndex = 9;
+            navCatalogue.Text = "🧀  Catalogue";
+            navCatalogue.TextAlign = ContentAlignment.MiddleLeft;
+            navCatalogue.UseVisualStyleBackColor = false;
+            navCatalogue.Click += navCatalogue_Click;
             // 
             // logo
             // 
@@ -261,39 +298,22 @@
             btnAjouterPanier.UseVisualStyleBackColor = false;
             btnAjouterPanier.Click += BtnAjouterPanier_Click;
             // 
-            // navAccueil
+            // navPanier
             // 
-            navAccueil.BackColor = Color.FromArgb(65, 103, 39);
-            navAccueil.Cursor = Cursors.Hand;
-            navAccueil.FlatAppearance.BorderSize = 0;
-            navAccueil.FlatStyle = FlatStyle.Flat;
-            navAccueil.Font = new Font("Segoe UI", 11.5F);
-            navAccueil.ForeColor = Color.White;
-            navAccueil.Location = new Point(12, 169);
-            navAccueil.Name = "navAccueil";
-            navAccueil.Padding = new Padding(14, 0, 0, 0);
-            navAccueil.Size = new Size(248, 44);
-            navAccueil.TabIndex = 8;
-            navAccueil.Text = "⌂  Accueil";
-            navAccueil.TextAlign = ContentAlignment.MiddleLeft;
-            navAccueil.UseVisualStyleBackColor = false;
-            // 
-            // navCatalogue
-            // 
-            navCatalogue.BackColor = Color.White;
-            navCatalogue.Cursor = Cursors.Hand;
-            navCatalogue.FlatAppearance.BorderSize = 0;
-            navCatalogue.FlatStyle = FlatStyle.Flat;
-            navCatalogue.Font = new Font("Segoe UI", 11.5F, FontStyle.Bold);
-            navCatalogue.ForeColor = Color.FromArgb(49, 83, 29);
-            navCatalogue.Location = new Point(12, 219);
-            navCatalogue.Name = "navCatalogue";
-            navCatalogue.Padding = new Padding(14, 0, 0, 0);
-            navCatalogue.Size = new Size(248, 44);
-            navCatalogue.TabIndex = 9;
-            navCatalogue.Text = "🧀  Catalogue";
-            navCatalogue.TextAlign = ContentAlignment.MiddleLeft;
-            navCatalogue.UseVisualStyleBackColor = false;
+            navPanier.BackColor = Color.FromArgb(65, 103, 39);
+            navPanier.Cursor = Cursors.Hand;
+            navPanier.FlatAppearance.BorderSize = 0;
+            navPanier.FlatStyle = FlatStyle.Flat;
+            navPanier.Font = new Font("Segoe UI", 11.5F);
+            navPanier.ForeColor = Color.White;
+            navPanier.Location = new Point(17, 308);
+            navPanier.Name = "navPanier";
+            navPanier.Padding = new Padding(14, 0, 0, 0);
+            navPanier.Size = new Size(248, 44);
+            navPanier.TabIndex = 10;
+            navPanier.Text = "\U0001f6d2  Mon panier";
+            navPanier.TextAlign = ContentAlignment.MiddleLeft;
+            navPanier.UseVisualStyleBackColor = false;
             // 
             // PAgeFromage
             // 
@@ -337,5 +357,6 @@
 
         private Button navAccueil;
         private Button navCatalogue;
+        private Button navPanier;
     }
 }

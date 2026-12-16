@@ -38,6 +38,7 @@
             cartCard = new Panel();
             cardTitle = new Label();
             cmdPanier = new FlowLayoutPanel();
+            navPanier = new Button();
             sidebar.SuspendLayout();
             mainPanel.SuspendLayout();
             cartCard.SuspendLayout();
@@ -47,6 +48,7 @@
             // 
             sidebar.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             sidebar.BackColor = Color.FromArgb(65, 103, 39);
+            sidebar.Controls.Add(navPanier);
             sidebar.Controls.Add(navAccueil);
             sidebar.Controls.Add(navCatalogue);
             sidebar.Controls.Add(logo);
@@ -76,6 +78,7 @@
             navAccueil.Text = "⌂  Accueil";
             navAccueil.TextAlign = ContentAlignment.MiddleLeft;
             navAccueil.UseVisualStyleBackColor = false;
+            navAccueil.Click += navAccueil_Click;
             // 
             // navCatalogue
             // 
@@ -177,6 +180,7 @@
             mainPanel.Name = "mainPanel";
             mainPanel.Size = new Size(1050, 850);
             mainPanel.TabIndex = 0;
+            mainPanel.Paint += mainPanel_Paint;
             // 
             // pageTitle
             // 
@@ -248,6 +252,23 @@
             cmdPanier.WrapContents = false;
             cmdPanier.Paint += cmdPanier_Paint;
             // 
+            // navPanier
+            // 
+            navPanier.BackColor = Color.FromArgb(65, 103, 39);
+            navPanier.Cursor = Cursors.Hand;
+            navPanier.FlatAppearance.BorderSize = 0;
+            navPanier.FlatStyle = FlatStyle.Flat;
+            navPanier.Font = new Font("Segoe UI", 11.5F);
+            navPanier.ForeColor = Color.White;
+            navPanier.Location = new Point(17, 308);
+            navPanier.Name = "navPanier";
+            navPanier.Padding = new Padding(14, 0, 0, 0);
+            navPanier.Size = new Size(248, 44);
+            navPanier.TabIndex = 11;
+            navPanier.Text = "\U0001f6d2  Mon panier";
+            navPanier.TextAlign = ContentAlignment.MiddleLeft;
+            navPanier.UseVisualStyleBackColor = false;
+            // 
             // Panier
             // 
             AutoScaleDimensions = new SizeF(7F, 17F);
@@ -287,5 +308,6 @@
 
         private Button navAccueil;
         private Button navCatalogue;
+        private Button navPanier;
     }
 }

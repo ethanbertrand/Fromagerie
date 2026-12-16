@@ -70,19 +70,7 @@ namespace Fromagerie
             pagePanier.ShowDialog();
         }
 
-        /*private void BtnPanier()
-        {
-            var btn = new Button
-            {
-                Text = "Panier 🛒",
-                AutoSize = true,
-                AutoSizeMode = AutoSizeMode.GrowAndShrink,
-                Padding = new Padding(10, 5, 10, 5),
-                Margin = new Padding(5)
-            };
-            btn.Click += BtnPanier_Click;
-            catalog.Controls.Add(btn);
-        }*/
+
 
         /*
         private void button3_Click(object sender, EventArgs e)
@@ -108,7 +96,7 @@ namespace Fromagerie
 
         private void button1_Click(object sender, EventArgs e)
         {
-            
+
         }
 
         private void navCatalogue_Click(object sender, EventArgs e)
@@ -117,11 +105,15 @@ namespace Fromagerie
         }
 
         private void navAccueil_Click(object sender, EventArgs e)
-        {/*
-          //A CORRIGER pour aller sur la page d'accueil
+        {
+            catalogue page = new catalogue();
+            page.Show();
             this.Hide();
-            PageAcheteur PageAcheteur = new PageAcheteur(); 
-            PageAcheteur.ShowDialog();*/
+        }
+
+        private void catalog_Paint_2(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }
