@@ -108,13 +108,7 @@ namespace Fromagerie
             dataGridView1.AlternatingRowsDefaultCellStyle.BackColor =
                 Color.FromArgb(246, 249, 246);
 
-            // EN-TÊTE
-            headerCard.Width = largeur - 82;
-
-            roleBadgeLabel.Location = new Point(
-                headerCard.Width - roleBadgeLabel.Width - 26,
-                24
-            );
+            
 
             // DÉCONNEXION
             button1.Location = new Point(

@@ -12,6 +12,8 @@ namespace Fromagerie
     {
         public Histoire()
         {
+            this.WindowState = FormWindowState.Maximized;
+            this.StartPosition = FormStartPosition.CenterScreen;
             InitializeComponent();
         }
 

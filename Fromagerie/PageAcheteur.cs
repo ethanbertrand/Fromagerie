@@ -14,6 +14,8 @@ namespace Fromagerie
         public catalogue()
         {
             InitializeComponent();
+            this.WindowState = FormWindowState.Maximized;
+            this.StartPosition = FormStartPosition.CenterScreen;
         }
 
         private void button1_Click(object sender, EventArgs e)
@@ -69,40 +71,42 @@ namespace Fromagerie
 
         }
 
-        private void button2_Click(object sender, EventArgs e)
-        {
-            VueCommande page = new VueCommande();
-            page.Show();
-            this.Hide();
-        }
 
-        private void pagefinaliser_Click(object sender, EventArgs e)
-        {
-            FinaliserCommandes page = new FinaliserCommandes();
-            page.Show();
-            this.Hide();
-        }
-
-        private void label3_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void button3_Click(object sender, EventArgs e)
-        {
-            VueCommande page = new VueCommande();
-            page.Show();
-            this.Hide();
-        }
-
-        private void button2_Click_1(object sender, EventArgs e)
-        {
-            FinaliserCommandes page = new FinaliserCommandes();
-            page.Show();
-            this.Hide();
-        }
 
         private void button4_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button4_Click_1(object sender, EventArgs e)
+        {
+            FinaliserCommandes page = new FinaliserCommandes();
+            page.Show();
+            this.Hide();
+        }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+            VueCommande page = new VueCommande();
+            page.Show();
+            this.Hide();
+        }
+
+        private void button6_Click(object sender, EventArgs e)
+        {
+            Livraison_commande page = new Livraison_commande();
+            page.Show();
+            this.Hide();
+        }
+
+        private void button7_Click(object sender, EventArgs e)
+        {
+            commandeslivrees page = new commandeslivrees();
+            page.Show();
+            this.Hide();
+        }
+
+        private void mainLayout_Paint(object sender, PaintEventArgs e)
         {
 
         }

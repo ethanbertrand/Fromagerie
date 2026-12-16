@@ -112,13 +112,7 @@ namespace Fromagerie
             button1.Location = new Point(24, 175);
             button2.Location = new Point(24, 175);
 
-            // En-tête
-            headerCard.Width = largeur - 44;
-
-            roleBadgeLabel.Location = new Point(
-                headerCard.Width - roleBadgeLabel.Width - 26,
-                24
-            );
+            
 
             // Déconnexion
             button3.Location = new Point(

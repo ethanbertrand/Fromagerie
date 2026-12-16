@@ -14,15 +14,10 @@ namespace Fromagerie
         }
 
         private Panel mainPanel;
-        private Panel headerCard;
         private Panel cardPreparees;
         private Panel cardLivraison;
         private Panel accentPreparees;
         private Panel accentLivraison;
-
-        private Label label1;
-        private Label pageSubtitle;
-        private Label roleBadgeLabel;
         private Label prepTitle;
         private Label prepDesc;
         private Label livTitle;
@@ -35,12 +30,15 @@ namespace Fromagerie
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(PageLivreur));
             mainPanel = new Panel();
+            yellowLine = new Panel();
+            headerPanel = new Panel();
+            label4 = new Label();
+            label2 = new Label();
+            logo = new Label();
+            pageTitle = new Label();
+            label3 = new Label();
             button3 = new Button();
             brandLogo = new PictureBox();
-            headerCard = new Panel();
-            label1 = new Label();
-            pageSubtitle = new Label();
-            roleBadgeLabel = new Label();
             cardPreparees = new Panel();
             accentPreparees = new Panel();
             prepTitle = new Label();
@@ -52,11 +50,10 @@ namespace Fromagerie
             livDesc = new Label();
             button2 = new Button();
             mainPanel.SuspendLayout();
+            headerPanel.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)brandLogo).BeginInit();
-            headerCard.SuspendLayout();
             cardPreparees.SuspendLayout();
             cardLivraison.SuspendLayout();
-            mainPanel.Resize += mainPanel_Resize;
             SuspendLayout();
             // 
             // mainPanel
@@ -64,9 +61,10 @@ namespace Fromagerie
             mainPanel.BackColor = Color.FromArgb(250, 251, 249);
             mainPanel.BackgroundImage = (Image)resources.GetObject("mainPanel.BackgroundImage");
             mainPanel.BackgroundImageLayout = ImageLayout.Stretch;
+            mainPanel.Controls.Add(yellowLine);
+            mainPanel.Controls.Add(headerPanel);
             mainPanel.Controls.Add(button3);
             mainPanel.Controls.Add(brandLogo);
-            mainPanel.Controls.Add(headerCard);
             mainPanel.Controls.Add(cardPreparees);
             mainPanel.Controls.Add(cardLivraison);
             mainPanel.Dock = DockStyle.Fill;
@@ -75,6 +73,91 @@ namespace Fromagerie
             mainPanel.Size = new Size(1337, 809);
             mainPanel.TabIndex = 0;
             mainPanel.Paint += mainPanel_Paint;
+            mainPanel.Resize += mainPanel_Resize;
+            // 
+            // yellowLine
+            // 
+            yellowLine.BackColor = Color.FromArgb(241, 187, 30);
+            yellowLine.Dock = DockStyle.Top;
+            yellowLine.Location = new Point(0, 124);
+            yellowLine.Name = "yellowLine";
+            yellowLine.Size = new Size(1337, 6);
+            yellowLine.TabIndex = 7;
+            // 
+            // headerPanel
+            // 
+            headerPanel.BackColor = Color.FromArgb(65, 103, 39);
+            headerPanel.Controls.Add(label4);
+            headerPanel.Controls.Add(label2);
+            headerPanel.Controls.Add(logo);
+            headerPanel.Controls.Add(pageTitle);
+            headerPanel.Controls.Add(label3);
+            headerPanel.Dock = DockStyle.Top;
+            headerPanel.Location = new Point(0, 0);
+            headerPanel.Name = "headerPanel";
+            headerPanel.Size = new Size(1337, 124);
+            headerPanel.TabIndex = 6;
+            // 
+            // label4
+            // 
+            label4.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            label4.BackColor = Color.FromArgb(250, 251, 249);
+            label4.BorderStyle = BorderStyle.FixedSingle;
+            label4.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            label4.ForeColor = Color.FromArgb(35, 42, 32);
+            label4.Location = new Point(1114, 24);
+            label4.Name = "label4";
+            label4.Size = new Size(170, 36);
+            label4.TabIndex = 4;
+            label4.Text = "🚚  Livreur";
+            label4.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // label2
+            // 
+            label2.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            label2.BackColor = Color.FromArgb(250, 251, 249);
+            label2.BorderStyle = BorderStyle.FixedSingle;
+            label2.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            label2.ForeColor = Color.FromArgb(35, 42, 32);
+            label2.Location = new Point(2225, 24);
+            label2.Name = "label2";
+            label2.Size = new Size(170, 36);
+            label2.TabIndex = 3;
+            label2.Text = "📜 Histoire";
+            label2.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // logo
+            // 
+            logo.BackColor = Color.FromArgb(232, 241, 211);
+            logo.Font = new Font("Segoe UI Emoji", 28F);
+            logo.Location = new Point(44, 18);
+            logo.Name = "logo";
+            logo.Size = new Size(64, 64);
+            logo.TabIndex = 0;
+            logo.Text = "🧀";
+            logo.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // pageTitle
+            // 
+            pageTitle.BackColor = Color.Transparent;
+            pageTitle.Font = new Font("Segoe UI", 22F, FontStyle.Bold);
+            pageTitle.ForeColor = Color.White;
+            pageTitle.Location = new Point(126, 16);
+            pageTitle.Name = "pageTitle";
+            pageTitle.Size = new Size(820, 40);
+            pageTitle.TabIndex = 1;
+            pageTitle.Text = "Page livreur — Eure-et-Loir Fromage";
+            // 
+            // label3
+            // 
+            label3.BackColor = Color.Transparent;
+            label3.Font = new Font("Segoe UI", 10.5F);
+            label3.ForeColor = Color.FromArgb(196, 218, 177);
+            label3.Location = new Point(126, 58);
+            label3.Name = "label3";
+            label3.Size = new Size(820, 24);
+            label3.TabIndex = 2;
+            label3.Text = "Un objectif, une efficacité sans faille !";
             // 
             // button3
             // 
@@ -96,59 +179,12 @@ namespace Fromagerie
             // 
             brandLogo.BackColor = Color.Transparent;
             brandLogo.Image = Properties.Resources.brandlogo;
-            brandLogo.Location = new Point(168, 262);
+            brandLogo.Location = new Point(166, 235);
             brandLogo.Name = "brandLogo";
             brandLogo.Size = new Size(380, 369);
             brandLogo.SizeMode = PictureBoxSizeMode.Zoom;
             brandLogo.TabIndex = 4;
             brandLogo.TabStop = false;
-            // 
-            // headerCard
-            // 
-            headerCard.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
-            headerCard.BackColor = Color.White;
-            headerCard.BorderStyle = BorderStyle.FixedSingle;
-            headerCard.Controls.Add(label1);
-            headerCard.Controls.Add(pageSubtitle);
-            headerCard.Controls.Add(roleBadgeLabel);
-            headerCard.Location = new Point(22, 60);
-            headerCard.Name = "headerCard";
-            headerCard.Size = new Size(1271, 104);
-            headerCard.TabIndex = 0;
-            // 
-            // label1
-            // 
-            label1.Font = new Font("Segoe UI", 22F, FontStyle.Bold);
-            label1.ForeColor = Color.FromArgb(24, 28, 22);
-            label1.Location = new Point(24, 0);
-            label1.Name = "label1";
-            label1.Size = new Size(560, 56);
-            label1.TabIndex = 0;
-            label1.Text = "Page livreur";
-            // 
-            // pageSubtitle
-            // 
-            pageSubtitle.Font = new Font("Segoe UI", 10.5F);
-            pageSubtitle.ForeColor = Color.FromArgb(100, 110, 98);
-            pageSubtitle.Location = new Point(24, 58);
-            pageSubtitle.Name = "pageSubtitle";
-            pageSubtitle.Size = new Size(620, 24);
-            pageSubtitle.TabIndex = 1;
-            pageSubtitle.Text = "Prenez en charge les commandes et suivez vos livraisons.";
-            // 
-            // roleBadgeLabel
-            // 
-            roleBadgeLabel.Anchor = AnchorStyles.Top | AnchorStyles.Right;
-            roleBadgeLabel.BackColor = Color.FromArgb(250, 251, 249);
-            roleBadgeLabel.BorderStyle = BorderStyle.FixedSingle;
-            roleBadgeLabel.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
-            roleBadgeLabel.ForeColor = Color.FromArgb(35, 42, 32);
-            roleBadgeLabel.Location = new Point(1075, 24);
-            roleBadgeLabel.Name = "roleBadgeLabel";
-            roleBadgeLabel.Size = new Size(170, 36);
-            roleBadgeLabel.TabIndex = 2;
-            roleBadgeLabel.Text = "🚚  Livreur";
-            roleBadgeLabel.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // cardPreparees
             // 
@@ -279,8 +315,8 @@ namespace Fromagerie
             Text = "Page livreur";
             Load += PageLivreur_Load;
             mainPanel.ResumeLayout(false);
+            headerPanel.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)brandLogo).EndInit();
-            headerCard.ResumeLayout(false);
             cardPreparees.ResumeLayout(false);
             cardLivraison.ResumeLayout(false);
             ResumeLayout(false);
@@ -288,5 +324,12 @@ namespace Fromagerie
 
         private PictureBox brandLogo;
         private Button button3;
+        private Panel headerPanel;
+        private Label label2;
+        private Label logo;
+        private Label pageTitle;
+        private Label label3;
+        private Label label4;
+        private Panel yellowLine;
     }
 }
