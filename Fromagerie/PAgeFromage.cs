@@ -114,9 +114,9 @@ namespace Fromagerie
             BtnAjtPanier_Click();
         }
 
+
         private void BtnAjtPanier_Click()
         {
-
             if (Session.EstConnecte)
             {
                 SessionPanier.AjouterOuAugmenter(new FromagesPanierSauvegarde
@@ -128,15 +128,30 @@ namespace Fromagerie
                     Quantite = quantite.Value
                 });
 
-                using (Panier paniers = new Panier(nomFromage))
+                if (Global.idAcheteur <= 0 || Global.idCommande <= 0)
+                {
+                    MessageBox.Show(
+                        "Identifiants manquants !\n" +
+                        "Acheteur : " + Global.idAcheteur + "\n" +
+                        "Commande : " + Global.idCommande
+                    );
+                    return;
+                }
+
+                using (Panier paniers = new Panier(
+                    nomFromage,
+                    Global.idAcheteur,
+                    Global.idCommande))
+                {
                     paniers.ShowDialog();
+                }
             }
             else
             {
                 MessageBox.Show("Vous devez être connecté pour ajouter des articles au panier.");
             }
-
         }
+
 
         private void flowLayoutPanel1_Paint(object sender, PaintEventArgs e)
         {
@@ -153,6 +168,16 @@ namespace Fromagerie
             TCatalog page = new TCatalog();
             page.Show();
             this.Hide();
+        }
+
+        private void mainPanel_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void fromages_Paint_1(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }

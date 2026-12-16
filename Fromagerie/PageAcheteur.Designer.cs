@@ -65,6 +65,7 @@ namespace Fromagerie
         private void InitializeComponent()
         {
             headerPanel = new Panel();
+            label6 = new Label();
             logo = new Label();
             brandTitle = new Label();
             brandSubtitle = new Label();
@@ -105,7 +106,7 @@ namespace Fromagerie
             livreesTitle = new Label();
             accentLivrees = new Panel();
             chemincatalogue = new Button();
-            label6 = new Label();
+            button2 = new Button();
             headerPanel.SuspendLayout();
             imagefond.SuspendLayout();
             welcomeCard.SuspendLayout();
@@ -131,6 +132,20 @@ namespace Fromagerie
             headerPanel.Name = "headerPanel";
             headerPanel.Size = new Size(1400, 100);
             headerPanel.TabIndex = 2;
+            // 
+            // label6
+            // 
+            label6.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            label6.BackColor = Color.FromArgb(250, 251, 249);
+            label6.BorderStyle = BorderStyle.FixedSingle;
+            label6.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            label6.ForeColor = Color.FromArgb(35, 42, 32);
+            label6.Location = new Point(1169, 17);
+            label6.Name = "label6";
+            label6.Size = new Size(170, 36);
+            label6.TabIndex = 4;
+            label6.Text = "👤 Client";
+            label6.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // logo
             // 
@@ -202,15 +217,17 @@ namespace Fromagerie
             imagefond.Controls.Add(cardHistoire, 0, 1);
             imagefond.Controls.Add(cardsLayout, 0, 2);
             imagefond.Controls.Add(chemincatalogue, 0, 3);
+            imagefond.Controls.Add(button2, 0, 4);
             imagefond.Dock = DockStyle.Fill;
             imagefond.Location = new Point(0, 106);
             imagefond.Name = "imagefond";
             imagefond.Padding = new Padding(30, 20, 30, 20);
-            imagefond.RowCount = 4;
+            imagefond.RowCount = 5;
             imagefond.RowStyles.Add(new RowStyle(SizeType.Absolute, 105F));
             imagefond.RowStyles.Add(new RowStyle(SizeType.Absolute, 145F));
             imagefond.RowStyles.Add(new RowStyle(SizeType.Absolute, 320F));
             imagefond.RowStyles.Add(new RowStyle(SizeType.Absolute, 49F));
+            imagefond.RowStyles.Add(new RowStyle(SizeType.Absolute, 20F));
             imagefond.Size = new Size(1400, 744);
             imagefond.TabIndex = 0;
             imagefond.Paint += mainLayout_Paint;
@@ -671,34 +688,27 @@ namespace Fromagerie
             // 
             // chemincatalogue
             // 
-            chemincatalogue.Anchor = AnchorStyles.None;
-            chemincatalogue.BackColor = Color.FromArgb(92, 134, 48);
-            chemincatalogue.Cursor = Cursors.Hand;
-            chemincatalogue.FlatAppearance.BorderSize = 0;
-            chemincatalogue.FlatStyle = FlatStyle.Flat;
-            chemincatalogue.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
-            chemincatalogue.ForeColor = Color.White;
-            chemincatalogue.Location = new Point(580, 636);
+            chemincatalogue.Location = new Point(33, 593);
             chemincatalogue.Name = "chemincatalogue";
-            chemincatalogue.Size = new Size(240, 42);
+            chemincatalogue.Size = new Size(75, 23);
             chemincatalogue.TabIndex = 3;
-            chemincatalogue.Text = "🧀  Accéder au catalogue";
-            chemincatalogue.UseVisualStyleBackColor = false;
-            chemincatalogue.Click += button4_Click;
             // 
-            // label6
+            // button2
             // 
-            label6.Anchor = AnchorStyles.Top | AnchorStyles.Right;
-            label6.BackColor = Color.FromArgb(250, 251, 249);
-            label6.BorderStyle = BorderStyle.FixedSingle;
-            label6.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
-            label6.ForeColor = Color.FromArgb(35, 42, 32);
-            label6.Location = new Point(1169, 17);
-            label6.Name = "label6";
-            label6.Size = new Size(170, 36);
-            label6.TabIndex = 4;
-            label6.Text = "👤 Client";
-            label6.TextAlign = ContentAlignment.MiddleCenter;
+            button2.Anchor = AnchorStyles.None;
+            button2.BackColor = Color.FromArgb(92, 134, 48);
+            button2.Cursor = Cursors.Hand;
+            button2.FlatAppearance.BorderSize = 0;
+            button2.FlatStyle = FlatStyle.Flat;
+            button2.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            button2.ForeColor = Color.White;
+            button2.Location = new Point(600, 663);
+            button2.Name = "button2";
+            button2.Size = new Size(200, 36);
+            button2.TabIndex = 4;
+            button2.Text = "Découvrir l'histoire";
+            button2.UseVisualStyleBackColor = false;
+            button2.Click += button2_Click;
             // 
             // catalogue
             // 
@@ -732,5 +742,6 @@ namespace Fromagerie
         private Button button6;
         private Button button7;
         private Label label6;
+        private Button button2;
     }
 }

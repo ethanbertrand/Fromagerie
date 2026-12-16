@@ -73,10 +73,7 @@ namespace Fromagerie
 
 
 
-        private void button4_Click(object sender, EventArgs e)
-        {
 
-        }
 
         private void button4_Click_1(object sender, EventArgs e)
         {
@@ -109,6 +106,13 @@ namespace Fromagerie
         private void mainLayout_Paint(object sender, PaintEventArgs e)
         {
 
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            TCatalog page = new TCatalog();
+            page.Show();
+            this.Hide();
         }
     }
 }

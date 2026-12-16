@@ -1,4 +1,5 @@
-﻿using MySql.Data.MySqlClient;
+﻿
+using MySql.Data.MySqlClient;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -14,12 +15,10 @@ namespace Fromagerie
     {
         public TCatalog()
         {
-            InitializeComponent();              //catalog -> flowLayoutPanel
-            /*catalog.Dock = DockStyle.Top;          // colle en haut, largeur de la fenêtre
-            catalog.AutoSize = true;               // la hauteur s'adapte au contenu
-            catalog.AutoSizeMode = AutoSizeMode.GrowAndShrink;*/
+            InitializeComponent();
+
+            catalog.AutoSizeMode = AutoSizeMode.GrowAndShrink;
             ChargerTypesFromages();
-            //BtnPanier();
         }
 
         private void ChargerTypesFromages()
@@ -29,12 +28,11 @@ namespace Fromagerie
             using (var connection = new MySqlConnection(Global.ConnectionString))
             using (var adapter = new MySqlDataAdapter("SELECT nom, Poids, prix_kg FROM Fromage ", connection))
             {
-                adapter.Fill(dt); // ouvre et ferme la connexion automatiquement
+                adapter.Fill(dt);
             }
 
             catalog.SuspendLayout();
             catalog.Controls.Clear();
-
 
             foreach (DataRow row in dt.Rows)
             {
@@ -47,6 +45,7 @@ namespace Fromagerie
                     Margin = new Padding(5),
                     Tag = row["nom"]
                 };
+
                 btn.Click += BoutonFromage_Click;
                 catalog.Controls.Add(btn);
             }
@@ -54,11 +53,11 @@ namespace Fromagerie
             catalog.ResumeLayout();
         }
 
-
         private void BoutonFromage_Click(object sender, EventArgs e)
         {
             Button btnFromage = (Button)sender;
             string nomFromage = btnFromage.Tag.ToString();
+
             PAgeFromage pageDetails = new PAgeFromage(nomFromage);
             pageDetails.ShowDialog();
         }
@@ -66,42 +65,35 @@ namespace Fromagerie
         private void BtnPanier_Click(object sender, EventArgs e)
         {
             this.Hide();
-            Panier pagePanier = new Panier("");
+
+            Panier pagePanier = new Panier(
+                "",
+                Global.idAcheteur,
+                Global.idCommande
+            );
+
             pagePanier.ShowDialog();
+            this.Show();
         }
-
-
-
-        /*
-        private void button3_Click(object sender, EventArgs e)
-        {
-            Bouton("Fromagerie.TCatalog");
-        }
-        */
 
         private void TCatalog_Load(object sender, EventArgs e)
         {
-
         }
 
         private void catalog_Paint(object sender, PaintEventArgs e)
         {
-
         }
 
         private void catalog_Paint_1(object sender, PaintEventArgs e)
         {
-
         }
 
         private void button1_Click(object sender, EventArgs e)
         {
-
         }
 
         private void navCatalogue_Click(object sender, EventArgs e)
         {
-
         }
 
         private void navAccueil_Click(object sender, EventArgs e)
@@ -113,7 +105,14 @@ namespace Fromagerie
 
         private void catalog_Paint_2(object sender, PaintEventArgs e)
         {
+        }
 
+        private void catalogCard_Paint(object sender, PaintEventArgs e)
+        {
+        }
+
+        private void mainPanel_Paint(object sender, PaintEventArgs e)
+        {
         }
     }
 }

@@ -140,6 +140,9 @@ namespace Fromagerie
                     }
                     else if (role == "Acheteur")
                     {
+                        // Enregistrer l'identifiant de l'acheteur connecté
+                        Global.idAcheteur = idUtilisateur;
+
                         catalogue page = new catalogue();
                         page.Show();
                         this.Hide();

@@ -1,20 +1,17 @@
-﻿using MySql.Data.MySqlClient;
+﻿
+using MySql.Data.MySqlClient;
 using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
 using System.Drawing;
-using System.Text;
-using System.Windows.Forms;
 using System.Linq;
+using System.Windows.Forms;
 using static Fromagerie.FromagesPanierSauvegarde;
 
 namespace Fromagerie
 {
     public partial class Panier : Form
     {
-        private object panierEnCours;
-        private Label lblTotalPanier = new Label();
+        private int idAcheteur;
+        private int idCommande;
 
         private const decimal PAS = 0.250M;
 
@@ -22,29 +19,36 @@ namespace Fromagerie
         {
             InitializeComponent();
 
-
-            //cmdPanier -> flowLayoutPanel
-            //cmdPanier.Dock = DockStyle.Fill;
             cmdPanier.AutoSize = false;
             cmdPanier.AutoScroll = true;
-            //cmdPanier.AutoSizeMode = AutoSizeMode.GrowAndShrink;
             cmdPanier.FlowDirection = FlowDirection.TopDown;
             cmdPanier.WrapContents = false;
-            AfficherPanier();
 
+            AfficherPanier();
+        }
+
+        public Panier(string nomFromageRecu, int idAcheteurRecu, int idCommandeRecu)
+        {
+            InitializeComponent();
+
+            idAcheteur = idAcheteurRecu;
+            idCommande = idCommandeRecu;
+
+            cmdPanier.AutoSize = false;
+            cmdPanier.AutoScroll = true;
+            cmdPanier.FlowDirection = FlowDirection.TopDown;
+            cmdPanier.WrapContents = false;
+
+            AfficherPanier();
         }
 
         private void AfficherPanier()
         {
-            //MessageBox.Show("Articles : " + SessionPanier.Articles.Count);
-            //MessageBox.Show(string.Join("\n", SessionPanier.Articles.Select(a => a.nomDuFromage + " x" + a.Quantite)));
             cmdPanier.SuspendLayout();
             cmdPanier.Controls.Clear();
 
             decimal prixTotalPanier = 0;
             decimal poidsTotalPanier = 0;
-
-            
 
             foreach (var article in SessionPanier.Articles.ToList())
             {
@@ -59,10 +63,15 @@ namespace Fromagerie
                 {
                     AutoSize = true,
                     Location = new Point(10, 10),
-                    Text = article.nomDuFromage + "\n"
+                    Text = article.nomDuFromage
                 };
 
-                Button btnMoins = new Button { Text = "-", Width = 30, Location = new Point(250, 20) };
+                Button btnMoins = new Button
+                {
+                    Text = "-",
+                    Width = 30,
+                    Location = new Point(250, 20)
+                };
 
                 Label lblQte = new Label
                 {
@@ -72,7 +81,12 @@ namespace Fromagerie
                     Location = new Point(285, 24)
                 };
 
-                Button btnPlus = new Button { Text = "+", Width = 30, Location = new Point(360, 20) };
+                Button btnPlus = new Button
+                {
+                    Text = "+",
+                    Width = 30,
+                    Location = new Point(360, 20)
+                };
 
                 Label lblPrix = new Label
                 {
@@ -86,7 +100,8 @@ namespace Fromagerie
                     if (article.Quantite > PAS)
                         article.Quantite -= PAS;
                     else
-                    SessionPanier.Articles.Remove(article);
+                        SessionPanier.Articles.Remove(article);
+
                     SessionPanier.Sauvegarder();
                     AfficherPanier();
                 };
@@ -103,37 +118,93 @@ namespace Fromagerie
                 ligne.Controls.Add(lblQte);
                 ligne.Controls.Add(btnPlus);
                 ligne.Controls.Add(lblPrix);
+
                 cmdPanier.Controls.Add(ligne);
 
                 poidsTotalPanier += article.Quantite;
                 prixTotalPanier += article.prix_kg * article.Quantite;
             }
 
-
             Label lblTotalPanier = new Label
             {
                 AutoSize = true,
-
                 Text =
                     "Poids total du panier : " +
                     poidsTotalPanier.ToString("F3") + " kg\n" +
-
                     "Prix total du panier : " +
                     prixTotalPanier.ToString("C2")
             };
+
             cmdPanier.Controls.Add(lblTotalPanier);
             cmdPanier.ResumeLayout(true);
         }
 
+        private void btnPanier_Click(object sender, EventArgs e)
+        {
+            if (SessionPanier.Articles.Count == 0)
+            {
+                MessageBox.Show("Votre panier est vide !");
+                return;
+            }
+
+            if (idAcheteur <= 0 || idCommande <= 0)
+            {
+                MessageBox.Show(
+                    "Identifiant acheteur ou commande manquant !\n" +
+                    "Acheteur : " + idAcheteur + "\n" +
+                    "Commande : " + idCommande
+                );
+                return;
+            }
+
+            using (MySqlConnection conn =
+                new MySqlConnection(Global.ConnectionString))
+            {
+                try
+                {
+                    conn.Open();
+
+                    string query = @"
+                        UPDATE Commande
+                        SET id_statut = 1,
+                            id_1 = @idAcheteur
+                        WHERE id = @idCommande";
+
+                    using (MySqlCommand cmd = new MySqlCommand(query, conn))
+                    {
+                        cmd.Parameters.AddWithValue("@idAcheteur", idAcheteur);
+                        cmd.Parameters.AddWithValue("@idCommande", idCommande);
+
+                        int lignesAffectees = cmd.ExecuteNonQuery();
+
+                        if (lignesAffectees > 0)
+                        {
+                            MessageBox.Show("Commande passée avec succès !");
+
+                            SessionPanier.Articles.Clear();
+                            SessionPanier.Sauvegarder();
+
+                            AfficherPanier();
+                        }
+                        else
+                        {
+                            MessageBox.Show("Aucune commande trouvée.");
+                        }
+                    }
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show("Erreur : " + ex.Message);
+                }
+            }
+        }
 
         private void flowLayoutPanel1_Paint(object sender, PaintEventArgs e)
         {
-
         }
 
         private void cmdPanier_Paint(object sender, PaintEventArgs e)
         {
-
         }
 
         private void navCatalogue_Click(object sender, EventArgs e)
@@ -145,12 +216,18 @@ namespace Fromagerie
 
         private void mainPanel_Paint(object sender, PaintEventArgs e)
         {
-
         }
 
         private void navAccueil_Click(object sender, EventArgs e)
         {
             catalogue page = new catalogue();
+            page.Show();
+            this.Hide();
+        }
+
+        private void navPanier_Click(object sender, EventArgs e)
+        {
+            TCatalog page = new TCatalog();
             page.Show();
             this.Hide();
         }

@@ -216,6 +216,7 @@
             mainPanel.Name = "mainPanel";
             mainPanel.Size = new Size(1050, 850);
             mainPanel.TabIndex = 0;
+            mainPanel.Paint += mainPanel_Paint;
             // 
             // pageTitle
             // 
@@ -265,6 +266,7 @@
             catalogCard.Name = "catalogCard";
             catalogCard.Size = new Size(950, 675);
             catalogCard.TabIndex = 3;
+            catalogCard.Paint += catalogCard_Paint;
             // 
             // cardTitle
             // 

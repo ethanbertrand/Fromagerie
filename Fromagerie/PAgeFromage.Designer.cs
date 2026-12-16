@@ -27,6 +27,7 @@
         private void InitializeComponent()
         {
             sidebar = new Panel();
+            navPanier = new Button();
             navAccueil = new Button();
             navCatalogue = new Button();
             logo = new Label();
@@ -46,7 +47,6 @@
             lblQuantite = new Label();
             quantite = new NumericUpDown();
             btnAjouterPanier = new Button();
-            navPanier = new Button();
             sidebar.SuspendLayout();
             mainPanel.SuspendLayout();
             detailCard.SuspendLayout();
@@ -71,6 +71,23 @@
             sidebar.Name = "sidebar";
             sidebar.Size = new Size(280, 850);
             sidebar.TabIndex = 2;
+            // 
+            // navPanier
+            // 
+            navPanier.BackColor = Color.FromArgb(65, 103, 39);
+            navPanier.Cursor = Cursors.Hand;
+            navPanier.FlatAppearance.BorderSize = 0;
+            navPanier.FlatStyle = FlatStyle.Flat;
+            navPanier.Font = new Font("Segoe UI", 11.5F);
+            navPanier.ForeColor = Color.White;
+            navPanier.Location = new Point(17, 308);
+            navPanier.Name = "navPanier";
+            navPanier.Padding = new Padding(14, 0, 0, 0);
+            navPanier.Size = new Size(248, 44);
+            navPanier.TabIndex = 10;
+            navPanier.Text = "\U0001f6d2  Mon panier";
+            navPanier.TextAlign = ContentAlignment.MiddleLeft;
+            navPanier.UseVisualStyleBackColor = false;
             // 
             // navAccueil
             // 
@@ -189,6 +206,7 @@
             mainPanel.Name = "mainPanel";
             mainPanel.Size = new Size(1050, 850);
             mainPanel.TabIndex = 0;
+            mainPanel.Paint += mainPanel_Paint;
             // 
             // pageTitle
             // 
@@ -257,6 +275,7 @@
             fromages.Name = "fromages";
             fromages.Size = new Size(896, 575);
             fromages.TabIndex = 1;
+            fromages.Paint += fromages_Paint_1;
             // 
             // lblQuantite
             // 
@@ -297,23 +316,6 @@
             btnAjouterPanier.Text = "Ajouter au panier";
             btnAjouterPanier.UseVisualStyleBackColor = false;
             btnAjouterPanier.Click += BtnAjouterPanier_Click;
-            // 
-            // navPanier
-            // 
-            navPanier.BackColor = Color.FromArgb(65, 103, 39);
-            navPanier.Cursor = Cursors.Hand;
-            navPanier.FlatAppearance.BorderSize = 0;
-            navPanier.FlatStyle = FlatStyle.Flat;
-            navPanier.Font = new Font("Segoe UI", 11.5F);
-            navPanier.ForeColor = Color.White;
-            navPanier.Location = new Point(17, 308);
-            navPanier.Name = "navPanier";
-            navPanier.Padding = new Padding(14, 0, 0, 0);
-            navPanier.Size = new Size(248, 44);
-            navPanier.TabIndex = 10;
-            navPanier.Text = "\U0001f6d2  Mon panier";
-            navPanier.TextAlign = ContentAlignment.MiddleLeft;
-            navPanier.UseVisualStyleBackColor = false;
             // 
             // PAgeFromage
             // 
