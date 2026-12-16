@@ -155,7 +155,6 @@ D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.AjoutTypeFromage.resources
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.AjoutZone.resources
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.commandeslivrees.resources
-D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.Connexion.resources
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.FinaliserCommandes.resources
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.Form1.resources
 D:\users\zhou\Projets\Fromagerie\Fromagerie\obj\Debug\net10.0-windows\Fromagerie.Histoire.resources
