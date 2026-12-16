@@ -15,15 +15,17 @@ namespace Fromagerie
 
         private const decimal PAS = 0.250M;
 
+
         public Panier(string nomFromageRecu)
         {
             InitializeComponent();
+
+            ConfigurerFenetre();
 
             idAcheteur = Global.idAcheteur;
             idCommande = Global.idCommande;
 
             ConfigurerPanier();
-
             ChargerPanierDepuisBDD();
         }
 
@@ -34,12 +36,35 @@ namespace Fromagerie
         {
             InitializeComponent();
 
+            ConfigurerFenetre();
+
             idAcheteur = idAcheteurRecu;
             idCommande = idCommandeRecu;
 
             ConfigurerPanier();
-
             ChargerPanierDepuisBDD();
+        }
+        private void CentrerBoutonValidation()
+        {
+            btnPanier.Left =
+                (mainPanel.ClientSize.Width - btnPanier.Width) / 2;
+
+            btnPanier.Top = cartCard.Bottom + 15;
+        }
+        private void ConfigurerFenetre()
+        {
+            this.WindowState = FormWindowState.Maximized;
+            this.StartPosition = FormStartPosition.CenterScreen;
+
+            mainPanel.Resize += (s, e) =>
+            {
+                CentrerBoutonValidation();
+            };
+
+            this.Shown += (s, e) =>
+            {
+                CentrerBoutonValidation();
+            };
         }
 
         private void ConfigurerPanier()
@@ -49,6 +74,8 @@ namespace Fromagerie
             cmdPanier.FlowDirection = FlowDirection.TopDown;
             cmdPanier.WrapContents = false;
         }
+
+        
 
         // Recharge uniquement les articles de la commande de cet utilisateur.
         private void ChargerPanierDepuisBDD()

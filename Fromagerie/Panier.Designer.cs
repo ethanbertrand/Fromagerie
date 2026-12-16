@@ -190,6 +190,8 @@
             // 
             mainPanel.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             mainPanel.BackColor = Color.FromArgb(250, 251, 249);
+            mainPanel.BackgroundImage = Properties.Resources.fromage;
+            mainPanel.BackgroundImageLayout = ImageLayout.Stretch;
             mainPanel.Controls.Add(btnPanier);
             mainPanel.Controls.Add(pageTitle);
             mainPanel.Controls.Add(pageSubtitle);
@@ -203,7 +205,7 @@
             // 
             // btnPanier
             // 
-            btnPanier.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            btnPanier.Anchor = AnchorStyles.None;
             btnPanier.BackColor = Color.FromArgb(65, 103, 39);
             btnPanier.Cursor = Cursors.Hand;
             btnPanier.FlatAppearance.BorderSize = 0;

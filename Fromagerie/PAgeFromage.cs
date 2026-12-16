@@ -20,6 +20,8 @@ namespace Fromagerie
         public PAgeFromage(string nomFromageRecu)
         {
             InitializeComponent();
+            this.WindowState = FormWindowState.Maximized;
+            this.StartPosition = FormStartPosition.CenterScreen;
 
             if (ChargerFromageDepuisBDD(nomFromageRecu))
             {
@@ -324,6 +326,28 @@ namespace Fromagerie
 
         private void fromages_Paint_1(object sender, PaintEventArgs e)
         {
+        }
+
+        private void logoSubtitle_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pageTitle_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void navPanier_Click(object sender, EventArgs e)
+        {
+            Panier page = new Panier("");
+            this.Hide();
+            page.Show();
+        }
+
+        private void navAccueil_Click(object sender, EventArgs e)
+        {
+           
         }
     }
 }

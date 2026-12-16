@@ -208,6 +208,8 @@
             // 
             mainPanel.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             mainPanel.BackColor = Color.FromArgb(250, 251, 249);
+            mainPanel.BackgroundImage = Properties.Resources.fromage;
+            mainPanel.BackgroundImageLayout = ImageLayout.Stretch;
             mainPanel.Controls.Add(pageTitle);
             mainPanel.Controls.Add(pageSubtitle);
             mainPanel.Controls.Add(roleBadgeLabel);
@@ -288,9 +290,9 @@
             btnPanier.FlatStyle = FlatStyle.Flat;
             btnPanier.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
             btnPanier.ForeColor = Color.White;
-            btnPanier.Location = new Point(755, 17);
+            btnPanier.Location = new Point(736, 17);
             btnPanier.Name = "btnPanier";
-            btnPanier.Size = new Size(165, 40);
+            btnPanier.Size = new Size(194, 40);
             btnPanier.TabIndex = 1;
             btnPanier.Text = "\U0001f6d2  Voir mon panier";
             btnPanier.UseVisualStyleBackColor = false;
@@ -310,7 +312,7 @@
             // 
             // TCatalog
             // 
-            AutoScaleDimensions = new SizeF(7F, 17F);
+            AutoScaleDimensions = new SizeF(9F, 23F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
             ClientSize = new Size(1336, 850);

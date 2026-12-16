@@ -88,6 +88,7 @@
             navPanier.Text = "\U0001f6d2  Mon panier";
             navPanier.TextAlign = ContentAlignment.MiddleLeft;
             navPanier.UseVisualStyleBackColor = false;
+            navPanier.Click += navPanier_Click;
             // 
             // navAccueil
             // 
@@ -105,6 +106,7 @@
             navAccueil.Text = "⌂  Accueil";
             navAccueil.TextAlign = ContentAlignment.MiddleLeft;
             navAccueil.UseVisualStyleBackColor = false;
+            navAccueil.Click += navAccueil_Click;
             // 
             // navCatalogue
             // 
@@ -140,9 +142,9 @@
             logoTitle.BackColor = Color.Transparent;
             logoTitle.Font = new Font("Segoe UI", 13.5F, FontStyle.Bold);
             logoTitle.ForeColor = Color.White;
-            logoTitle.Location = new Point(100, 17);
+            logoTitle.Location = new Point(100, 9);
             logoTitle.Name = "logoTitle";
-            logoTitle.Size = new Size(165, 48);
+            logoTitle.Size = new Size(165, 69);
             logoTitle.TabIndex = 1;
             logoTitle.Text = "Eure-et-Loir\nFromage";
             // 
@@ -151,11 +153,12 @@
             logoSubtitle.BackColor = Color.Transparent;
             logoSubtitle.Font = new Font("Segoe UI", 9.5F);
             logoSubtitle.ForeColor = Color.FromArgb(196, 218, 177);
-            logoSubtitle.Location = new Point(100, 68);
+            logoSubtitle.Location = new Point(100, 78);
             logoSubtitle.Name = "logoSubtitle";
             logoSubtitle.Size = new Size(165, 22);
             logoSubtitle.TabIndex = 2;
             logoSubtitle.Text = "Boutique de fromages";
+            logoSubtitle.Click += logoSubtitle_Click;
             // 
             // separator
             // 
@@ -198,6 +201,8 @@
             // 
             mainPanel.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             mainPanel.BackColor = Color.FromArgb(250, 251, 249);
+            mainPanel.BackgroundImage = Properties.Resources.fromage;
+            mainPanel.BackgroundImageLayout = ImageLayout.Stretch;
             mainPanel.Controls.Add(pageTitle);
             mainPanel.Controls.Add(pageSubtitle);
             mainPanel.Controls.Add(roleBadgeLabel);
@@ -217,6 +222,7 @@
             pageTitle.Size = new Size(650, 48);
             pageTitle.TabIndex = 0;
             pageTitle.Text = "Détail du fromage";
+            pageTitle.Click += pageTitle_Click;
             // 
             // pageSubtitle
             // 

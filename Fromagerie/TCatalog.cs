@@ -16,7 +16,8 @@ namespace Fromagerie
         public TCatalog()
         {
             InitializeComponent();
-
+            this.WindowState = FormWindowState.Maximized;
+            this.StartPosition = FormStartPosition.CenterScreen;
             catalog.AutoSizeMode = AutoSizeMode.GrowAndShrink;
             ChargerTypesFromages();
         }
@@ -72,8 +73,8 @@ namespace Fromagerie
                 Global.idCommande
             );
 
-            pagePanier.ShowDialog();
-            this.Show();
+            pagePanier.Show();
+            
         }
 
         private void TCatalog_Load(object sender, EventArgs e)
